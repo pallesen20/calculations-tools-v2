@@ -736,6 +736,19 @@ export const VIDEO_DATA: Record<string, ToolVideoData> = {
     proTipFix: 'if you are female and in a combat MOS, leave Sex set to Male or select the Combat MOS button - the M/C column and 350-point minimum is what applies to you',
   },
 
+  'streaming-royalty-calculator': {
+    hookProblem: 'figure out how much your streams are actually worth and which platform pays the most',
+    character: 'Maya, a 28-year-old independent musician releasing her second album',
+    exampleSetup: "She gets 100,000 streams a month spread across platforms. She keeps 85% after her DistroKid subscription. She wants to know what that stream count is worth on each platform.",
+    formulaPlain: 'earnings equal your stream count times the platform rate per stream times your artist cut percentage',
+    exampleWalkthrough: '100,000 streams on Spotify at $0.004 times 85 percent equals $340. On Tidal at $0.013 that same 100,000 streams equals $1,105. On Apple Music at $0.010 it equals $850. The calculator shows all 8 platforms at once so you can see the gap instantly.',
+    exampleResult: 'Spotify: $340 per month. Tidal: $1,105. Apple Music: $850. YouTube Music: $680. Napster: $1,615.',
+    exampleImplication: 'if Maya can grow her Tidal and Apple Music audience alongside Spotify, her monthly streaming income could triple from the same total stream count',
+    notableFeature: 'a mode switch between earnings from streams and streams to reach a target income, plus a full 8-platform comparison table sorted highest to lowest payout with an annual projection column',
+    proTipMistake: 'entering 100% as your cut when you are on a revenue-share distributor or have a label deal',
+    proTipFix: 'check your distributor agreement - flat-fee distributors like DistroKid let you keep nearly 100%, but revenue-share or label deals often mean you only keep 15-85%, which dramatically changes your effective per-stream rate',
+  },
+
   'bmi-calculator-menopause': {
     hookProblem: 'know whether your weight, waist, and menopause history add up to real cardiometabolic risk',
     character: 'Linda, a 57-year-old office manager 5 years past menopause',

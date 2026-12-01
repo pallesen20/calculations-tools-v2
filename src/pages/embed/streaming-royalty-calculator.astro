@@ -1,0 +1,118 @@
+---
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+---
+
+<EmbedLayout title="Streaming Royalty Calculator">
+  <section class="calculator-interface">
+    <div class="calculator-container bmi-container">
+      <div class="calculator-header">
+        <h2>Streaming Royalty Calculator</h2>
+        <p>Compare earnings across 8 platforms instantly</p>
+      </div>
+
+      <div class="str-mode-wrap">
+        <button class="str-mode-btn active" data-mode="earnings">Earnings from streams</button>
+        <button class="str-mode-btn" data-mode="streams">Streams to reach target</button>
+      </div>
+
+      <div class="bmi-field" id="str-streams-wrap">
+        <label class="bmi-label" for="str-streams">Total streams</label>
+        <div class="bmi-input-wrap">
+          <input type="text" inputmode="decimal" id="str-streams" class="bmi-input amount-input" placeholder="e.g. 100000" />
+          <span class="bmi-unit-tag">streams</span>
+        </div>
+      </div>
+
+      <div class="bmi-field hidden" id="str-target-wrap">
+        <label class="bmi-label" for="str-target">Income target</label>
+        <div class="bmi-input-wrap">
+          <span class="bmi-unit-tag">$</span>
+          <input type="text" inputmode="decimal" id="str-target" class="bmi-input amount-input" placeholder="e.g. 1000" />
+        </div>
+      </div>
+
+      <div class="bmi-field">
+        <label class="bmi-label" for="str-cut">Your cut after distributor / label (%)</label>
+        <div class="bmi-input-wrap">
+          <input type="text" inputmode="decimal" id="str-cut" class="bmi-input" value="85" placeholder="e.g. 85" />
+          <span class="bmi-unit-tag">%</span>
+        </div>
+      </div>
+
+      <div id="str-result" class="hidden">
+        <div id="str-table-container"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="/js/streaming-royalty-calculator.js" is:inline></script>
+</EmbedLayout>
+
+<style is:global>
+  .str-mode-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+  }
+  .str-mode-btn {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1.5px solid #444;
+    background: transparent;
+    color: #eee;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .str-mode-btn.active,
+  .str-mode-btn:hover {
+    background: #7c6ff7;
+    border-color: #7c6ff7;
+    color: #fff;
+  }
+  .str-row-best {
+    background: rgba(124, 111, 247, 0.08);
+  }
+  .str-note {
+    font-size: 0.72rem;
+    color: #aaa;
+    display: block;
+  }
+  .str-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  .str-sum-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 0.5rem;
+    padding: 0.6rem 0.8rem;
+  }
+  .str-sum-label {
+    font-size: 0.72rem;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+  }
+  .str-sum-val {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #eee;
+  }
+  .str-sum-green {
+    color: #4ade80;
+  }
+  .str-disclaimer {
+    font-size: 0.75rem;
+    color: #aaa;
+    margin-top: 0.75rem;
+    font-style: italic;
+  }
+  .responsive-table { overflow-x: auto; }
+  .responsive-table table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .responsive-table th, .responsive-table td { padding: 0.5rem 0.75rem; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .responsive-table th { font-weight: 600; color: #aaa; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+</style>

@@ -2107,6 +2107,16 @@ const entries: Entry[] = [
     short: 'Build in-house vs. buy software - TCO & break-even',
   },
   {
+    path: '/finance/streaming-royalty-calculator',
+    title: 'Streaming Royalty Calculator',
+    description: 'Calculate streaming royalties across Spotify, Apple Music, Tidal, YouTube Music, Amazon, Deezer & more. Enter streams or set an income target - see earnings on all 8 platforms instantly.',
+    changefreq: 'monthly' as const,
+    priority: 0.9,
+    lastmod: '2026-11-26',
+    icon: '🎵',
+    short: 'Streaming earnings across 8 platforms, side by side',
+  },
+  {
     path: '/finance/pay-raise-calculator',
     title: 'Pay Raise Calculator - Salary Increase Before & After Tax',
     description: 'Calculate your new salary after a pay raise. Enter any pay period, choose % or flat raise, and add a tax rate to see your exact before-tax and after-tax increase across all pay periods.',

@@ -9916,6 +9916,148 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
   },
 
+  'master-royalties': {
+    definition: [
+      'Master royalties are payments made to the owner of a sound recording each time that recording is streamed, played on the radio, licensed for TV or film, or sold as a download. The "master" refers to the original recorded track. Whoever owns the master recording - the artist, their record label, or a rights acquirer - receives these royalties.',
+      'On streaming platforms, master royalties represent the larger share of the royalty pool - roughly 80% of what platforms distribute. The remaining 20% goes to publishing royalties. For every stream of a song, the master owner receives a proportional share of the platform\'s monthly revenue after the platform takes its cut (typically 30%).',
+      'Independent artists who self-release their music own their masters by default. Artists signed to labels typically assign their masters to the label in exchange for recording advances, marketing support, and distribution. The specific split between artist and label is defined in the recording contract, often ranging from 15-25% to the artist on a traditional deal.',
+    ],
+    keyTakeaways: [
+      'Master royalties belong to whoever owns the sound recording - artist, label, or a third party who purchased the rights.',
+      'On streaming platforms, master royalties account for roughly 80% of the total royalty pool distributed to rights holders.',
+      'Independent artists distributing through services like DistroKid or TuneCore retain 100% of their master royalties (minus the distributor\'s flat fee).',
+      'Label deals typically give the artist 15-25% of master royalties on a standard deal, with higher percentages possible on more artist-friendly or distribution-only deals.',
+      'Master royalties are separate from publishing royalties - a song generates both, and they flow to different recipients.',
+    ],
+    fastFact: 'Taylor Swift\'s re-recording of her first six albums was driven by a master royalties dispute - she did not own the masters to those recordings after her label was sold. By re-recording the songs ("Taylor\'s Version"), she created new masters she owns outright, allowing her to earn master royalties on those recordings going forward.',
+    beginnerExplain: [
+      'Think of a master recording like a photograph negative. Whoever owns the negative controls who can print copies and gets paid every time a print is made. If a photographer sells their negative to a publisher, the publisher gets the money every time the photo is used - not the photographer.',
+      'In music, the master is the original recorded track. If you record a song and release it yourself, you own that negative. Every time it streams, you get paid. If you sign to a label and they own the master, they get paid and give you a small percentage as defined in your contract.',
+    ],
+    whenToUse: 'Master royalties matter whenever you are: deciding whether to sign a record deal and weighing the trade-off between label support and rights ownership; evaluating whether to sell your master catalog to a royalty investor; setting up music distribution and wanting to understand what percentage of streaming income you will receive; or licensing your music for TV, film, or advertising.',
+    examples: {
+      headers: ['Artist situation', 'Master owner', 'Artist receives'],
+      rows: [
+        ['Self-released via DistroKid', 'Artist (100%)', '~100% of master royalties (after flat fee)'],
+        ['Signed to major label (standard)', 'Label', '15-25% of master royalties'],
+        ['Signed to indie label', 'Label or split', '30-50% of master royalties'],
+        ['Distribution-only deal (AWAL, Stem)', 'Artist (100%)', '70-85% of master royalties'],
+        ['Sold masters to Hipgnosis/Primary Wave', 'Buyer', '0% (sold for lump sum)'],
+      ],
+    },
+    pitfalls: 'The biggest mistake independent artists make is confusing master royalties with publishing royalties. They are two separate income streams, collected through different channels. Many artists collect their master royalties through their distributor but never register with a PRO, leaving their publishing royalties uncollected. For artists who write their own songs, failing to claim publishing royalties can mean forfeiting 20-25% of total streaming income.',
+    faqs: [
+      { q: 'What is the difference between master royalties and publishing royalties?', a: 'Master royalties are paid to the owner of the sound recording - the recorded track. Publishing royalties are paid to the songwriter for the underlying composition. A single stream of a song triggers both. If you wrote and recorded the song yourself and self-released it, you are entitled to both. If a label owns your masters, they receive the master royalties and pay you a percentage.' },
+      { q: 'Can you sell your master royalties?', a: 'Yes. Selling masters (or a share of future master royalties) for a lump sum has become increasingly common. Companies like Hipgnosis Songs Fund, Primary Wave, and Shamrock Capital actively buy music catalogs. The trade-off is immediate capital now vs. ongoing income in perpetuity. Valuations typically use a multiple of annual royalty income, often 10-20x for established catalogs.' },
+      { q: 'How do master royalties work on Spotify?', a: 'Spotify allocates roughly 70% of its revenue to rights holders, then divides that pool based on each rights holder\'s share of total streams that month. The master owner receives the recording royalty portion of that pool - about 80% of what Spotify distributes. The payout flows through the artist\'s distributor or label, which then passes on the artist\'s contractual percentage.' },
+    ],
+    quiz: {
+      topic: 'master royalties',
+      questions: [
+        {
+          q: 'Who owns master royalties by default when an artist self-releases music?',
+          options: ['The streaming platform', 'The artist', 'The distributor', 'The PRO (ASCAP/BMI)'] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'An artist who self-releases their music retains 100% ownership of the master recording by default. The distributor (DistroKid, TuneCore, etc.) collects and passes through the master royalties but does not claim ownership. Only a label deal or catalog sale transfers master ownership.',
+        },
+        {
+          q: 'On streaming platforms, master royalties represent approximately what share of the total royalty pool?',
+          options: ['20%', '50%', '80%', '100%'] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'Roughly 80% of streaming royalty payouts go to master (recording) rights, and approximately 20% goes to publishing (composition) rights. This split is not fixed by law but reflects standard industry practice across major platforms.',
+        },
+        {
+          q: 'What percentage of master royalties does an artist typically receive under a standard major label deal?',
+          options: ['80-100%', '50-70%', '30-50%', '15-25%'] as [string, string, string, string],
+          correct: 3 as const,
+          explanation: 'Under a traditional major label recording contract, the artist typically receives 15-25% of master royalties. The label retains 75-85% in exchange for recording advances, marketing, and distribution. More artist-friendly deals and distribution-only arrangements can deliver 50-85% to the artist.',
+        },
+        {
+          q: 'What is the most common mistake independent artists make regarding master royalties?',
+          options: [
+            'Registering with too many distributors at once',
+            'Not signing to a label to maximize exposure',
+            'Confusing master royalties with publishing royalties and failing to collect both',
+            'Setting the streaming price too high',
+          ] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'Many independent artists collect master royalties through their distributor but never register with a PRO like ASCAP or BMI to claim their publishing royalties. For artists who write their own songs, this means forfeiting roughly 20-25% of their total streaming income.',
+        },
+      ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
+    },
+  },
+
+  'publishing-royalties': {
+    definition: [
+      'Publishing royalties are payments made to the creator of a musical composition - the songwriter - and their publisher, each time the song is performed, streamed, broadcast, or reproduced. Unlike master royalties (which relate to the sound recording), publishing royalties relate to the underlying written composition: the melody and lyrics.',
+      'On streaming platforms, publishing royalties represent roughly 20% of the total royalty pool. They flow through two channels: performance royalties collected by Performing Rights Organizations (PROs) like ASCAP, BMI, or SESAC, and mechanical royalties collected by services like the Mechanical Licensing Collective (MLC) in the US. Artists who write their own songs are entitled to both.',
+      'A music publisher administers these rights on behalf of songwriters - pitching songs for sync licenses, monitoring usage, and collecting royalties globally. Independent songwriters without a publisher can self-administer by registering directly with a PRO and a publishing administrator like Songtrust, which covers international collection.',
+    ],
+    keyTakeaways: [
+      'Publishing royalties are paid to the songwriter, not to the owner of the sound recording. They are separate from master royalties.',
+      'Streaming platforms pay roughly 20% of their royalty pool to publishing rights; master royalties receive the other ~80%.',
+      'Artists who write their own songs can collect both master and publishing royalties - but many indie artists leave publishing royalties uncollected by not registering with a PRO.',
+      'Publishing royalties flow through two channels: performance royalties (via PRO) and mechanical royalties (via MLC in the US).',
+      'Co-writers split publishing royalties. A song with two equal co-writers gives each 50% of the publishing income.',
+    ],
+    fastFact: 'The US Mechanical Licensing Collective (MLC) distributed $424 million in mechanical royalties to songwriters in its first three years of operation (2021-2024). Before the MLC was created under the Music Modernization Act of 2018, a significant portion of streaming mechanical royalties went uncollected because there was no central clearing house for digital mechanical licenses.',
+    beginnerExplain: [
+      'Think of a song as a blueprint and a building. The blueprint is the composition - the melody and words. The building is the recorded track. When someone streams the building, the owner of the building (master royalties) gets paid. But the architect who designed the blueprint also gets paid - that\'s publishing royalties.',
+      'If you\'re both the architect and the builder - you wrote and recorded the song yourself - you get paid twice for every stream. But you have to register in two different places to collect both payments. Most streaming income tools only show the building (master) side.',
+    ],
+    whenToUse: 'Publishing royalties matter when: you write your own songs and want to ensure you\'re collecting all income you\'re owed; you co-write songs and need to understand how the income is split; you\'re considering signing with a music publisher and weighing what rights you\'d be giving up; or you\'re licensing music for sync placements and want to understand which rights the licensee needs to clear.',
+    examples: {
+      headers: ['Scenario', 'Who collects publishing royalties'],
+      rows: [
+        ['Artist writes and records own song, no publisher', 'Artist directly (via PRO + MLC registration)'],
+        ['Artist writes own song, signs with publisher', 'Publisher collects, splits with artist (typically 50/50 or 75/25 artist-favorable)'],
+        ['Two co-writers, equal split', 'Each collects 50% of publishing income via their respective PROs'],
+        ['Cover song streamed on Spotify', 'Original songwriter collects mechanical royalties via MLC'],
+        ['Song licensed for a TV show', 'Publisher collects sync fee; PRO collects performance royalties when it airs'],
+      ],
+    },
+    pitfalls: 'The most common pitfall is not registering with a PRO at all. ASCAP and BMI registration is free and takes under an hour. Without registration, your performance royalties accumulate in the PRO\'s undistributed pool and are eventually redistributed to other members. A second pitfall is registering song metadata inconsistently - if the song title, writer name, or ISRC on the platform doesn\'t match what you registered with your PRO, royalties can get stranded.',
+    faqs: [
+      { q: 'How do I start collecting publishing royalties as an independent artist?', a: 'Register with a PRO (ASCAP or BMI in the US - both are free). Register each song you\'ve written, with the correct metadata. For mechanical royalties from streaming, register with the MLC (also free in the US) or use a publishing administrator like Songtrust, which handles both PRO and mechanical collection globally for a small annual fee or one-time setup charge.' },
+      { q: 'What is the difference between a PRO and a music publisher?', a: 'A PRO (ASCAP, BMI, SESAC) is a collective licensing body that monitors performances, collects royalties on behalf of all registered members, and distributes them. A music publisher is a business entity that actively manages your publishing rights - pitching songs, negotiating sync deals, and administering your catalog. A publisher is optional; PRO registration is not, if you want to collect performance royalties.' },
+      { q: 'If I record a cover song, do I owe publishing royalties?', a: 'Yes, in a sense - you owe mechanical royalties to the original songwriter when you distribute a cover commercially (on streaming or as a download). In the US, the MLC handles this for streaming through blanket licensing, meaning Spotify, Apple, and others pay the MLC, which then pays songwriters. You don\'t pay separately; the platform handles it. For physical or downloaded covers, you\'d need a mechanical license from a service like DistroKid\'s cover song licensing or Harry Fox Agency.' },
+    ],
+    quiz: {
+      topic: 'publishing royalties',
+      questions: [
+        {
+          q: 'Publishing royalties are paid to whom?',
+          options: ['The owner of the sound recording', 'The songwriter and their publisher', 'The streaming platform', 'The music distributor'] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Publishing royalties are paid to the songwriter (composer and lyricist) and their publisher for the underlying composition. This is distinct from master royalties, which go to the owner of the recorded track. An artist who writes and records their own music is entitled to both.',
+        },
+        {
+          q: 'On streaming platforms, publishing royalties represent approximately what share of total royalty payouts?',
+          options: ['5%', '20%', '50%', '80%'] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Publishing royalties receive roughly 20% of streaming royalty payouts. The remaining ~80% goes to master (recording) royalties. Both types of royalties are generated by every stream, but they flow through different collection channels.',
+        },
+        {
+          q: 'What US organization collects mechanical royalties from streaming platforms for songwriters?',
+          options: ['ASCAP', 'BMI', 'The MLC (Mechanical Licensing Collective)', 'RIAA'] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'The Mechanical Licensing Collective (MLC) was established by the Music Modernization Act of 2018 and began operating in 2021. It collects mechanical royalties from streaming platforms (Spotify, Apple Music, etc.) and distributes them to registered songwriters and publishers.',
+        },
+        {
+          q: 'What is the most common reason independent artists fail to collect publishing royalties?',
+          options: [
+            'Publishing royalties are only available to signed artists',
+            'They have not registered their songs with a PRO like ASCAP or BMI',
+            'Streaming platforms do not pay publishing royalties to self-released artists',
+            'Publishing royalties require a minimum of 100,000 streams per song',
+          ] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'PRO registration (ASCAP, BMI, SESAC) is free and required to receive performance royalties. Without it, your royalties accumulate in the PRO\'s undistributed pool and are redistributed to other members. Many indie artists simply don\'t know registration is needed, since their distributor handles master royalties automatically.',
+        },
+      ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
+    },
+  },
+
   'customer-lifetime-value': {
     definition: [
       'Customer lifetime value (LTV) is the total revenue - or, more usefully, the total gross profit - a business expects to earn from a single customer across their entire relationship with the brand. It is the foundational metric for understanding whether the cost of acquiring a new customer is justified by the future income that customer will generate.',

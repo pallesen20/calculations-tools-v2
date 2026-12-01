@@ -1,0 +1,474 @@
+---
+import CalculatorLayout from '../../layouts/CalculatorLayout.astro';
+import Formula from '../../components/Formula.astro';
+import FinanceDisclaimer from '../../components/FinanceDisclaimer.astro';
+import QuizBlock from '../../components/QuizBlock.astro';
+import RelatedGlossaryTerms from '../../components/RelatedGlossaryTerms.astro';
+import Sources from '../../components/Sources.astro';
+import type { Source } from '../../components/Sources.astro';
+
+const f = {
+  earnings: "$$\\text{Earnings} = \\text{Streams} \\times \\text{Rate per stream} \\times \\text{Artist share}$$",
+  streamsNeeded: "$$\\text{Streams needed} = \\frac{\\text{Income target}}{\\text{Rate per stream} \\times \\text{Artist share}}$$",
+};
+
+const sources: Source[] = [
+  {
+    author: 'RouteNote',
+    title: 'How much music streaming services pay per stream',
+    journal: 'RouteNote Blog',
+    year: 2025,
+    url: 'https://routenote.com/blog/how-much-music-streaming-services-pay/',
+  },
+  {
+    author: 'TuneCore',
+    title: 'Streaming Royalty Payouts, Explained',
+    journal: 'TuneCore Artist Guide',
+    year: 2024,
+    url: 'https://www.tunecore.com/guides/streaming-royalty-payouts-explained',
+  },
+  {
+    author: 'Soundcharts',
+    title: 'Splits and Profits in Record Deals: An Analysis',
+    journal: 'Soundcharts Blog',
+    year: 2024,
+    url: 'https://soundcharts.com/en/blog/splits-and-profits-record-deals-analysis',
+  }
+];
+
+const tocItems = [
+  { id: 'how-to-use',            label: 'How to use this calculator' },
+  { id: 'platform-rates',        label: 'What each platform pays' },
+  { id: 'explained-to-beginner', label: 'Explained to a beginner' },
+  { id: 'how-royalties-work',    label: 'How streaming royalties work' },
+  { id: 'master-vs-publishing',  label: 'Master vs. publishing royalties' },
+  { id: 'realistic-earnings',    label: 'What you can realistically earn' },
+  { id: 'distributor-cuts',      label: 'Distributor and label cuts' },
+  { id: 'maximize-income',       label: 'How to maximize streaming income' },
+  { id: 'faq',                   label: 'FAQs' },
+  { id: 'quiz',                  label: 'Quiz: test your knowledge' },
+  { id: 'related-tools',         label: 'Related tools' },
+];
+
+const quizQuestions = [
+  {
+    q: 'Which streaming platform has the highest average per-stream payout rate according to this calculator?',
+    options: [
+      'Spotify',
+      'Apple Music',
+      'Tidal',
+      'Napster',
+    ] as [string, string, string, string],
+    correct: 3 as const,
+    explanation: 'Napster pays the highest average rate at around $0.019 per stream, nearly 5x Spotify\'s rate of $0.004. However, Napster has a much smaller user base, so total earnings depend heavily on where your listeners actually are.',
+  },
+  {
+    q: 'At Spotify\'s average rate of $0.004 per stream, roughly how many streams does an independent artist need (keeping 85%) to earn $1,000?',
+    options: [
+      'About 50,000 streams',
+      'About 150,000 streams',
+      'About 294,000 streams',
+      'About 1,000,000 streams',
+    ] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Streams needed = $1,000 / ($0.004 × 0.85) = approximately 294,000 streams. This assumes the artist keeps 85% after distributor fees and receives Spotify\'s average payout rate.',
+  },
+  {
+    q: 'What are the two main types of streaming royalties an artist can earn?',
+    options: [
+      'Performance royalties and sync royalties',
+      'Master (recording) royalties and publishing (composition) royalties',
+      'Direct royalties and indirect royalties',
+      'Mechanical royalties and streaming royalties',
+    ] as [string, string, string, string],
+    correct: 1 as const,
+    explanation: 'Streaming generates two separate royalty streams: master royalties paid to whoever owns the recording (usually the artist or label), and publishing royalties paid to the songwriter and their publisher. An artist who writes and records their own music can earn both.',
+  },
+  {
+    q: 'What is Spotify\'s minimum stream threshold before a track starts earning royalties?',
+    options: [
+      '100 streams per year',
+      '500 streams per year',
+      '1,000 streams per year',
+      '10,000 streams per year',
+    ] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Since 2024, Spotify requires a track to have at least 1,000 streams in the past 12 months before it generates royalties. Streams below this threshold are pooled and redistributed to tracks that do meet the threshold.',
+  },
+  {
+    q: 'Why do two artists with the same stream count on the same platform sometimes receive different per-stream rates?',
+    options: [
+      'Platforms pay more to artists with more followers',
+      'Per-stream rates are fixed and do not vary between artists',
+      'Rates vary by listener country, subscription tier, and the platform\'s monthly revenue pool',
+      'Artists signed to labels always receive higher per-stream rates than independents',
+    ] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'No streaming platform pays a fixed per-stream rate. Payouts depend on where the listener is located (US streams pay more than streams from developing markets), whether they are on a paid or free tier, and the platform\'s total revenue that month divided by total streams.',
+  },
+] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Streaming Royalty Calculator",
+    "url": "https://calculations.tools/finance/streaming-royalty-calculator",
+    "description": "Calculate how much you earn from music streams across Spotify, Apple Music, Tidal, Amazon Music, YouTube Music, Deezer, SoundCloud, and Napster, or find how many streams you need to reach a target income.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to use the Streaming Royalty Calculator",
+    "description": "Estimate your music streaming income across all major platforms in four steps.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Choose your mode", "text": "Select 'Earnings from streams' to see what a stream count is worth, or 'Streams to reach target' to find out how many streams you need to earn a specific income." },
+      { "@type": "HowToStep", "position": 2, "name": "Enter your stream count or income target", "text": "Type your total streams (e.g. 100,000) or the income you want to reach (e.g. $1,000). The calculator uses the monthly figure by default and shows an annual projection." },
+      { "@type": "HowToStep", "position": 3, "name": "Set your artist cut", "text": "Enter what percentage you keep after your distributor or label takes their share. Independent artists using distributors like DistroKid or TuneCore typically keep 80-100%. Label deals vary widely, often 15-50% to the artist." },
+      { "@type": "HowToStep", "position": 4, "name": "Read the platform comparison", "text": "The results table shows estimated earnings or streams needed for all 8 platforms side by side, ranked highest to lowest payout. The star marks the best-paying platform." },
+      { "@type": "HowToStep", "position": 5, "name": "Use the figures as planning estimates", "text": "These are averages. Your actual payout depends on where your listeners are, their subscription tier, and the platform's monthly revenue pool. Use the figures to plan and compare, not as guaranteed income." }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does Spotify pay per stream?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Spotify pays an average of $0.003 to $0.005 per stream, with $0.004 being the most commonly cited average. The rate is not fixed - it depends on the listener's country, their subscription tier, and Spotify's total monthly revenue divided by total streams that month." }
+      },
+      {
+        "@type": "Question",
+        "name": "How many streams do you need to make $1,000?",
+        "acceptedAnswer": { "@type": "Answer", "text": "On Spotify at $0.004 per stream, an independent artist keeping 85% needs about 294,000 streams to earn $1,000. On Tidal at $0.013 per stream, the same artist needs about 90,500 streams. On Apple Music at $0.010 per stream, roughly 118,000 streams." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which streaming platform pays artists the most per stream?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Napster pays the highest average rate at around $0.019 per stream, followed by Tidal at $0.013 and Apple Music at $0.010. Spotify pays roughly $0.004 and YouTube Music around $0.008 for its paid tier. However, Spotify's massive listener base often produces higher total earnings despite its lower rate." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you get paid for every stream on Spotify?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Since 2024, Spotify requires a track to have at least 1,000 streams in the past 12 months before it generates any royalties. Streams below that threshold are pooled and redistributed to tracks that do meet the minimum. The first 999 streams on a new release earn nothing." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between master royalties and publishing royalties from streaming?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Master royalties are paid to whoever owns the recording - typically the artist or their label. Publishing royalties are paid to the songwriter and their publisher for the composition. An artist who writes and records their own music can collect both. Platforms pay roughly four-fifths of their royalty pool to recording rights and one-fifth to publishing rights." }
+      }
+    ]
+  }
+];
+---
+<CalculatorLayout
+  title="Streaming Royalty Calculator"
+  metaTitle="Music Streaming Royalty Calculator | Compare All Platforms"
+  description="Calculate streaming royalties across Spotify, Apple Music, Tidal, YouTube Music, Amazon, Deezer & more. Enter streams or set an income target - see earnings on all 8 platforms instantly."
+  canonical="https://calculations.tools/finance/streaming-royalty-calculator"
+  tocItems={tocItems}
+  embedSlug="streaming-royalty-calculator"
+  schema={schema}
+  sources={sources}
+  ogFormula="Earnings = Streams x Rate per stream x Artist share"
+  ogExample="100,000 Spotify streams x $0.004 x 85% = $340"
+>
+  <div slot="calculator">
+    <section class="calculator-interface">
+      <div class="calculator-container bmi-container">
+        <div class="calculator-header">
+          <h2>Calculate Streaming Royalty Earnings</h2>
+          <p>Compare earnings across 8 platforms instantly</p>
+        </div>
+        <div class="str-mode-wrap">
+          <button class="str-mode-btn active" data-mode="earnings">Earnings from streams</button>
+          <button class="str-mode-btn" data-mode="streams">Streams to reach target</button>
+        </div>
+        <div class="bmi-field" id="str-streams-wrap">
+          <label class="bmi-label" for="str-streams">Total streams</label>
+          <div class="bmi-input-wrap">
+            <input type="text" inputmode="decimal" id="str-streams" class="bmi-input amount-input" placeholder="e.g. 100000" />
+            <span class="bmi-unit-tag">streams</span>
+          </div>
+        </div>
+        <div class="bmi-field hidden" id="str-target-wrap">
+          <label class="bmi-label" for="str-target">Income target</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag">$</span>
+            <input type="text" inputmode="decimal" id="str-target" class="bmi-input amount-input" placeholder="e.g. 1000" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="str-cut">Your cut after distributor / label (%)</label>
+          <div class="bmi-input-wrap">
+            <input type="text" inputmode="decimal" id="str-cut" class="bmi-input" value="85" placeholder="e.g. 85" />
+            <span class="bmi-unit-tag">%</span>
+          </div>
+          <p class="str-cut-hint">Independent artists on DistroKid/TuneCore typically keep 80-100%. Label deals vary (often 15-50% to artist).</p>
+        </div>
+        <div id="str-result" class="hidden">
+          <div id="str-table-container"></div>
+        </div>
+      </div>
+    </section>
+    <FinanceDisclaimer />
+    <script src="/js/streaming-royalty-calculator.js" is:inline></script>
+  </div>
+  <div slot="content">
+    <div class="seo-container">
+      <div class="answer-box">
+        <div class="answer-box-label">Quick answer</div>
+        <p>This calculator shows what your stream count is worth across all 8 major platforms - Spotify, Apple Music, Tidal, Amazon Music, YouTube Music, Deezer, SoundCloud, and Napster - or how many streams you need to reach a target income. Enter your streams, set your distributor cut, and get an instant side-by-side comparison.</p>
+      </div>
+      <div class="answer-box">
+        <div class="answer-box-label">Key takeaways</div>
+        <ul>
+          <li>Spotify pays an average of $0.003-$0.005 per stream; Tidal pays around $0.013 - more than 3x higher per stream (<a href="https://routenote.com/blog/how-much-music-streaming-services-pay/" target="_blank" rel="noopener noreferrer">RouteNote, 2025</a>).</li>
+          <li>An independent artist on Spotify needs roughly 250,000-300,000 streams to earn $1,000, before distributor fees.</li>
+          <li>Since 2024, Spotify requires 1,000 streams per year on a track before any royalties are paid - the first 999 streams earn nothing.</li>
+          <li>Streaming generates two separate royalty streams: master royalties (for the recording) and publishing royalties (for the songwriting).</li>
+          <li>Platform rates are averages - actual payouts vary by listener country, subscription tier, and the platform's total monthly revenue.</li>
+        </ul>
+      </div>
+      <h2 id="how-to-use">How to use our music streaming royalty calculator</h2>
+      <p>Start by choosing your mode. "Earnings from streams" takes a stream count and shows what it's worth on each platform. "Streams to reach target" takes an income goal and tells you how many streams you need on each platform to hit it.</p>
+      <p>Set your cut percentage - the share you keep after your distributor or label takes their slice. Independent artists distributing through services like DistroKid or TuneCore typically keep 80-100% (the distributor takes a flat annual fee, not a percentage). Label deals vary far more, often leaving the artist with 15-50%.</p>
+      <p>The results table ranks all 8 platforms from highest to lowest payout. The star marks the best-payer for your input. Use the annual column (earnings × 12) to project full-year income if your stream count is monthly.</p>
+      <h2 id="platform-rates">How much do music streaming platforms pay per stream?</h2>
+      <p>No platform publishes a fixed per-stream rate. Every figure is a backward-looking average: total royalty payout divided by total streams for that period. The numbers vary month to month and by listener geography, but the rankings between platforms are consistent (RouteNote, 2025).</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Platform</th>
+              <th>Avg. rate per stream</th>
+              <th>Rate per 1,000 streams</th>
+              <th>Streams to earn $1,000 (indie, 85% cut)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Napster</td><td>$0.019</td><td>$19.00</td><td>~62,000</td></tr>
+            <tr><td>Tidal</td><td>$0.013</td><td>$13.00</td><td>~90,500</td></tr>
+            <tr><td>Apple Music</td><td>$0.010</td><td>$10.00</td><td>~118,000</td></tr>
+            <tr><td>YouTube Music</td><td>$0.008</td><td>$8.00</td><td>~147,000</td></tr>
+            <tr><td>Deezer</td><td>$0.0064</td><td>$6.40</td><td>~184,000</td></tr>
+            <tr><td>Amazon Music</td><td>$0.004</td><td>$4.00</td><td>~294,000</td></tr>
+            <tr><td>Spotify</td><td>$0.004</td><td>$4.00</td><td>~294,000</td></tr>
+            <tr><td>SoundCloud</td><td>$0.003</td><td>$3.00</td><td>~392,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Napster and Tidal pay the most per stream but have tiny audiences relative to Spotify. An artist with 1 million Spotify listeners will earn far more in total from Spotify than from Tidal, even though Tidal's rate is 3x higher. The rate matters, but so does where your fans actually listen.</p>
+      <blockquote class="blockquote-observation">
+      <p>When I look at streaming income projections for independent artists, the platform mix matters as much as total streams. An artist whose audience is 90% Spotify earns at a very different effective rate than one whose audience is split across Apple Music and Tidal. The calculator's side-by-side view makes this concrete.</p>
+      </blockquote>
+      <h2 id="explained-to-beginner">Music streaming royalties explained to a beginner</h2>
+      <p>Think of a streaming platform as a large pizza. Every month, the platform collects subscription fees and ad revenue, cuts out its own share, and divides the rest among all artists whose music was played. Your slice of pizza is proportional to your share of total streams that month.</p>
+      <p>If Spotify's global royalty pool is $500 million in January and all artists had a combined 50 billion streams, the effective rate is $0.01 per stream. But if one month the pool drops or streams rise, the rate per stream changes - even if you got the same number of plays.</p>
+      <p>That's why there's no fixed price: it's always a percentage of a pool, not a posted rate.</p>
+      <h2 id="how-royalties-work">How are streaming royalties actually calculated?</h2>
+      <p>Platforms use a "pro-rata" model (<a href="https://www.tunecore.com/guides/streaming-royalty-payouts-explained" target="_blank" rel="noopener noreferrer">TuneCore, 2024</a>). Every stream counts as a vote for where the royalty pool goes.</p> 
+      <p>If you account for 0.001% of all streams on a platform in a month, you receive 0.001% of that month's royalty pool. Total streams, not unique listeners, is the <a href="/glossary/denominator">denominator</a>.</p>
+      <Formula expr={f.earnings} />
+      <p>The royalty pool itself comes from two sources: paid subscribers (the monthly fee, with the platform taking roughly 30% and distributing the rest) and free ad-supported listeners (ad revenue, divided similarly).</p> 
+      <p>A paid subscriber generates roughly 10x the royalty revenue of a free-tier listener playing the same track. This is why Tidal's subscriber-only model produces higher per-stream rates - every stream comes from a paid account.</p>
+      <Formula expr={f.streamsNeeded} />
+      <p>The "artist share" in both formulas is what you keep after the distributor or label deducts their <a href="/glossary/percentage">percentage</a>.</p> 
+      <p>For an indie artist on a flat-fee distributor, this is close to 100% of the recording royalty. For a label deal, it's often 15-50% - standard streaming deals typically give the artist 15%, while net-profit deals split 50/50 after recoupment (<a href="https://soundcharts.com/en/blog/splits-and-profits-record-deals-analysis" target="_blank" rel="noopener noreferrer">Soundcharts, 2024</a>).</p>
+      <h2 id="master-vs-publishing">Master royalties vs. publishing royalties: what's the difference?</h2>
+      <p>Every stream triggers two separate royalty payments.</p> 
+      <p><a href="/glossary/master-royalties">Master royalties</a> go to the owner of the recording - usually the artist (if they self-released) or their label.</p>
+      <p><a href="/glossary/publishing-royalties">Publishing royalties</a> go to the songwriter and their publisher for the underlying composition.</p> 
+      <p>TuneCore reports that platforms allocate roughly four-fifths of their royalty pool to recording and one-fifth to publishing rights.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr><th>Royalty type</th><th>Who receives it</th><th>Collected via</th><th>Approx. share</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Master royalties</td><td>Recording owner (artist or label)</td><td>Distributor (DistroKid, TuneCore, etc.)</td><td>~80% of pool</td></tr>
+            <tr><td>Publishing royalties</td><td>Songwriter and publisher</td><td>PRO (ASCAP, BMI, SESAC) or publishing admin</td><td>~20% of pool</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>An artist who writes and records their own music is entitled to both royalty streams.</p> 
+      <p>Many independent artists leave publishing royalties uncollected because they haven't registered with a Performing Rights Organization (PRO) or publishing administrator.</p>
+      <p>If you write your own songs, registering with a PRO like ASCAP or BMI is free and recovers income you're already entitled to.</p>
+      <h2 id="realistic-earnings">What can you realistically earn from streaming as an independent artist?</h2>
+      <p>Music streaming income at a typical indie artist scale is supplemental, not a primary income. At $0.004 per stream and 85% retained, an artist earning 100,000 monthly streams makes about $340/month - $4,080/year.</p> 
+      <p>Reaching $50,000/year from Spotify alone would require roughly 12.3 million streams annually, or just over 1 million streams per month.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr><th>Monthly streams (Spotify)</th><th>Monthly earnings (85% cut)</th><th>Annual earnings</th><th>Career context</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10,000</td><td>$34</td><td>$408</td><td>Local/emerging artist</td></tr>
+            <tr><td>50,000</td><td>$170</td><td>$2,040</td><td>Active indie artist</td></tr>
+            <tr><td>100,000</td><td>$340</td><td>$4,080</td><td>Growing indie artist</td></tr>
+            <tr><td>500,000</td><td>$1,700</td><td>$20,400</td><td>Established indie artist</td></tr>
+            <tr><td>1,000,000</td><td>$3,400</td><td>$40,800</td><td>Mid-level independent</td></tr>
+            <tr><td>10,000,000</td><td>$34,000</td><td>$408,000</td><td>Major charting artist</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>These are Spotify-only figures. Artists distributing to all platforms multiply their income, but Spotify typically represents 30-50% of total streams for most English-language artists.</p> 
+      <p>The table also excludes publishing royalties, which add roughly 20-25% on top for artists who write their own music and have registered their works.</p>
+      <blockquote class="blockquote-observation">
+        <p>In my opinion looking at streaming income statements, the gap between what artists expect and what they actually receive usually comes down to two things: underestimating how many streams the threshold requires, and not collecting publishing royalties at all. Those two gaps together can mean leaving 30-40% of potential income on the table.</p>
+      </blockquote>
+      <h2 id="distributor-cuts">How much do distributors and labels take?</h2>
+      <p>Your effective per-stream rate depends heavily on who you're distributing through. The music distributor landscape has shifted dramatically toward flat-fee models, which are almost always better for artists with meaningful stream counts than the old percentage-based models.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr><th>Distribution model</th><th>Artist keeps</th><th>Examples</th><th>Best for</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Flat-fee distributor</td><td>100% (minus annual fee)</td><td>DistroKid, TuneCore, Amuse</td><td>Artists with 10K+ streams/month</td></tr>
+            <tr><td>Revenue-share distributor (free)</td><td>60-80%</td><td>SoundOn, Amuse (free tier)</td><td>Artists just starting out</td></tr>
+            <tr><td>Major label deal</td><td>15-25%</td><td>Universal, Sony, Warner</td><td>High-advance situations</td></tr>
+            <tr><td>Independent label deal</td><td>30-50%</td><td>Varies by negotiation</td><td>Artists needing marketing support</td></tr>
+            <tr><td>Distribution deal (no label)</td><td>50-80%</td><td>AWAL, Stem, Empire</td><td>Artists with existing audience</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The default cut in this calculator is 85% - a reasonable approximation for an independent artist on a flat-fee distributor who keeps 100% of recording royalties. Adjust it to match your actual deal when calculating real projections.</p>
+      <h2 id="maximize-income">How do you maximize streaming income as an independent artist?</h2>
+      <p>Streaming rate optimization is largely outside an artist's control - you can't change the per-stream rate. What you can control is the composition of your audience, your rights ownership, and whether you're collecting all royalties you're entitled to.</p>
+      <h3>Register with a PRO</h3>
+      <p>ASCAP and BMI registration is free and recovers publishing royalties. Without this, you forfeit roughly 20% of the royalty pool on every stream.</p>
+      <h3>Use a publishing administrator</h3>
+      <p>Services like Songtrust or DistroKid's Songwriting Revenue Protection collect publishing royalties globally, including in territories your PRO may not cover directly.</p>
+      <h3>Prioritize Tidal and Apple Music audience growth</h3>
+      <p>These platforms pay 2-3x Spotify per stream. If you can influence where new listeners find you, playlist placements on these platforms are more valuable per stream.</p>
+      <h3>Avoid playlist-for-pay schemes</h3>
+      <p>Artificial streams violate platform terms of service, can result in royalty clawbacks and account termination, and produce zero long-term audience value.</p>
+      <h3>Release consistently</h3>
+      <p>Catalog depth increases total monthly streams without requiring each individual track to perform at a high level. An artist with 100 tracks earning 1,000 streams each earns the same as one with a single track at 100,000 streams.</p>
+      <h2 id="faq">FAQs about music streaming royalties</h2>
+      <h3>How much does Spotify pay per stream?</h3>
+      <p>Spotify pays an average of $0.003 to $0.005 per stream, with $0.004 being the most cited industry average. The rate isn't fixed - it fluctuates based on the listener's country (US streams pay more than streams from developing markets), their subscription tier (paid subscribers generate more than free-tier listeners), and Spotify's total monthly revenue pool.</p>
+      <h3>How many streams does it take to make $1,000?</h3>
+      <p>On Spotify at the average $0.004 rate, an independent artist keeping 85% needs about 294,000 streams to earn $1,000. On Tidal at $0.013, the same artist needs roughly 90,500 streams. On Apple Music at $0.010, about 118,000 streams. Use the calculator above to run your exact numbers.</p>
+      <h3>Which streaming platform pays artists the most per stream?</h3>
+      <p>Napster pays the highest average rate at around $0.019 per stream, followed by Tidal at $0.013 and Apple Music at $0.010. Spotify and Amazon Music average around $0.004, and SoundCloud averages around $0.003. Higher rates don't always mean higher total income - Spotify's vastly larger audience often makes it the top earner in total dollars even at a lower rate.</p>
+      <h3>Do artists get paid for every stream on Spotify?</h3>
+      <p>No. Since 2024, Spotify requires a track to have at least 1,000 streams in the past 12 months before it generates any royalties. Streams below that threshold are pooled and redistributed to tracks that meet the minimum. This threshold applies per track, not per artist - a catalog with many low-stream tracks may have most of its plays earning nothing.</p>
+      <h3>What is the difference between a music distributor and a record label?</h3>
+      <p>A distributor gets your music onto streaming platforms and collects royalties, taking either a flat annual fee or a small percentage. A label typically also funds recording, handles marketing, and takes 50-85% of your streaming income in exchange. Most independent artists use distributors and retain full ownership of their masters, while label deals involve giving up a share of rights in exchange for upfront investment.</p>
+      <QuizBlock
+        topic="streaming royalties"
+        questions={quizQuestions}
+        pageUrl="https://calculations.tools/finance/streaming-royalty-calculator"
+      />
+      <h2 id="related-tools">Related tools</h2>
+      <ul class="related-tools-list">
+        <li>
+          <span class="tool-icon">💰</span>
+          <div>
+            <a href="/finance/roi-calculator">ROI calculator</a>
+            <p>Calculate the return on any music investment - recording costs, promotion spend, or tour expenses - against the revenue generated.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📊</span>
+          <div>
+            <a href="/finance/gross-profit-margin-calculator">Gross profit margin calculator</a>
+            <p>Find the margin on your music releases after recording, distribution, and production costs.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📈</span>
+          <div>
+            <a href="/finance/annual-income-calculator">Annual income calculator</a>
+            <p>Convert your monthly streaming income into an annual figure across all income sources.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📢</span>
+          <div>
+            <a href="/finance/google-adsense-calculator">AdSense revenue calculator</a>
+            <p>If you also run a music YouTube channel or blog, estimate the ad revenue alongside your streaming royalties.</p>
+          </div>
+        </li>
+      </ul>
+      <RelatedGlossaryTerms toolPath="/finance/streaming-royalty-calculator" />
+    </div>
+  </div>
+</CalculatorLayout>
+<style is:global>
+  .str-mode-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+  }
+  .str-mode-btn {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--color-border, #444);
+    background: transparent;
+    color: var(--color-text, #eee);
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .str-mode-btn.active,
+  .str-mode-btn:hover {
+    background: var(--color-accent, #7c6ff7);
+    border-color: var(--color-accent, #7c6ff7);
+    color: #fff;
+  }
+  .str-cut-hint {
+    font-size: 0.78rem;
+    color: var(--color-muted, #aaa);
+    margin: 0.25rem 0 0;
+  }
+  .str-row-best {
+    background: rgba(124, 111, 247, 0.08);
+  }
+  .str-note {
+    font-size: 0.72rem;
+    color: var(--color-muted, #aaa);
+    display: block;
+  }
+  .str-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  .str-sum-card {
+    background: var(--color-surface-2, rgba(255,255,255,0.05));
+    border-radius: 0.5rem;
+    padding: 0.6rem 0.8rem;
+  }
+  .str-sum-label {
+    font-size: 0.72rem;
+    color: var(--color-muted, #aaa);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+  }
+  .str-sum-val {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-text, #eee);
+  }
+  .str-sum-green {
+    color: #4ade80;
+  }
+  .str-disclaimer {
+    font-size: 0.75rem;
+    color: var(--color-muted, #aaa);
+    margin-top: 0.75rem;
+    font-style: italic;
+  }
+</style>
