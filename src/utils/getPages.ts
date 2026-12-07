@@ -835,6 +835,16 @@ const entries: Entry[] = [
     short: 'Focus blocks & breaks personalised for ADHD',
   },
   {
+    path: '/health/adhd-task-time-estimator',
+    title: 'ADHD Task Time Estimator - Time Blindness Calculator',
+    description: 'Adjust your task time estimates for ADHD time blindness. Enter your estimate, task type, and distraction risk to get a realistic duration, range, and calendar block time.',
+    changefreq: 'monthly',
+    priority: 0.9,
+    lastmod: '2026-12-06',
+    icon: '⏱️',
+    short: 'Realistic task durations adjusted for time blindness',
+  },
+  {
     path: '/health/corrected-age-calculator',
     title: 'Corrected Age Calculator for Premature Babies',
     description: 'Calculate the corrected (adjusted) age for a premature baby. Enter date of birth and gestational age to get corrected age, prematurity category, and when to switch to chronological age.',
@@ -2480,6 +2490,7 @@ const HEALTH_GROUPS: Record<string, string> = {
   'dtt-data-calculator':             'Psychology',
   'corrected-age-calculator':              'Psychology',
   'adhd-break-calculator':                'Psychology',
+  'adhd-task-time-estimator':             'Psychology',
   'iep-goal-calculator':                  'Psychology',
   'child-developmental-age-calculator':   'Psychology',
 };

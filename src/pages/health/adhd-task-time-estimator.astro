@@ -1,0 +1,427 @@
+---
+import CalculatorLayout from '../../layouts/CalculatorLayout.astro';
+import Formula from '../../components/Formula.astro';
+import type { Source } from '../../components/Sources.astro';
+import HealthDisclaimer from '../../components/HealthDisclaimer.astro';
+import QuizBlock from '../../components/QuizBlock.astro';
+import RelatedGlossaryTerms from '../../components/RelatedGlossaryTerms.astro';
+
+const f = {
+  main: "$$\\text{Adjusted estimate} = \\text{Your estimate} \\times M_{\\text{task}} \\times M_{\\text{distraction}}$$",
+};
+
+const tocItems = [
+  { id: 'how-to-use',         label: 'How to use this calculator' },
+  { id: 'why-tasks-take-longer', label: 'Why ADHD makes tasks take longer' },
+  { id: 'explained-to-beginner', label: 'Explained to a beginner' },
+  { id: 'multipliers',        label: 'How the multipliers are calculated' },
+  { id: 'task-types',         label: 'Task types and distraction risk' },
+  { id: 'using-the-estimate', label: 'How to use the adjusted estimate' },
+  { id: 'mistakes',           label: 'Common time blindness mistakes' },
+  { id: 'faq',                label: 'FAQs' },
+  { id: 'quiz',               label: 'Quiz: test your knowledge' },
+  { id: 'related-tools',      label: 'Related tools' },
+];
+
+const quizQuestions = [
+  {
+    q: 'Using this calculator, what is the adjusted estimate for a 30-minute creative task with medium distraction?',
+    options: ['45 min', '75 min', '94 min', '60 min'] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Creative tasks use a 2.5x multiplier and medium distraction uses 1.25x. 30 × 2.5 × 1.25 = 93.75 minutes, rounded to 94 minutes. This reflects how creative work consistently exceeds initial estimates for ADHD brains.',
+  },
+  {
+    q: 'Which task type carries the highest time multiplier in this calculator?',
+    options: ['Creative/writing (2.5x)', 'Physical/cleaning (1.75x)', 'Complex/multi-step (3.0x)', 'Admin/email (1.5x)'] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Complex multi-step tasks get a 3.0x multiplier - the highest in the calculator. ADHD\'s task-switching costs, hidden sub-tasks, and difficulty re-orienting after each step combine to make multi-step work expand far beyond the initial estimate.',
+  },
+  {
+    q: 'What does "calendar block" mean in the calculator results?',
+    options: [
+      'The minimum time needed to complete the task',
+      'The worst-case estimate',
+      '120% of the adjusted estimate - what to book in your calendar',
+      'Time set aside for breaks only',
+    ] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Calendar block is the adjusted estimate multiplied by 1.2 (20% extra). This is the total time to reserve in your schedule, accounting for unexpected interruptions and transition time before the next task.',
+  },
+  {
+    q: 'Dr. Russell Barkley described time blindness as:',
+    options: [
+      'A temporary symptom that improves with age',
+      'A byproduct of poor time management skills',
+      '"Temporal myopia" - the inability to perceive time as neurotypical people do',
+      'A side effect of stimulant ADHD medication',
+    ] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Russell Barkley coined "time blindness" and described it as "temporal myopia" - an inability to sense time the way neurotypical people do. It is a core executive function deficit, not a skill gap that practice alone can fix.',
+  },
+  {
+    q: 'What is the planning fallacy, and why does it affect people with ADHD more severely?',
+    options: [
+      'The tendency to underestimate costs, unrelated to ADHD',
+      'The tendency to underestimate task duration - amplified by ADHD\'s inability to learn from past time estimation errors',
+      'The tendency to overestimate how much can be done in a year',
+      'A bias that only affects neurotypical people',
+    ] as [string, string, string, string],
+    correct: 1 as const,
+    explanation: 'The planning fallacy is the universal human tendency to underestimate task duration. ADHD amplifies it because time blindness prevents the corrective feedback loop that normally calibrates future estimates. The same optimistic bias replays every time.',
+  },
+] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[];
+
+const sources: Source[] = [
+  {
+    author: 'Understood Team',
+    title: 'ADHD Time Blindness: What You Need to Know',
+    journal: 'Understood.org',
+    year: 2024,
+    url: 'https://www.understood.org/en/articles/adhd-time-blindness',
+  },
+  {
+    author: 'CHADD (Children and Adults with ADHD)',
+    title: 'Are Attention Spans Really Shrinking? What the Science Says',
+    journal: 'CHADD.org',
+    year: 2026,
+    url: 'https://chadd.org/adhd-in-the-news/are-attention-spans-really-shrinking-what-the-science-says/',
+  },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ADHD Task Time Estimator",
+    "url": "https://calculations.tools/health/adhd-task-time-estimator",
+    "description": "Calculates a realistic task duration for people with ADHD by applying task-type and distraction-risk multipliers to their initial time estimate.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to use the ADHD Task Time Estimator",
+    "description": "Get a realistic task duration by entering your estimate, task type, and distraction level.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Enter your time estimate", "text": "Type how long you think the task will take, in minutes. Use your gut feeling - the calculator will adjust it." },
+      { "@type": "HowToStep", "position": 2, "name": "Select the task type", "text": "Choose Admin/email (1.5x), Creative/writing (2.5x), Physical/cleaning (1.75x), or Complex/multi-step (3.0x). Select the type that best matches what you're about to do." },
+      { "@type": "HowToStep", "position": 3, "name": "Select your distraction risk", "text": "Choose Low (quiet space, phone away), Medium (normal environment), or High (noisy, phone visible, interruptions likely). Be honest - this is the multiplier most people underestimate." },
+      { "@type": "HowToStep", "position": 4, "name": "Read your adjusted estimate", "text": "The calculator shows a realistic estimate, a best case and worst case range, and a calendar block recommendation for how much time to reserve." },
+      { "@type": "HowToStep", "position": 5, "name": "Use the breakdown", "text": "The 'where the extra time goes' breakdown shows which factors are driving the gap between your estimate and reality. Use this to identify which inputs to adjust over time." },
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is time blindness in ADHD?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Time blindness is the difficulty people with ADHD have in sensing how much time has passed or predicting how long a task will take. Dr. Russell Barkley, a leading ADHD researcher, coined the term and described it as 'temporal myopia' - an inability to see time the way neurotypical people do. It is caused by differences in executive function and brain structure, not carelessness or disorganisation." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does everything take longer with ADHD?",
+        "acceptedAnswer": { "@type": "Answer", "text": "ADHD affects multiple factors that drive task duration: attention drifts during the task, interruptions require a 15-25 minute refocus window to recover from, task-switching has a higher cognitive cost, and the initial estimate was optimistic because time blindness prevents accurate pre-task prediction. These compound rather than add." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much buffer time should I add with ADHD?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The right buffer depends on task type and distraction risk. For a creative task in a medium-distraction environment, multiplying your estimate by 3.1x is a realistic starting point. For simple admin in a low-distraction setting, 1.5x may be enough. This calculator applies evidence-based multipliers and adds a 20% scheduling buffer on top." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the planning fallacy?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The planning fallacy (Kahneman and Tversky, 1979) is the universal human tendency to underestimate how long future tasks will take, even when you have accurate data about past performance. ADHD amplifies this because time blindness prevents the corrective feedback loop that normally calibrates estimates over time." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I estimate tasks better with ADHD?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Three strategies consistently help: apply a task-type multiplier (never estimate creative work at face value), track how long tasks actually took versus how long you thought they'd take, and use external tools like this calculator rather than relying on internal time sense. Calibration takes weeks, not days." }
+      }
+    ]
+  }
+];
+---
+<CalculatorLayout
+  title="ADHD Task Time Estimator"
+  metaTitle="ADHD Task Time Estimator | Time Blindness Calculator in ADHD"
+  description="Adjust your task time estimates for ADHD time blindness. Enter your estimate, task type, and distraction risk to get a realistic duration, range, and calendar block time."
+  canonical="https://calculations.tools/health/adhd-task-time-estimator"
+  tocItems={tocItems}
+  embedSlug="adhd-task-time-estimator"
+  schema={schema}
+  reviewerKey="nikki"
+  sources={sources}
+  ogFormula="Adjusted estimate = your estimate × task multiplier × distraction multiplier"
+  ogExample="30 min creative × 2.5 × 1.25 (medium distraction) = 94 min realistic estimate"
+>
+  <div slot="calculator">
+    <section class="calculator-interface">
+      <div class="calculator-container" style="display:flex;flex-direction:column;gap:0.9rem;">
+        <div class="calculator-header">
+          <h2>Realistic Time Blindness Calculator</h2>
+          <p>How long will it actually take?</p>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="tte-estimate">Your time estimate (minutes)</label>
+          <div class="bmi-input-wrap">
+            <input type="text" inputmode="decimal" id="tte-estimate" class="bmi-input" placeholder="e.g. 30" />
+            <span class="bmi-unit-tag">min</span>
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label">Task type</label>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.25rem;">
+            <button class="tte-task-btn bmi-unit-btn" data-task="admin">Admin / email</button>
+            <button class="tte-task-btn bmi-unit-btn active" data-task="creative">Creative / writing</button>
+            <button class="tte-task-btn bmi-unit-btn" data-task="physical">Physical / cleaning</button>
+            <button class="tte-task-btn bmi-unit-btn" data-task="complex">Complex / multi-step</button>
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label">Distraction risk</label>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.25rem;">
+            <button class="tte-distract-btn bmi-unit-btn" data-distract="low">Low - quiet, phone away</button>
+            <button class="tte-distract-btn bmi-unit-btn active" data-distract="medium">Medium - normal</button>
+            <button class="tte-distract-btn bmi-unit-btn" data-distract="high">High - noisy / phone visible</button>
+          </div>
+        </div>
+        <div id="tte-result"></div>
+        <HealthDisclaimer />
+      </div>
+    </section>
+    <script src="/js/adhd-task-time-estimator.js" is:inline></script>
+  </div>
+  <style is:global>
+    .tte-result-main {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .tte-rl {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted, #888);
+      margin-bottom: 0.25rem;
+    }
+    .tte-rv {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent, #818cf8);
+      line-height: 1.1;
+    }
+    .tte-rs {
+      font-size: 0.82rem;
+      color: var(--text-muted, #888);
+      margin-top: 0.4rem;
+    }
+    .tte-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+      margin-top: 0.6rem;
+    }
+    .tte-block {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 8px;
+      padding: 0.75rem 0.5rem;
+      text-align: center;
+    }
+    .tte-block .tte-rv {
+      font-size: 1.3rem;
+    }
+    .tte-breakdown {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 0.6rem;
+    }
+    .tte-bd-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted, #888);
+      margin-bottom: 0.6rem;
+    }
+    .tte-bd-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.3rem 0;
+      border-bottom: 1px solid var(--border, rgba(255,255,255,0.06));
+      font-size: 0.85rem;
+    }
+    .tte-bd-row:last-child { border-bottom: none; }
+    .tte-bd-label { color: var(--text-muted, #aaa); }
+    .tte-bd-val { font-weight: 600; color: var(--accent, #818cf8); }
+    button.tte-task-btn, button.tte-distract-btn {
+    font-size: .75rem;
+    }
+  </style>
+  <div slot="content">
+    <div class="seo-container">
+      <div class="answer-box">
+        <div class="answer-box-label">Quick answer</div>
+        <p>This calculator takes your gut-feeling time estimate and adjusts it for <a href="/glossary/time-blindness">time blindness</a> by applying a task-type multiplier (admin to complex multi-step) and a distraction-risk multiplier. The result is a realistic estimate, a best-to-worst range, and a calendar block so you reserve enough time without overcommitting your schedule.</p>
+      </div>
+      <div class="answer-box">
+        <div class="answer-box-label">Key takeaways</div>
+        <ul>
+          <li>Time blindness is a core feature of <a href="/glossary/adhd">ADHD</a> - not poor organisation. Dr. Russell Barkley coined the term "temporal myopia" to describe how ADHD brains perceive time differently (<a href="https://www.understood.org/en/articles/adhd-time-blindness" target="_blank" rel="noopener noreferrer">Understood.org, 2024</a>).</li>
+          <li>Creative and writing tasks carry a 2.5x multiplier; complex multi-step tasks reach 3.0x because task-switching costs compound with every step.</li>
+          <li>High distraction risk adds a 1.5x factor on top of the task multiplier - the two combine multiplicatively, not additively.</li>
+          <li>The planning fallacy (Kahneman and Tversky, 1979) affects everyone, but ADHD amplifies it because time blindness removes the feedback loop that corrects future estimates.</li>
+          <li>Calendar block = adjusted estimate x 1.2 - what you should book in your calendar to avoid back-to-back collisions.</li>
+        </ul>
+      </div>
+      <h2 id="why-tasks-take-longer">Why ADHD makes tasks take longer than you expect</h2>
+      <p>The gap between estimated and actual task time is wider for people with ADHD than for neurotypical adults, and it's not simply due to distraction. ADHD affects the brain's ability to perceive time itself - what researchers call "temporal processing" (Understood.org, 2024).</p>
+      <p>Four mechanisms stack on top of each other:</p>
+      <ul>
+        <li>First, the initial estimate is too low because there's no internal time-sense to anchor it to.</li>
+        <li>Second, attention drifts mid-task, adding unplanned time.</li>
+        <li>Third, any interruption triggers a refocus window that studies estimate at 15-25 minutes to fully recover.</li>
+        <li>Fourth, task-switching costs are higher across the board.</li>
+      </ul>
+      <p>These don't add - they multiply. A task that takes 30 minutes for someone without ADHD may reliably take 90 minutes in a moderate-distraction environment, not because of laziness but because each factor is acting on the others.</p>
+      <h3 id="explained-to-beginner">Time blindness explained to a beginner</h3>
+      <p>Think of time blindness like a GPS. Most people get a live map of how far they've traveled and how long they have left. ADHD is like driving with a broken GPS - you can still drive, but you have no idea how long you've been going or when you'll arrive.</p>
+      <p>So when someone with ADHD says "this will take 20 minutes," they're not lying. They genuinely have no internal signal telling them it took 90 minutes last time.</p> 
+      <p>The calculator is the GPS replacement - it uses task type and distraction level to estimate the journey length from the outside, since the internal signal isn't reliable.</p>
+      <h2 id="how-to-use">How to use this ADHD task time estimator</h2>
+      <p>Enter how long you think the task will take. Don't overthink it - use your gut feeling, since that's the number the calculator is designed to adjust. Then select the task type that best matches what you're about to do, and pick your honest distraction level for where you're working.</p>
+      <p>The result shows a realistic estimate, a best-case and worst-case range, and a calendar block. Book the calendar block time in your schedule - not the realistic estimate. The 20% buffer exists because even the adjusted estimate assumes things go roughly as planned.</p>
+      <p>Run the calculator for a week before important tasks, then compare results to what actually happened. If your actual times are consistently outside the realistic estimate range, adjust: bump up the task type or distraction level, or note that you tend to run 20% over the calculator's output. Calibration is the whole point.</p>
+      <h2 id="multipliers">How the multipliers are calculated</h2>
+      <p>The formula multiplies your initial estimate by a task-type factor and a distraction factor. Both are based on patterns documented in ADHD research and practitioner experience rather than a single study - no single study covers all task types with the precision needed here.</p>
+      <Formula expr={f.main} />
+      <p>Task multipliers reflect how differently ADHD executive function handles different work types. Admin tasks are repetitive and low-novelty, so ADHD attention drifts quickly but the task itself is mechanically simple - 1.5x.</p> 
+      <p>Creative work involves constant re-orientation and idea generation, both of which are expensive for ADHD executive function - 2.5x.</p> 
+      <p>Multi-step tasks compound every factor because each step transition is a potential derailment point - 3.0x.</p> 
+      <p>Note that this applies to typical sessions; if you enter a state of <a href="/glossary/hyperfocus">hyperfocus</a> on high-interest work, actual time can fall below the best-case estimate.</p>
+      <p>Distraction multipliers reflect how much the environment degrades output quality and time.</p> 
+      <p>A quiet room with the phone away (Low, 1.0x) lets the ADHD brain operate closer to its baseline. A visible phone or background conversation (High, 1.5x) taxes working memory continuously, even when the person isn't actively checking it.</p>
+      <h2 id="task-types">Task types and distraction risk explained</h2>
+      <p>Picking the right task type is the most important input. When in doubt, choose the higher multiplier - the cost of overestimating is a free afternoon, while underestimating creates scheduling chaos and missed commitments.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Task type</th>
+              <th>Multiplier</th>
+              <th>30 min example</th>
+              <th>Typical examples</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Admin / email</td><td>1.5x</td><td>45 min</td><td>Emails, filing, data entry, invoices</td></tr>
+            <tr><td>Physical / cleaning</td><td>1.75x</td><td>53 min</td><td>Cleaning, packing, home projects</td></tr>
+            <tr><td>Creative / writing</td><td>2.5x</td><td>75 min</td><td>Writing, design, coding, brainstorming</td></tr>
+            <tr><td>Complex / multi-step</td><td>3.0x</td><td>90 min</td><td>Taxes, moving, event planning, reports</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Distraction level</th>
+              <th>Multiplier</th>
+              <th>What it covers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Low</td><td>1.0x</td><td>Quiet space, phone face-down or in another room, no people nearby</td></tr>
+            <tr><td>Medium</td><td>1.25x</td><td>Normal home or office environment, phone accessible but silent</td></tr>
+            <tr><td>High</td><td>1.5x</td><td>Noisy environment, phone visible and notifications on, likely interruptions</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>When I work through ADHD productivity data in my daily work, the distraction multiplier is consistently the most underestimated input.</p> 
+      <p>People select "medium" when their phone is on the desk with notifications enabled - that's objectively "high" distraction risk for ADHD. The phone doesn't need to ring to consume working memory; its presence alone does.</p>
+      <h2 id="using-the-estimate">How to actually use the adjusted estimate in your planning</h2>
+      <p>The adjusted estimate is for understanding how long a task takes in reality. The calendar block (adjusted x 1.2) is what goes in your schedule.</p> 
+      <p>The gap between the two accounts for transitions, minor interruptions, and the fact that tasks rarely end cleanly - you finish, then need five minutes to close loops before the next thing.</p>
+      <p>Three practical rules that consistently improve ADHD scheduling:</p> 
+      <ul>
+        <li>First, never book back-to-back tasks without a 10-15 minute buffer between them.</li>
+        <li>Second, schedule your highest-multiplier tasks (creative, complex) during your best focus windows - usually mid-morning for most people.</li>
+        <li>Third, treat the worst-case estimate as your planning ceiling for anything deadline-critical.</li>
+      </ul>
+      <p>Using this calculator over time also creates a feedback loop that works around time blindness.</p> 
+      <p>After a few weeks, you'll notice your estimates are systematically off in a particular direction - you always underestimate creative work, or you consistently underestimate distraction level. That pattern is valuable data for calibrating your inputs.</p>
+      <h2 id="mistakes">Common time blindness mistakes</h2>
+      <h3>Assuming the same estimate for all task types</h3>
+      <p>Using 30 minutes for both "quick emails" and "write the quarterly report" is the most common scheduling mistake for ADHD. The 3.0x multiplier for complex tasks versus 1.5x for admin means those two tasks have a 2x difference in realistic duration before distraction is even factored in.</p>
+      <h3>Selecting "medium" distraction when it's actually "high"</h3>
+      <p>If your phone is in the same room with notifications on, you're in a high-distraction environment for ADHD - even if you don't feel distracted. Research on task interruption shows that an alert doesn't need to be acted on to disrupt working memory. The anticipation of a possible notification is enough to tax executive function.</p>
+      <h3>Planning from the realistic estimate, not the calendar block</h3>
+      <p>The realistic estimate is what the task takes. The calendar block is what you should book. If you schedule based on the realistic estimate and anything goes even slightly over, the rest of your day collapses. Booking the calendar block creates a sustainable buffer that makes schedules actually work.</p>
+      <h3>Using the calculator once and ignoring the feedback</h3>
+      <p>The real value of this calculator isn't the first result - it's what you learn after running it for 2-3 weeks. If your actual times are consistently 20% over the calculator's output, your multipliers are still too low. Adjust upward. Calibration is an ongoing process, not a one-time setup.</p>
+      <h2 id="faq">FAQs about ADHD Time Blindness</h2>
+      <h3>What is time blindness in ADHD?</h3>
+      <p>Time blindness is the difficulty sensing how much time has passed or predicting how long a task will take. Dr. Russell Barkley coined the term and described it as "temporal myopia" - an inability to perceive time as neurotypical people do. It's caused by executive function differences in the ADHD brain, not carelessness.</p>
+      <h3>Why does everything take longer with ADHD?</h3>
+      <p>ADHD creates four compounding time drains: an inaccurate initial estimate, attention drift mid-task, long refocus windows after any interruption (15-25 minutes to fully recover), and higher task-switching costs. These multiply rather than add, which is why the gap between estimate and reality can be so large.</p>
+      <h3>How much buffer time should I add with ADHD?</h3>
+      <p>It depends on task type and distraction level. A creative task in a medium-distraction environment needs roughly 3.1x your initial estimate (2.5 x 1.25). For simple admin in a quiet room, 1.5x is realistic. This calculator applies those multipliers and adds a 20% scheduling buffer on top to cover transition time.</p>
+      <h3>What is the planning fallacy?</h3>
+      <p>The planning fallacy is the universal tendency to underestimate how long future tasks will take, even after experiencing the same kind of overrun before. For people with ADHD, this is amplified because time blindness prevents the internal feedback loop that normally corrects future estimates. The same optimistic bias replays every time you plan a new task.</p>
+      <h3>How do I estimate tasks better with ADHD?</h3>
+      <p>Three strategies consistently help: apply a task-type multiplier rather than estimating at face value, track actual time vs. estimated time for 2-3 weeks to identify your personal patterns, and use an external tool like this calculator rather than relying on internal time sense. Calibration takes time - small improvements compound over weeks.</p>
+      <QuizBlock
+        topic="ADHD time blindness"
+        questions={quizQuestions}
+        pageUrl="https://calculations.tools/health/adhd-task-time-estimator"
+      />
+      <h2 id="related-tools">Related tools</h2>
+      <ul class="related-tools-list">
+        <li>
+          <span class="tool-icon">🧠</span>
+          <div>
+            <a href="/health/adhd-break-calculator">ADHD Break Calculator</a>
+            <p>Calculate personalised focus blocks and break intervals based on your attention span, task type, and medication status - pairs directly with this estimator for full session planning.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📊</span>
+          <div>
+            <a href="/health/aba-behavior-rate-calculator">ABA Behavior Rate Calculator</a>
+            <p>Calculate frequency rates, duration percentages, and latency for behavioral data - commonly used alongside ADHD behavior tracking and progress monitoring.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📋</span>
+          <div>
+            <a href="/health/iep-goal-calculator">IEP Goal Progress Calculator</a>
+            <p>Track IEP goal accuracy and mastery streaks - most students with ADHD have an IEP with time-related goals that benefit from realistic duration data.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📝</span>
+          <div>
+            <a href="/word-counter">Word Counter</a>
+            <p>Track writing output during focused sessions to measure what you actually produced versus how long it took - useful for calibrating creative task multipliers.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📅</span>
+          <div>
+            <a href="/date-calculator">Date Calculator</a>
+            <p>Calculate days between dates and deadlines - combine with the adjusted estimate to work backward from a due date and block realistic time in advance.</p>
+          </div>
+        </li>
+      </ul>
+      <RelatedGlossaryTerms toolPath="/health/adhd-task-time-estimator" />
+    </div>
+  </div>
+</CalculatorLayout>

@@ -749,6 +749,19 @@ export const VIDEO_DATA: Record<string, ToolVideoData> = {
     proTipFix: 'check your distributor agreement - flat-fee distributors like DistroKid let you keep nearly 100%, but revenue-share or label deals often mean you only keep 15-85%, which dramatically changes your effective per-stream rate',
   },
 
+  'adhd-task-time-estimator': {
+    hookProblem: 'figure out how long a task will actually take when your brain keeps telling you it will only be 20 minutes',
+    character: 'Jamie, a 34-year-old freelance designer with ADHD',
+    exampleSetup: "She estimates a client brief will take 30 minutes. It's a creative task - writing and visual thinking - in her home office with her phone on the desk. That's medium-to-high distraction.",
+    formulaPlain: 'adjusted estimate equals your initial estimate times a task-type multiplier times a distraction-risk multiplier',
+    exampleWalkthrough: '30 minutes times 2.5 for creative work equals 75 minutes. Times 1.25 for medium distraction equals 93.75 - rounded to 94 minutes. The calendar block adds 20 percent on top: 113 minutes to book in her schedule.',
+    exampleResult: 'Realistic estimate: 1h 34m. Best case: 1h 10m. Worst case: 2h 7m. Calendar block: 1h 53m.',
+    exampleImplication: "Jamie was about to book a 30-minute slot between two calls. The calculator shows she needs nearly 2 hours - avoiding a situation where she would have been late for the next meeting",
+    notableFeature: 'a "where the extra time goes" breakdown showing what percentage of the gap is from distraction and refocusing, interruption recovery, task transitions, and underestimated scope',
+    proTipMistake: 'selecting medium distraction when your phone is on the desk with notifications on',
+    proTipFix: 'a visible phone with notifications is objectively high distraction for ADHD - even if you don\'t feel distracted, the anticipation of a possible notification taxes working memory continuously. Move the phone to another room and your realistic estimate drops by 25 percent',
+  },
+
   'bmi-calculator-menopause': {
     hookProblem: 'know whether your weight, waist, and menopause history add up to real cardiometabolic risk',
     character: 'Linda, a 57-year-old office manager 5 years past menopause',

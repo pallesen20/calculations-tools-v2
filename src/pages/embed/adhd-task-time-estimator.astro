@@ -1,0 +1,104 @@
+---
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+---
+
+<EmbedLayout title="ADHD Task Time Estimator - calculations.tools">
+  <div style="display:flex;flex-direction:column;gap:0.9rem;padding:1rem;">
+    <div class="bmi-field">
+      <label class="bmi-label" for="tte-estimate">Your time estimate (minutes)</label>
+      <div class="bmi-input-wrap">
+        <input type="text" inputmode="decimal" id="tte-estimate" class="bmi-input" placeholder="e.g. 30" />
+        <span class="bmi-unit-tag">min</span>
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label">Task type</label>
+      <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.25rem;">
+        <button class="tte-task-btn bmi-unit-btn" data-task="admin">Admin / email</button>
+        <button class="tte-task-btn bmi-unit-btn active" data-task="creative">Creative / writing</button>
+        <button class="tte-task-btn bmi-unit-btn" data-task="physical">Physical / cleaning</button>
+        <button class="tte-task-btn bmi-unit-btn" data-task="complex">Complex / multi-step</button>
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label">Distraction risk</label>
+      <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.25rem;">
+        <button class="tte-distract-btn bmi-unit-btn" data-distract="low">Low - quiet, phone away</button>
+        <button class="tte-distract-btn bmi-unit-btn active" data-distract="medium">Medium - normal</button>
+        <button class="tte-distract-btn bmi-unit-btn" data-distract="high">High - noisy / phone visible</button>
+      </div>
+    </div>
+    <div id="tte-result"></div>
+  </div>
+  <script src="/js/adhd-task-time-estimator.js" is:inline></script>
+</EmbedLayout>
+
+<style is:global>
+  .tte-result-main {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .tte-rl {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted, #888);
+    margin-bottom: 0.25rem;
+  }
+  .tte-rv {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--accent, #818cf8);
+    line-height: 1.1;
+  }
+  .tte-rs {
+    font-size: 0.82rem;
+    color: var(--text-muted, #888);
+    margin-top: 0.4rem;
+  }
+  .tte-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-top: 0.6rem;
+  }
+  .tte-block {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 8px;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+  }
+  .tte-block .tte-rv {
+    font-size: 1.3rem;
+  }
+  .tte-breakdown {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-top: 0.6rem;
+  }
+  .tte-bd-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted, #888);
+    margin-bottom: 0.6rem;
+  }
+  .tte-bd-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--border, rgba(255,255,255,0.06));
+    font-size: 0.85rem;
+  }
+  .tte-bd-row:last-child { border-bottom: none; }
+  .tte-bd-label { color: var(--text-muted, #aaa); }
+  .tte-bd-val { font-weight: 600; color: var(--accent, #818cf8); }
+  button.tte-task-btn, button.tte-distract-btn {
+    font-size: .75rem;
+  }
+</style>

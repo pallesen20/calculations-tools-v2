@@ -10448,5 +10448,84 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
     },
   },
+  'time-blindness': {
+    definition: [
+      'Time blindness is the difficulty sensing how much time has passed or accurately predicting how long a task will take. It is a core symptom of ADHD described by Dr. Russell Barkley, who coined the term and also called it "temporal myopia" - an inability to perceive time the way neurotypical people do.',
+      'Unlike poor time management (a skill that can be trained), time blindness is a neurological difference in how the ADHD brain processes temporal information. The brain\'s executive function system, which is responsible for planning, working memory, and self-monitoring, fails to maintain an accurate internal clock during tasks.',
+    ],
+    keyTakeaways: [
+      'Time blindness is caused by executive function differences in the ADHD brain, not carelessness or disorganisation.',
+      'Dr. Russell Barkley coined the term and described it as "temporal myopia" - the inability to see time the way neurotypical people do.',
+      'It affects both retrospective time estimation (how long did that take?) and prospective estimation (how long will this take?).',
+      'The planning fallacy (Kahneman and Tversky, 1979) affects everyone, but ADHD amplifies it because time blindness removes the corrective feedback loop.',
+      'External systems - timers, calendars, task estimators - are more effective than trying to improve internal time sense directly.',
+    ],
+    fastFact: 'Dr. Russell Barkley estimates that people with ADHD experience time as either "now" or "not now" - everything either demands immediate attention or feels infinitely far away. This binary time perception is why both deadlines and long-term planning are so difficult.',
+    beginnerExplain: [
+      'Think of time estimation like a GPS. Most people get a live map showing how far they\'ve traveled and how long remains. Time blindness is like driving with a broken GPS - you can still drive, but you have no idea how long you\'ve been going or when you\'ll arrive.',
+      'When someone with ADHD says "this will take 20 minutes," they\'re not lying. They genuinely have no internal signal telling them it took 90 minutes last time. External tools like the ADHD Task Time Estimator act as a GPS replacement - using task type and distraction level to estimate the journey length from the outside, since the internal signal isn\'t reliable.',
+    ],
+    whenToUse: 'Understanding time blindness is relevant whenever you are planning tasks, scheduling appointments, or trying to understand why estimates are consistently off. The ADHD Task Time Estimator on this site applies task-type and distraction-risk multipliers to adjust initial estimates for time blindness. The ADHD Break Calculator helps structure work sessions so time blindness doesn\'t derail a full workday.',
+    examples: {
+      headers: ['Situation', 'What time blindness does', 'What to do instead'],
+      rows: [
+        ['Estimating a creative task', 'Gut says 30 min; actual time is 90+ min', 'Apply 2.5x creative multiplier'],
+        ['Multi-step project planning', 'Each step "feels" short; total is vastly underestimated', 'Apply 3.0x multiplier; plan from actual past data'],
+        ['Responding to an email', '"Quick task" turns into 45 minutes', 'Time-box with a visible countdown timer'],
+        ['Getting ready to leave', 'Leaves 10 min early; always late', 'Set departure alarms 20 min before the real departure time'],
+      ],
+    },
+    pitfalls: 'The most common mistake is trying to fix time blindness by "trying harder" or setting intentions. Because it is neurological, effort alone rarely solves it. The productive approach is to use external systems (timers, task estimators, structured schedules) rather than trying to improve internal time sense. Another common pitfall is selecting too-low distraction risk in a task estimator - a phone in the same room with notifications on is "high" distraction for ADHD, even if it feels manageable.',
+    faqs: [
+      { q: 'Is time blindness the same as poor time management?', a: 'No. Poor time management is a skill deficit that improves with practice and organisation strategies. Time blindness is a neurological difference in temporal processing caused by ADHD\'s executive function deficits. You can teach someone to use a calendar, but that doesn\'t fix the underlying inability to feel how time is passing.' },
+      { q: 'Can time blindness be treated?', a: 'It can be managed but not fully corrected. Stimulant ADHD medications improve executive function broadly and reduce the severity of time blindness for many people. External scaffolding - visible clocks, countdown timers, structured schedules, and task estimators - compensates for the impaired internal time sense. Behavioral coaching on time-awareness habits also helps.' },
+      { q: 'Does everyone with ADHD experience time blindness?', a: 'Time blindness is widely reported as one of the most consistent ADHD experiences, but severity varies considerably. Some adults with ADHD develop strong compensatory systems over decades that mask the underlying deficit. Others find it one of the most impairing features of their ADHD. It is not unique to any ADHD subtype.' },
+      { q: 'How is time blindness different from hyperfocus?', a: 'They are related but different. Time blindness is the inability to sense time passing, which makes estimates inaccurate. Hyperfocus is a state of intense absorption where time passes without awareness. During hyperfocus, time blindness is at its most extreme - hours can disappear. Outside of hyperfocus, time blindness still affects planning even when focus is not elevated.' },
+    ],
+    quiz: {
+      topic: 'time blindness',
+      questions: [
+        {
+          q: 'Who coined the term "time blindness" in ADHD research?',
+          options: ['Dr. Edward Hallowell', 'Dr. Russell Barkley', 'Dr. Daniel Amen', 'Dr. Thomas Brown'] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Dr. Russell Barkley, one of the leading ADHD researchers, coined "time blindness" and also described it as "temporal myopia" - an inability to perceive time the way neurotypical people do.',
+        },
+        {
+          q: 'Time blindness is best described as:',
+          options: [
+            'A skill gap that can be fixed with better planning habits',
+            'A neurological difference in how the ADHD brain processes temporal information',
+            'A temporary symptom that improves with age in all ADHD adults',
+            'A side effect of stimulant ADHD medication',
+          ] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Time blindness is caused by executive function differences in the ADHD brain, not by poor habits or lack of effort. This distinction matters because it means external systems (timers, estimators, calendars) are more effective than simply trying harder.',
+        },
+        {
+          q: 'According to Russell Barkley, how do people with ADHD experience time?',
+          options: [
+            'As moving faster than it actually is',
+            'As "now" or "not now" - no gradient in between',
+            'As slower than it actually is during boring tasks',
+            'As unpredictable but essentially accurate on average',
+          ] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Barkley describes ADHD time perception as binary: things are either happening now and demanding attention, or they are "not now" and feel infinitely distant. This is why both immediate deadlines and long-term planning are especially hard with ADHD.',
+        },
+        {
+          q: 'Which external tool best compensates for time blindness during task planning?',
+          options: [
+            'Setting good intentions the night before',
+            'Working from memory of how long tasks took previously',
+            'Using a task time estimator that applies task-type and distraction multipliers',
+            'Scheduling tasks in alphabetical order',
+          ] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'Because internal time sense is unreliable with ADHD, external tools that apply structured multipliers to initial estimates work better than relying on memory or intention. The ADHD Task Time Estimator on this site applies exactly these multipliers.',
+        },
+      ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
+    },
+  },
 
 };
