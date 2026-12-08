@@ -1,0 +1,458 @@
+---
+import CalculatorLayout from '../../layouts/CalculatorLayout.astro';
+import type { Source } from '../../components/Sources.astro';
+import HealthDisclaimer from '../../components/HealthDisclaimer.astro';
+import QuizBlock from '../../components/QuizBlock.astro';
+import RelatedGlossaryTerms from '../../components/RelatedGlossaryTerms.astro';
+
+const tocItems = [
+  { id: 'how-to-use',         label: 'How to use this calculator' },
+  { id: 'what-is-adhd-tax',   label: 'What is the ADHD tax?' },
+  { id: 'explained-to-beginner', label: 'Explained to a beginner' },
+  { id: 'seven-categories',   label: 'The 7 cost categories' },
+  { id: 'why-it-happens',     label: 'Why ADHD creates these costs' },
+  { id: 'reduce',             label: 'How to reduce your ADHD tax' },
+  { id: 'faq',                label: 'FAQs' },
+  { id: 'quiz',               label: 'Quiz: test your knowledge' },
+  { id: 'related-tools',      label: 'Related tools' },
+];
+
+const quizQuestions = [
+  {
+    q: 'According to a Monzo/YouGov survey cited on this page, roughly what percentage of UK adults with ADHD report losing around £1,600 per year to ADHD-related costs?',
+    options: ['About 20%', 'About 40%', 'About 60%', 'About 80%'] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'The Monzo/YouGov survey found that about 60% of UK adults with ADHD report losing roughly £1,600 (around $2,000) per year to ADHD-related expenses - covering late fees, unused subscriptions, duplicate purchases, and similar costs.',
+  },
+  {
+    q: 'Which of the 7 ADHD tax categories typically has the highest annual cost range according to ADD.org\'s estimates?',
+    options: ['Unused subscriptions ($100-$600)', 'Spoiled groceries ($700-$1,500)', 'Impulse purchases ($300-$1,500+)', 'Late fees ($150-$1,200+)'] as [string, string, string, string],
+    correct: 2 as const,
+    explanation: 'Impulse purchases ($300-$1,500+) and spoiled groceries ($700-$1,500) tie as the highest-range categories in ADD.org\'s estimates. The plus sign on impulse purchases means it has no upper cap - some people report much higher amounts depending on hyperfocus spending patterns.',
+  },
+  {
+    q: 'The ADHD tax is caused primarily by which ADHD executive function deficit?',
+    options: [
+      'Low intelligence or poor financial education',
+      'Deficits in working memory, planning, impulse control, and time perception',
+      'A deliberate lifestyle choice',
+      'Side effects of ADHD medication',
+    ] as [string, string, string, string],
+    correct: 1 as const,
+    explanation: 'The ADHD tax stems from executive function deficits - specifically working memory (forgetting to pay bills), impulse control (unplanned purchases), planning (buying food that spoils), and time perception (missing appointment windows). These are neurological, not character, deficits.',
+  },
+  {
+    q: 'What percentage of adults with ADHD struggle with debt compared to adults without ADHD, according to the Monzo/YouGov data?',
+    options: ['About 11% vs 5%', 'About 31% vs 11%', 'About 50% vs 25%', 'About 20% vs 20%'] as [string, string, string, string],
+    correct: 1 as const,
+    explanation: 'The Monzo/YouGov survey found that about 31% of adults with ADHD struggle with debt, compared to about 11% of adults without ADHD - roughly three times the rate. Late fees and missed payment deadlines are primary contributors.',
+  },
+  {
+    q: 'Which strategy is most directly effective at eliminating the late fees and missed payment category?',
+    options: [
+      'Setting a weekly reminder to review all bills',
+      'Setting up automatic payments for all fixed bills',
+      'Moving all bills to the same due date',
+      'Keeping a bill-tracking spreadsheet',
+    ] as [string, string, string, string],
+    correct: 1 as const,
+    explanation: 'Automatic payments remove the working memory demand entirely - there is nothing to remember. Weekly reminders and spreadsheets still require the person to act on the memory, which is exactly what ADHD executive function deficits make unreliable. Automation is the highest-leverage fix for this category.',
+  },
+] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[];
+
+const sources: Source[] = [
+  {
+    author: 'ADDA - Attention Deficit Disorder Association',
+    title: 'ADHD Tax',
+    journal: 'ADD.org',
+    year: 2024,
+    url: 'https://add.org/adhd-tax/',
+  },
+  {
+    author: 'Understood Team',
+    title: 'What Is the ADHD Tax?',
+    journal: 'Understood.org',
+    year: 2024,
+    url: 'https://www.understood.org/en/articles/adhd-tax',
+  },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ADHD Tax Calculator",
+    "url": "https://calculations.tools/health/adhd-tax-calculator",
+    "description": "Estimates the annual financial cost of living with ADHD across 7 categories: late fees, unused subscriptions, duplicate purchases, impulse spending, food waste, missed appointments, and expedited shipping.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to use the ADHD Tax Calculator",
+    "description": "Estimate your annual ADHD-related financial costs by entering amounts across 7 categories.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Enter late fees and missed payments", "text": "Add up any late payment fees, additional interest charges, or penalty fees you paid in the last 12 months due to forgotten or delayed payments." },
+      { "@type": "HowToStep", "position": 2, "name": "Enter unused subscriptions", "text": "Think through streaming services, apps, gym memberships, or any recurring charges you forgot you had or stopped using but kept paying for." },
+      { "@type": "HowToStep", "position": 3, "name": "Enter replacing lost items", "text": "Add up money spent replacing keys, wallets, glasses, AirPods, or any other items you misplaced and had to repurchase." },
+      { "@type": "HowToStep", "position": 4, "name": "Enter impulse purchases rarely used", "text": "Estimate how much you spent on items bought on impulse - especially hobby supplies, gadgets, or clothing - that you rarely or never used." },
+      { "@type": "HowToStep", "position": 5, "name": "Enter food waste and other categories", "text": "Add grocery spending on food that expired before use, missed appointment fees, and expedited shipping from last-minute ordering. Leave any categories at zero if they don't apply." },
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the ADHD tax?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The ADHD tax is the extra money people with ADHD spend due to executive function deficits - including late fees from missed payment deadlines, unused subscriptions, duplicate purchases from lost items, impulse spending, food waste, and missed appointment fees. A Monzo/YouGov survey found around 60% of UK adults with ADHD lose roughly $2,000 per year to these costs." }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does the ADHD tax cost per year?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Individual estimates range from several hundred to several thousand dollars per year. A Take Control ADHD survey found more than half of respondents report losing over $1,000 per year. ADD.org's category-by-category breakdown puts the common range at roughly $1,350 to $6,800 per year when all 7 cost categories are totaled, though individual results vary widely." }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the ADHD tax real?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. The ADHD tax is well-documented across multiple surveys and research studies. A Monzo/YouGov survey found about 60% of UK adults with ADHD report around $2,000 in annual ADHD-related costs. Research also shows adults with ADHD are about three times more likely to struggle with debt (31% vs 11%) compared to adults without ADHD." }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the main categories of the ADHD tax?",
+        "acceptedAnswer": { "@type": "Answer", "text": "ADD.org identifies seven main categories: late fees and additional interest ($150-$1,200+), unused subscriptions and memberships ($100-$600), duplicate purchases from replacing lost items ($100-$500), impulse spending on rarely-used purchases ($300-$1,500+), spoiled groceries and food waste ($700-$1,500), missed appointment and cancellation fees, and expedited shipping costs from last-minute ordering." }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I reduce my ADHD tax?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The highest-leverage fixes are category-specific: set up automatic payments to eliminate late fees entirely; audit subscriptions monthly using a service like Rocket Money; keep a designated spot for high-value items to reduce replacement costs; and add 24-48 hours between wanting and buying impulsive purchases. Tackling the two highest-cost categories first produces the fastest results." }
+      }
+    ]
+  }
+];
+---
+<CalculatorLayout
+  title="ADHD Tax Calculator"
+  metaTitle="ADHD Tax Calculator | Calculate annual ADHD-related costs"
+  description="Calculate your annual ADHD tax: late fees, unused subscriptions, lost items, impulse purchases, food waste, and missed appointments. See your 5-year and 10-year cost and how you compare."
+  canonical="https://calculations.tools/health/adhd-tax-calculator"
+  tocItems={tocItems}
+  embedSlug="adhd-tax-calculator"
+  schema={schema}
+  reviewerKey="nikki"
+  sources={sources}
+  ogFormula="ADHD Tax = late fees + unused subs + lost items + impulse buys + food waste + missed appointments + shipping"
+  ogExample="$180 late fees + $240 subscriptions + $150 lost items + $400 impulse + $600 groceries = $1,570/year"
+>
+  <div slot="calculator">
+    <section class="calculator-interface">
+      <div class="calculator-container" style="display:flex;flex-direction:column;gap:0.75rem;">
+        <div class="calculator-header">
+          <h2>ADHD Tax Calculator</h2>
+          <p>Enter your estimates for the past 12 months. Leave any category at zero if it doesn't apply.</p>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-currency">Currency</label>
+          <div class="atx-currency-wrap">
+            <select id="atx-currency" class="atx-currency-select" aria-label="Currency"></select>
+            <svg class="atx-currency-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2 4 6 8 10 4"/></svg>
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-late-fees">Late fees & missed payment interest</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-late-fees" class="bmi-input" placeholder="e.g. 180" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-subscriptions">Unused subscriptions & memberships</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-subscriptions" class="bmi-input" placeholder="e.g. 240" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-duplicate">Replacing lost or misplaced items</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-duplicate" class="bmi-input" placeholder="e.g. 150" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-impulse">Impulse purchases rarely or never used</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-impulse" class="bmi-input" placeholder="e.g. 400" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-groceries">Spoiled groceries & food waste</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-groceries" class="bmi-input" placeholder="e.g. 600" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-appointments">Missed appointment & cancellation fees</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-appointments" class="bmi-input" placeholder="e.g. 120" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div class="bmi-field">
+          <label class="bmi-label" for="atx-shipping">Expedited & last-minute shipping</label>
+          <div class="bmi-input-wrap">
+            <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+            <input type="text" inputmode="decimal" id="atx-shipping" class="bmi-input" placeholder="e.g. 80" style="border-radius:0 8px 8px 0;" />
+          </div>
+        </div>
+        <div id="atx-result"></div>
+        <HealthDisclaimer />
+      </div>
+    </section>
+    <script src="/js/adhd-tax-calculator.js" is:inline></script>
+  </div>
+  <style is:global>
+    .atx-currency-wrap { position: relative; }
+    .atx-currency-select {
+      width: 100%;
+      padding: 0.55rem 2.2rem 0.55rem 0.75rem;
+      background: rgba(167,139,250,0.15);
+      border: 1px solid rgba(167,139,250,0.45);
+      border-radius: 8px;
+      color: white;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      letter-spacing: 0.03em;
+    }
+    .atx-currency-select:focus { outline: none; border-color: rgba(167,139,250,0.8); background: rgba(167,139,250,0.22); }
+    .atx-currency-chevron { pointer-events: none; position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%); color: rgba(167,139,250,0.9); }
+    .atx-result-main {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .atx-rl {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted, #888);
+      margin-bottom: 0.25rem;
+    }
+    .atx-rv {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--accent, #818cf8);
+      line-height: 1.1;
+    }
+    .atx-rs {
+      font-size: 0.82rem;
+      color: var(--text-muted, #888);
+      margin-top: 0.4rem;
+    }
+    .atx-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.6rem;
+      margin-top: 0.6rem;
+    }
+    .atx-block {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 8px;
+      padding: 0.75rem 0.5rem;
+      text-align: center;
+    }
+    .atx-rv2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent, #818cf8);
+      margin-top: 0.2rem;
+    }
+    .atx-rv2-sm { font-size: 0.9rem; }
+    .atx-breakdown {
+      background: var(--surface-2, #1e1e2e);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 0.6rem;
+    }
+    .atx-bd-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted, #888);
+      margin-bottom: 0.6rem;
+    }
+    .atx-bd-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.3rem 0;
+      border-bottom: 1px solid var(--border, rgba(255,255,255,0.06));
+      font-size: 0.85rem;
+    }
+    .atx-bd-row:last-child { border-bottom: none; }
+    .atx-bd-label { color: var(--text-muted, #aaa); }
+    .atx-bd-right { display: flex; gap: 0.75rem; align-items: center; }
+    .atx-bd-pct { color: var(--text-muted, #888); font-size: 0.78rem; }
+    .atx-bd-val { font-weight: 600; color: var(--accent, #818cf8); }
+  </style>
+  <div slot="content">
+    <div class="seo-container">
+      <div class="answer-box">
+        <div class="answer-box-label">Quick answer</div>
+        <p>The <a href="/glossary/adhd-tax">ADHD tax</a> is the real money lost each year to ADHD executive function deficits: late payment fees, forgotten subscriptions, replacing lost items, impulse purchases, spoiled groceries, missed appointments, and last-minute shipping.</p> 
+        <p>This calculator adds them up, compares your total to documented averages, and shows the 10-year cost so the impact is visible.</p>
+      </div>
+      <div class="answer-box">
+        <div class="answer-box-label">Key takeaways</div>
+        <ul>
+          <li>Around 60% of UK adults with ADHD report losing roughly £1,600 (<a href="/conversion/currency-converter/gbp-to-usd">about $2,000</a>) per year to ADHD-related costs (<a href="https://monzo.com/help/your-needs/adhd-support" target="_blank" rel="noopener noreferrer">Monzo/YouGov survey</a> via ADD.org, 2024).</li>
+          <li>More than half of ADHD adults report losing $1,000+ per year in a Take Control ADHD reader poll (<a href="https://add.org/adhd-tax/" target="_blank" rel="noopener noreferrer">ADD.org, 2024</a>).</li>
+          <li>Adults with ADHD are about 3x more likely to struggle with debt than adults without ADHD - 31% vs 11% (Monzo/YouGov via ADD.org, 2024).</li>
+          <li>The 7 categories each have a documented range: spoiled groceries alone can run $700-$1,500 per year, and impulse purchases $300-$1,500+.</li>
+          <li>Automation eliminates the late fees category entirely - it removes the working memory demand rather than managing it.</li>
+        </ul>
+      </div>
+      <h2 id="what-is-adhd-tax">What is the ADHD tax and how much does it really cost?</h2>
+      <p>The ADHD tax is the cumulative financial cost of living with ADHD's executive function deficits. It is not an actual tax but an informal term for the extra money spent due to working memory failures, impulse control challenges, and difficulty planning ahead.</p> 
+      <p><a href="https://add.org/adhd-tax/" target="_blank" rel="noopener noreferrer">ADD.org</a> estimates the most common cost range at $1,350 to $6,800 per year across the seven main categories.</p>
+      <p>The term became widely used in the ADHD community on social media around 2022-2023, but the underlying costs have been documented in research for decades.</p> 
+      <p>A <a href="https://monzo.com/help/your-needs/adhd-support" target="_blank" rel="noopener noreferrer">Monzo/YouGov survey</a> found that around 60% of UK adults with ADHD lose roughly £1,600 (about $2,000) per year. Adults with ADHD are also about three times more likely to carry debt than adults without ADHD - 31% vs 11%.</p>
+      <p>These are not lifestyle choices. Each category maps directly to a specific executive function deficit: late fees come from working memory failures, impulse purchases from poor inhibitory control, spoiled groceries from planning difficulties, and replaced lost items from poor spatial working memory.</p>
+      <h3 id="explained-to-beginner">ADHD tax explained to a beginner</h3>
+      <p>Imagine you hired a personal assistant to remind you of every bill, cancel subscriptions you forgot about, track your keys, and stop you before impulse-buying a guitar at midnight. That assistant would cost a few thousand dollars a year.</p> 
+      <p>The ADHD tax is what you pay instead - the cost of not having that assistant, spread across dozens of small losses each month.</p>
+      <p>Most people don't notice because no single charge is dramatic. A $35 late fee here, a $12/month streaming service forgotten there, $60 replacing headphones you lost. It's only when you total a full year that the number becomes hard to ignore.</p>
+      <p class="also-see">Also see: <a href="/glossary/adhd">What is ADHD?</a></p>
+      <h2 id="how-to-use">How to use this ADHD tax calculator</h2>
+      <p>Enter your best estimate for each category over the past 12 months. Use bank statements or credit card histories for accuracy rather than memory - ADHD makes retrospective cost recall unreliable by definition. Leave any category at zero if it genuinely doesn't apply; don't inflate estimates to feel relatable.</p>
+      <p>The result shows your annual total, a comparison to documented averages, and 5- and 10-year projections. The 10-year number is intentionally visible - a $1,500/year ADHD tax becomes $15,000 <a href="/finance/inflation-calculator">over a decade</a>, which puts the category-level fixes in proportion.</p> 
+      <p>A $30/month subscription audit that saves $200/year has a real <a href="/glossary/opportunity-cost">opportunity cost</a> impact - that money could be invested rather than silently lost.</p>
+      <p>Once you have your total, sort the categories by cost and tackle the top one or two. The late fees category is the fastest win because it can be fully eliminated with automation rather than managed with willpower.</p>
+      <p class="also-see">Also see our <a href="/conversion/currency-converter">currency converter</a></p>
+      <h2 id="seven-categories">The 7 ADHD tax categories</h2>
+      <p>ADD.org documents seven main cost categories, each tied to a different ADHD executive function deficit. The ranges below are from ADD.org's 2024 breakdown and reflect common annual spending, not worst-case scenarios.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Typical annual range</th>
+              <th>ADHD deficit driving it</th>
+              <th>Example costs</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Late fees & interest</td><td>$150-$1,200+</td><td>Working memory, time blindness</td><td>Credit card late fees, <a href="/finance/loan-payment-calculator">loan penalties</a>, overdraft charges</td></tr>
+            <tr><td>Unused subscriptions</td><td>$100-$600</td><td>Working memory, task completion</td><td>Streaming, apps, gym memberships, software</td></tr>
+            <tr><td>Replacing lost items</td><td>$100-$500</td><td>Spatial working memory</td><td>Keys, AirPods, glasses, books, tools</td></tr>
+            <tr><td>Impulse purchases</td><td>$300-$1,500+</td><td>Impulse control, dopamine-seeking</td><td>Hobby supplies, gadgets, clothes, equipment</td></tr>
+            <tr><td>Spoiled groceries</td><td>$700-$1,500</td><td>Planning, task initiation</td><td>Fresh produce, meat, prepared meals never cooked</td></tr>
+            <tr><td>Missed appointments</td><td>Variable</td><td>Time blindness, working memory</td><td>Doctor no-show fees, cancellation charges</td></tr>
+            <tr><td>Expedited shipping</td><td>Variable</td><td>Planning, task initiation</td><td>Next-day delivery because you forgot until the last minute</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <blockquote class="blockquote-observation">
+      <p>When I review these categories with people who've tracked their spending carefully, the spoiled groceries number consistently surprises them most. It's large because it's invisible - fresh food that goes bad feels like a small loss each time, but at $600-$1,000 per year it's often the second or third biggest category.</p>
+      </blockquote>
+      <h2 id="why-it-happens">Why ADHD symptoms create these specific costs</h2>
+      <p>Each ADHD tax category traces to a specific brain difference, not a character flaw. Working memory failures mean bill due dates don't stay active in consciousness until the moment action is needed.</p> 
+      <p>Inhibitory control deficits mean the gap between wanting something and buying it collapses. Time perception differences (<a href="/glossary/time-blindness">time blindness</a>) mean appointment times arrive faster than expected.</p>
+      <p>Impulse purchases often follow a <a href="/glossary/hyperfocus">hyperfocus-interest</a> pattern: the person becomes absorbed in a new hobby, buys extensively for it, then when the hyperfocus shifts - often within days or weeks - the equipment sits unused.</p> 
+      <p>The interest was real. The purchase wasn't impulsive in the moment. But the dopamine-driven excitement didn't accurately predict future engagement.</p>
+      <p>Spoiled groceries happen for a different reason: task initiation difficulty.</p> 
+      <p>Buying food requires a planning step (what will I cook?), but actually cooking requires another planning step (gather ingredients, start at the right time). Both are effortful for ADHD. So the food gets bought with good intentions and then never starts the cooking pipeline.</p>
+      <h2 id="reduce">How to reduce your ADHD tax</h2>
+      <p>The most effective strategies remove the working memory demand entirely rather than trying to manage it better. For each category, there's a highest-leverage fix that works with ADHD rather than against it.</p>
+      <div class="responsive-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Highest-leverage fix</th>
+              <th>Why it works</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Late fees</td><td>Set up automatic payments for every fixed bill</td><td>Removes the working memory demand entirely</td></tr>
+            <tr><td>Unused subscriptions</td><td>Monthly subscription audit (use Rocket Money or Truebill)</td><td>Finds and cancels what you can't remember</td></tr>
+            <tr><td>Lost items</td><td>Tile or AirTag every high-value frequently-lost item</td><td>Replaces spatial memory with a searchable signal</td></tr>
+            <tr><td>Impulse purchases</td><td>24-48 hour rule: add to wishlist, don't buy until tomorrow</td><td>Interrupts the dopamine spike that drives the purchase</td></tr>
+            <tr><td>Spoiled groceries</td><td>Meal kit or pre-planned weekly shop with a fixed rotation</td><td>Removes the planning step that blocks cooking initiation</td></tr>
+            <tr><td>Missed appointments</td><td>Calendar + 2 phone alarms (24hr and 1hr before)</td><td>Double redundancy for time blindness</td></tr>
+            <tr><td>Expedited shipping</td><td>Keep a master shopping list; order weekly not as-needed</td><td>Breaks the last-minute trigger</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>In my experience working with ADHD productivity systems, the late fees fix has the fastest payoff.</p> 
+      <p>Setting up 5-10 automatic payments in one afternoon eliminates that category permanently - no ongoing effort required. It's the only <a href="/glossary/adhd-tax">ADHD tax category</a> that can be reduced to zero through a one-time action.</p>
+      <h2 id="faq">FAQs about the ADHD tax and how to reduce it</h2>
+      <h3>What is the ADHD tax?</h3>
+      <p>The ADHD tax is the extra money spent each year due to ADHD executive function deficits: late fees, forgotten subscriptions, replacing lost items, impulse buys, spoiled groceries, missed appointments, and last-minute shipping. The term is informal but well-documented. Around 60% of UK adults with ADHD report losing roughly $2,000 per year to these costs (Monzo/YouGov via ADD.org, 2024).</p>
+      <h3>How much does the ADHD tax cost per year?</h3>
+      <p>Individual totals range from a few hundred to several thousand dollars per year. ADD.org's category-by-category estimates sum to a range of roughly $1,350 to $6,800+ per year when all 7 categories apply. More than half of adults with ADHD in one reader poll reported losing over $1,000 per year. This calculator helps you find your personal total using your own data.</p>
+      <h3>Is the ADHD tax real?</h3>
+      <p>Yes. Multiple surveys document it. A Monzo/YouGov survey found around 60% of UK adults with ADHD report roughly $2,000 in annual costs. Adults with ADHD are about three times more likely to carry debt than adults without ADHD (31% vs 11%). These costs are caused by specific executive function deficits, not personal carelessness.</p>
+      <h3>What are the main categories of the ADHD tax?</h3>
+      <p>ADD.org documents seven: late fees and interest ($150-$1,200+/yr), unused subscriptions ($100-$600/yr), duplicate purchases from lost items ($100-$500/yr), impulse spending ($300-$1,500+/yr), spoiled groceries ($700-$1,500/yr), missed appointment fees, and expedited shipping. Each maps to a specific ADHD executive function deficit rather than general poor financial habits.</p>
+      <h3>How can I reduce my ADHD tax?</h3>
+      <p>Focus on the two highest-cost categories first. Automatic payments eliminate the late fees category completely. A monthly subscription audit (using Rocket Money or similar) catches forgotten charges. Item trackers (Tile, AirTag) replace spatial working memory for frequently lost objects. The 24-hour wait rule interrupts impulse purchases. These are system fixes, not willpower fixes - which is why they work.</p>
+      <QuizBlock
+        topic="the ADHD tax"
+        questions={quizQuestions}
+        pageUrl="https://calculations.tools/health/adhd-tax-calculator"
+      />
+      <h2 id="related-tools">Related tools</h2>
+      <ul class="related-tools-list">
+        <li>
+          <span class="tool-icon">⏱️</span>
+          <div>
+            <a href="/health/adhd-task-time-estimator">ADHD Task Time Estimator</a>
+            <p>Adjust your task time estimates for time blindness - the same planning deficit that drives missed appointments and expedited shipping costs.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">🧠</span>
+          <div>
+            <a href="/health/adhd-break-calculator">ADHD Break Calculator</a>
+            <p>Calculate personalised focus blocks and break intervals - structuring your work day reduces task initiation failures that lead to last-minute rushes.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">💰</span>
+          <div>
+            <a href="/finance/compound-interest-calculator">Compound Interest Calculator</a>
+            <p>See what your annual ADHD tax could grow to if invested instead - useful context for the 10-year cost figure.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">📈</span>
+          <div>
+            <a href="/finance/roi-calculator">ROI Calculator</a>
+            <p>Calculate the return on investing in ADHD management tools, trackers, or coaching versus your current annual ADHD tax.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tool-icon">💵</span>
+          <div>
+            <a href="/finance/pay-raise-calculator">Pay Raise Calculator</a>
+            <p>See how much your take-home increases with a raise - relevant because ADHD also carries a documented income gap alongside the direct costs.</p>
+          </div>
+        </li>
+      </ul>
+      <RelatedGlossaryTerms toolPath="/health/adhd-tax-calculator" />
+    </div>
+  </div>
+</CalculatorLayout>

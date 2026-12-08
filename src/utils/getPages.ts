@@ -845,6 +845,16 @@ const entries: Entry[] = [
     short: 'Realistic task durations adjusted for time blindness',
   },
   {
+    path: '/health/adhd-tax-calculator',
+    title: 'ADHD Tax Calculator - Annual Cost of ADHD',
+    description: 'Calculate your annual ADHD tax: late fees, unused subscriptions, lost items, impulse purchases, food waste, and missed appointments. See your 5-year and 10-year cost and how you compare.',
+    changefreq: 'monthly',
+    priority: 0.9,
+    lastmod: '2026-12-07',
+    icon: '💸',
+    short: 'Annual financial cost of ADHD symptoms',
+  },
+  {
     path: '/health/corrected-age-calculator',
     title: 'Corrected Age Calculator for Premature Babies',
     description: 'Calculate the corrected (adjusted) age for a premature baby. Enter date of birth and gestational age to get corrected age, prematurity category, and when to switch to chronological age.',
@@ -2491,6 +2501,7 @@ const HEALTH_GROUPS: Record<string, string> = {
   'corrected-age-calculator':              'Psychology',
   'adhd-break-calculator':                'Psychology',
   'adhd-task-time-estimator':             'Psychology',
+  'adhd-tax-calculator':                  'Psychology',
   'iep-goal-calculator':                  'Psychology',
   'child-developmental-age-calculator':   'Psychology',
 };

@@ -30,8 +30,8 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     siteCategory: 'Health',
     reviewer: 'nikki',
     shortDef: 'ADHD is a neurodevelopmental condition characterized by persistent patterns of inattention, hyperactivity, and impulsivity that interfere with daily functioning. It affects approximately 5-7% of children and 2-5% of adults worldwide. The core deficit is in regulating attention voluntarily, not in the raw capacity to focus.',
-    relatedTools: ['/health/adhd-break-calculator', '/health/adhd-task-time-estimator'],
-    relatedTerms: ['pomodoro-technique', 'applied-behavior-analysis', 'time-blindness', 'hyperfocus'],
+    relatedTools: ['/health/adhd-break-calculator', '/health/adhd-task-time-estimator', '/health/adhd-tax-calculator'],
+    relatedTerms: ['pomodoro-technique', 'applied-behavior-analysis', 'time-blindness', 'hyperfocus', 'adhd-tax'],
   },
   {
     slug: 'arithmetic',
@@ -1026,7 +1026,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     category: 'Psychology',
     siteCategory: 'Health',
     shortDef: 'Hyperfocus is a state of intense, prolonged concentration on a single task, most commonly associated with ADHD. It appears to contradict ADHD\'s hallmark inattentiveness but reflects the same inconsistent attention system: ADHD attention is not simply short, it is variable - capable of complete absorption on high-interest tasks and near-inability to sustain focus on low-interest ones.',
-    relatedTools: ['/health/adhd-break-calculator', '/health/adhd-task-time-estimator'],
+    relatedTools: ['/health/adhd-break-calculator', '/health/adhd-task-time-estimator', '/health/adhd-tax-calculator'],
     relatedTerms: ['applied-behavior-analysis', 'adhd', 'time-blindness'],
   },
   {
@@ -1562,6 +1562,17 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     formula: '$$\\text{ROAS} = \\frac{\\text{Revenue}}{\\text{Ad Spend}}$$',
     relatedTools: ['/finance/bfcm-calculator', '/finance/roi-calculator'],
     relatedTerms: ['roi', 'cpm', 'customer-lifetime-value', 'gross-profit-margin'],
+  },
+  {
+    slug: 'adhd-tax',
+    term: 'ADHD Tax',
+    letter: 'A',
+    category: 'Psychology',
+    siteCategory: 'Health',
+    reviewer: 'nikki',
+    shortDef: 'The ADHD tax is the cumulative annual financial cost of living with ADHD executive function deficits: late payment fees, forgotten subscriptions, replacing lost items, impulse purchases, spoiled groceries, missed appointments, and expedited shipping. Around 60% of UK adults with ADHD report losing roughly £1,600 per year to these costs.',
+    relatedTools: ['/health/adhd-tax-calculator', '/health/adhd-break-calculator', '/health/adhd-task-time-estimator'],
+    relatedTerms: ['adhd', 'time-blindness', 'hyperfocus'],
   },
   {
     slug: 'time-blindness',

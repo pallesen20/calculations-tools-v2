@@ -1,0 +1,156 @@
+---
+import EmbedLayout from '../../layouts/EmbedLayout.astro';
+---
+
+<EmbedLayout title="ADHD Tax Calculator - calculations.tools">
+  <div style="display:flex;flex-direction:column;gap:0.75rem;padding:1rem;">
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-currency">Currency</label>
+      <div class="atx-currency-wrap">
+        <select id="atx-currency" class="atx-currency-select" aria-label="Currency"></select>
+        <svg class="atx-currency-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="2 4 6 8 10 4"/></svg>
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-late-fees">Late fees & missed payment interest</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-late-fees" class="bmi-input" placeholder="e.g. 180" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-subscriptions">Unused subscriptions & memberships</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-subscriptions" class="bmi-input" placeholder="e.g. 240" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-duplicate">Replacing lost or misplaced items</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-duplicate" class="bmi-input" placeholder="e.g. 150" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-impulse">Impulse purchases rarely or never used</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-impulse" class="bmi-input" placeholder="e.g. 400" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-groceries">Spoiled groceries & food waste</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-groceries" class="bmi-input" placeholder="e.g. 600" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-appointments">Missed appointment & cancellation fees</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-appointments" class="bmi-input" placeholder="e.g. 120" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div class="bmi-field">
+      <label class="bmi-label" for="atx-shipping">Expedited & last-minute shipping</label>
+      <div class="bmi-input-wrap">
+        <span class="bmi-unit-tag atx-sym" style="border-radius:8px 0 0 8px;padding-right:0.4rem;">$</span>
+        <input type="text" inputmode="decimal" id="atx-shipping" class="bmi-input" placeholder="e.g. 80" style="border-radius:0 8px 8px 0;" />
+      </div>
+    </div>
+    <div id="atx-result"></div>
+  </div>
+  <script src="/js/adhd-tax-calculator.js" is:inline></script>
+</EmbedLayout>
+
+<style is:global>
+  .atx-currency-wrap { position: relative; }
+  .atx-currency-select {
+    width: 100%;
+    padding: 0.55rem 2.2rem 0.55rem 0.75rem;
+    background: rgba(167,139,250,0.15);
+    border: 1px solid rgba(167,139,250,0.45);
+    border-radius: 8px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    letter-spacing: 0.03em;
+  }
+  .atx-currency-select:focus { outline: none; border-color: rgba(167,139,250,0.8); background: rgba(167,139,250,0.22); }
+  .atx-currency-chevron { pointer-events: none; position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%); color: rgba(167,139,250,0.9); }
+  .atx-result-main {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 10px;
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+  .atx-rl {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted, #888);
+    margin-bottom: 0.25rem;
+  }
+  .atx-rv {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--accent, #818cf8);
+    line-height: 1.1;
+  }
+  .atx-rs {
+    font-size: 0.82rem;
+    color: var(--text-muted, #888);
+    margin-top: 0.4rem;
+  }
+  .atx-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-top: 0.6rem;
+  }
+  .atx-block {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 8px;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+  }
+  .atx-rv2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent, #818cf8);
+    margin-top: 0.2rem;
+  }
+  .atx-rv2-sm { font-size: 0.9rem; }
+  .atx-breakdown {
+    background: var(--surface-2, #1e1e2e);
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-top: 0.6rem;
+  }
+  .atx-bd-title {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted, #888);
+    margin-bottom: 0.6rem;
+  }
+  .atx-bd-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--border, rgba(255,255,255,0.06));
+    font-size: 0.85rem;
+  }
+  .atx-bd-row:last-child { border-bottom: none; }
+  .atx-bd-label { color: var(--text-muted, #aaa); }
+  .atx-bd-right { display: flex; gap: 0.75rem; align-items: center; }
+  .atx-bd-pct { color: var(--text-muted, #888); font-size: 0.78rem; }
+  .atx-bd-val { font-weight: 600; color: var(--accent, #818cf8); }
+</style>

@@ -749,6 +749,19 @@ export const VIDEO_DATA: Record<string, ToolVideoData> = {
     proTipFix: 'check your distributor agreement - flat-fee distributors like DistroKid let you keep nearly 100%, but revenue-share or label deals often mean you only keep 15-85%, which dramatically changes your effective per-stream rate',
   },
 
+  'adhd-tax-calculator': {
+    hookProblem: 'figure out how much your ADHD symptoms are actually costing you every year',
+    character: 'Jordan, a 29-year-old software developer with ADHD',
+    exampleSetup: 'Jordan pays late fees on two credit cards totaling about $180 a year. They have three unused subscriptions at $240 total. They replaced their AirPods twice and their keys once - $150. Impulse-bought $400 of guitar and coding equipment they barely touched. Groceries that spoiled regularly cost $600. Two missed doctor appointment fees at $120. Last-minute shipping on birthday gifts and forgotten items runs $80.',
+    formulaPlain: 'ADHD tax equals all your ADHD-related costs added up: late fees plus unused subscriptions plus replacing lost items plus impulse purchases plus food waste plus missed appointment fees plus expedited shipping',
+    exampleWalkthrough: '180 plus 240 plus 150 plus 400 plus 600 plus 120 plus 80 - that adds up to $1,770 per year',
+    exampleResult: '$1,770 per year - within the typical range for adults with ADHD. Over 10 years that is $17,700.',
+    exampleImplication: 'the late fees category alone can be eliminated with one afternoon of setting up automatic payments - removing the biggest single-action win from the total',
+    notableFeature: 'a cost breakdown showing which category is driving the most cost, plus 5-year and 10-year projections so the number stays concrete',
+    proTipMistake: 'using memory to estimate the amounts instead of checking bank statements',
+    proTipFix: 'pull 3 months of bank and credit card statements and multiply by 4 - memory consistently underestimates ADHD-related spending because each individual charge feels small and forgettable',
+  },
+
   'adhd-task-time-estimator': {
     hookProblem: 'figure out how long a task will actually take when your brain keeps telling you it will only be 20 minutes',
     character: 'Jamie, a 34-year-old freelance designer with ADHD',

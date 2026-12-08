@@ -114,12 +114,13 @@ const schema = [
       <div class="gl-key-takeaways answer-box">
         <span class="answer-box-label">Key takeaways</span>
         <ul>
-          {content.keyTakeaways.map(item => <li>{item}</li>)}
+          {content.keyTakeaways.map(item => <li set:html={item} />)}
         </ul>
       </div>
     )}
 
     {term.formula && (
+      <h2>{term.term} formula</h2>
       <div class="gl-formula-box">
         <Formula expr={term.formula} />
       </div>
@@ -127,19 +128,19 @@ const schema = [
 
     <HelpfulVote canonical={`https://calculations.tools/glossary/${slug}`} variant="blog" />
     <h2 class="gl-what-is">What is {term.term}?</h2>
-    {content?.definition.map(para => <p>{para}</p>)}
+    {content?.definition.map(para => <p set:html={para} />)}
 
     {content?.beginnerExplain && (
       <>
         <h3 id="explained-to-beginner">{term.term} explained to a beginner</h3>
-        {content?.beginnerExplain.map(para => <p>{para}</p>)}
+        {content?.beginnerExplain.map(para => <p set:html={para} />)}
       </>
     )}
 
     {content?.whenToUse && (
       <>
         <h2>When to use {term.term}</h2>
-        <p>{content.whenToUse}</p>
+        <p set:html={content.whenToUse} />
       </>
     )}
 
@@ -165,14 +166,14 @@ const schema = [
     {content?.pitfalls && (
       <>
         <h2>Common pitfalls</h2>
-        <p>{content.pitfalls}</p>
+        <p set:html={content.pitfalls} />
       </>
     )}
 
     {content?.fastFact && (
       <div class="gl-fast-fact">
         <span class="gl-fast-fact-label">Fast fact</span>
-        <p>{content.fastFact}</p>
+        <p set:html={content.fastFact} />
       </div>
     )}
 
@@ -182,7 +183,7 @@ const schema = [
         {content.faqs.map(faq => (
           <>
             <h3>{faq.q}</h3>
-            <p>{faq.a}</p>
+            <p set:html={faq.a} />
           </>
         ))}
       </>

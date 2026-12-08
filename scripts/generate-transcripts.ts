@@ -20,6 +20,7 @@ const TOOLS: ToolMeta[] = [
   { slug: 'iep-goal-calculator',         name: 'IEP Goal Progress Calculator',                  path: '/health/iep-goal-calculator',        category: 'Health',  priority: 2 },
   { slug: 'adhd-break-calculator',      name: 'ADHD Break Calculator',                         path: '/health/adhd-break-calculator',      category: 'Health',  priority: 2 },
   { slug: 'adhd-task-time-estimator',  name: 'ADHD Task Time Estimator',                      path: '/health/adhd-task-time-estimator',   category: 'Health',  priority: 2 },
+  { slug: 'adhd-tax-calculator',       name: 'ADHD Tax Calculator',                           path: '/health/adhd-tax-calculator',        category: 'Health',  priority: 2 },
   { slug: 'corrected-age-calculator',   name: 'Corrected Age Calculator',                      path: '/health/corrected-age-calculator',   category: 'Health',  priority: 2 },
   { slug: 'dtt-data-calculator',       name: 'DTT Data Calculator',                            path: '/health/dtt-data-calculator',       category: 'Health',  priority: 2 },
   { slug: 'bmi-calculator-menopause', name: 'Menopause BMI & Cardiometabolic Risk Calculator', path: '/health/bmi-calculator/menopause', category: 'Health', priority: 2 },

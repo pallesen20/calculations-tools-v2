@@ -31,13 +31,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Adjusted EBITDA is not defined by GAAP or IFRS, which means companies have significant discretion over what they add back. Two companies with identical reported EBITDA can present very different Adjusted EBITDA figures depending on their adjustment policies.',
     ],
     keyTakeaways: [
-      'Adjusted EBITDA adds back non-recurring or non-cash items to reported EBITDA to reveal the normalised, repeatable earnings a business generates under steady-state conditions.',
+      'Adjusted EBITDA adds back non-recurring or non-cash items to reported <a href="/glossary/ebitda">EBITDA</a> to reveal the normalised, repeatable earnings a business generates under steady-state conditions.',
       'Common add-backs include restructuring charges, litigation settlements, stock-based compensation, one-time bonuses, and gains or losses on asset sales.',
       'Adjusted EBITDA is not defined by GAAP or IFRS, giving companies significant discretion over which items they classify as non-recurring.',
       'Private equity buyers, lenders, and strategic acquirers use Adjusted EBITDA to set valuations and determine how much debt a business can service.',
       'When Adjusted EBITDA is materially higher than reported EBITDA over multiple consecutive years, it is a red flag that recurring costs are being misclassified as one-time.',
     ],
-    whenToUse: 'Use Adjusted EBITDA when valuing a business for acquisition, setting leverage ratios in a debt covenant, or benchmarking against peers - provided all parties agree on the definition of adjustments. Always request a full reconciliation from reported EBITDA to Adjusted EBITDA and scrutinise each add-back.',
+    whenToUse: 'Use Adjusted EBITDA when valuing a business for acquisition, setting leverage ratios in a debt covenant, or benchmarking against peers - provided all parties agree on the definition of adjustments. Always request a full reconciliation from reported <a href="/glossary/ebitda">EBITDA</a> to Adjusted EBITDA and scrutinise each add-back.',
     examples: {
       headers: ['Adjustment item', 'Amount', 'Direction'],
       rows: [
@@ -93,7 +93,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'arithmetic': {
     definition: [
-      'Arithmetic is the branch of mathematics concerned with numbers and the four fundamental operations: addition (+), subtraction (-), multiplication (×), and division (÷). Every more advanced mathematical concept - percentages, fractions, algebra, and statistics - is built on top of these four operations and the rules that govern them.',
+      'Arithmetic is the branch of mathematics concerned with numbers and the four fundamental operations: addition (+), subtraction (-), multiplication (×), and division (÷). Every more advanced mathematical concept - <a href="/glossary/percentage">percentages</a>, <a href="/glossary/fraction">fractions</a>, algebra, and statistics - is built on top of these four operations and the rules that govern them.',
       'Each operation has an inverse that undoes it: subtraction reverses addition; division reverses multiplication. This pairing is the foundation of equation solving - to isolate an unknown, you apply the inverse operation to both sides until the unknown stands alone.',
       'When an expression contains multiple operations, the order in which they are evaluated matters. The standard convention - called PEMDAS in the US and BODMAS in the UK - specifies: Parentheses first, then Exponents, then Multiplication and Division (left to right), then Addition and Subtraction (left to right). The expression 3 + 4 × 2 evaluates to 11, not 14, because multiplication is applied before addition.',
     ],
@@ -107,7 +107,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of a grocery store. When you add prices in your head at checkout, that\'s addition. Figuring out your change is subtraction. Calculating the cost of six identical items is multiplication. Splitting the total equally with three friends is division. Those four actions - add, subtract, multiply, divide - are arithmetic.',
       'Every formula you see on a calculator site is just these four operations combined in a specific order. Once you know how to do each one and when they apply, you can follow any calculation step by step.',
     ],
-    whenToUse: 'Arithmetic applies any time you are combining, comparing, or scaling quantities. Use addition and subtraction to find totals and differences; use multiplication and division to scale, partition, or convert. Every formula on this site - from percentage change to compound interest - is built from these four operations applied in a defined sequence.',
+    whenToUse: 'Arithmetic applies any time you are combining, comparing, or scaling quantities. Use addition and subtraction to find totals and differences; use multiplication and division to scale, partition, or convert. Every formula on this site - from <a href="/glossary/percentage-change">percentage change</a> to <a href="/glossary/compound-interest">compound interest</a> - is built from these four operations applied in a defined sequence.',
     examples: {
       headers: ['Operation', 'Symbol', 'Example', 'Result', 'Inverse operation'],
       rows: [
@@ -119,7 +119,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'The most common arithmetic error is applying operations in the wrong order. In 2 + 3 × 4, multiplication takes priority: 3 × 4 = 12, then 2 + 12 = 14. Reading left-to-right without operator precedence gives the wrong answer of 20. The fix: add parentheses to force the intended order, writing (2 + 3) × 4 = 20 if multiplication of the sum is what you want. Division by zero is the other fundamental error - no number multiplied by zero produces a non-zero result, so the operation is undefined and calculators return an error.',
     faqs: [
-      { q: 'What are the four basic arithmetic operations?', a: 'Addition, subtraction, multiplication, and division. Addition finds the total of two or more numbers; subtraction finds the difference. Multiplication is repeated addition; division splits a quantity into equal parts. Every calculation on this site - percentages, fractions, compound interest - combines these four operations.' },
+      { q: 'What are the four basic arithmetic operations?', a: 'Addition, subtraction, multiplication, and division. Addition finds the total of two or more numbers; subtraction finds the difference. Multiplication is repeated addition; division splits a quantity into equal parts. Every calculation on this site - <a href="/glossary/percentage">percentages</a>, <a href="/glossary/fraction">fractions</a>, <a href="/glossary/compound-interest">compound interest</a> - combines these four operations.' },
       { q: 'What is the order of operations (PEMDAS / BODMAS)?', a: 'PEMDAS (US) and BODMAS (UK) are mnemonics for the same rule: evaluate Parentheses/Brackets first, then Exponents/Orders, then Multiplication and Division left to right, then Addition and Subtraction left to right. In 3 + 4 × 2, multiplication is applied first: 4 × 2 = 8, then 3 + 8 = 11 - not 14.' },
       { q: 'What is the difference between arithmetic and mathematics?', a: 'Arithmetic is a subset of mathematics that deals specifically with numbers and the four basic operations. Mathematics also includes algebra, geometry, statistics, and calculus. All of these branches rely on arithmetic as their foundation - algebra manipulates arithmetic expressions using letters; statistics summarises arithmetic across many values.' },
       { q: 'Why is division by zero undefined?', a: 'Division asks how many times the divisor fits into the dividend. No number of times can zero be added to itself to reach a non-zero number, so the question has no valid answer. In formal mathematics the result is described as undefined; in calculators it returns an error.' },
@@ -163,14 +163,14 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'capex': {
     definition: [
-      'Capital Expenditure (CapEx) is money spent to acquire, upgrade, or maintain physical assets - property, buildings, machinery, equipment, and technology infrastructure - that will be used for more than one year. Unlike operating expenses, which flow through the income statement immediately, CapEx is capitalised on the balance sheet and expensed gradually as depreciation over the asset\'s useful life.',
+      'Capital Expenditure (CapEx) is money spent to acquire, upgrade, or maintain physical assets - property, buildings, machinery, equipment, and technology infrastructure - that will be used for more than one year. Unlike operating expenses, which flow through the income statement immediately, CapEx is capitalised on the balance sheet and expensed gradually as <a href="/glossary/depreciation-amortization">depreciation</a> over the asset\'s useful life.',
       'CapEx is categorised as maintenance CapEx (spending to keep existing assets operational) or growth CapEx (spending to expand capacity or enter new markets). Growth CapEx is an investment in future revenue; maintenance CapEx is essentially a cash cost of running the current business.',
-      'Because EBITDA excludes depreciation, it effectively excludes CapEx as well - making EBITDA a poor proxy for free cash flow in capital-intensive businesses. A telecom company or manufacturer with high EBITDA but equally high maintenance CapEx may generate very little actual free cash.',
+      'Because <a href="/glossary/ebitda">EBITDA</a> excludes depreciation, it effectively excludes CapEx as well - making EBITDA a poor proxy for <a href="/glossary/free-cash-flow">free cash flow</a> in capital-intensive businesses. A telecom company or manufacturer with high EBITDA but equally high maintenance CapEx may generate very little actual free cash.',
     ],
     keyTakeaways: [
       'CapEx is spending on assets with a useful life greater than one year; it is capitalised on the balance sheet and expensed gradually as depreciation, not immediately as an income statement cost.',
       'Maintenance CapEx keeps existing assets running; growth CapEx expands capacity or enters new markets.',
-      'Free Cash Flow = Operating Cash Flow minus CapEx, making CapEx the primary deduction from operating cash flow.',
+      '<a href="/glossary/free-cash-flow">Free Cash Flow</a> = <a href="/glossary/operating-cash-flow">Operating Cash Flow</a> minus CapEx, making CapEx the primary deduction from operating cash flow.',
       'In a mature business, maintenance CapEx should roughly equal annual depreciation and amortization.',
       'A SaaS company may convert 90%+ of EBITDA to free cash flow; a telecom operator may convert only 25-35% because of its heavy CapEx requirements.',
     ],
@@ -191,7 +191,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     faqs: [
       { q: 'What is the difference between CapEx and OpEx?', a: 'CapEx is spending on long-lived assets (>1 year useful life) that appears on the balance sheet and is expensed via depreciation. OpEx is spending on day-to-day operations that flows through the income statement immediately. The distinction affects reported profit: CapEx has no immediate income statement impact; OpEx reduces profit in the period incurred.' },
       { q: 'Is software CapEx or OpEx?', a: 'It depends. Purchased software licences are typically CapEx. Cloud/SaaS subscriptions are typically OpEx. Internally developed software can be either, depending on the development stage and accounting policy (US GAAP ASC 350-40 governs this).' },
-      { q: 'How does CapEx relate to Free Cash Flow?', a: 'Free Cash Flow = Operating Cash Flow − CapEx. CapEx is the primary deduction from operating cash flow to arrive at FCF. A business that generates strong operating cash flow but has heavy CapEx requirements will have thin FCF despite healthy earnings.' },
+      { q: 'How does CapEx relate to Free Cash Flow?', a: '<a href="/glossary/free-cash-flow">Free Cash Flow</a> = <a href="/glossary/operating-cash-flow">Operating Cash Flow</a> - CapEx. CapEx is the primary deduction from operating cash flow to arrive at FCF. A business that generates strong operating cash flow but has heavy CapEx requirements will have thin FCF despite healthy earnings.' },
     ],
     quiz: {
       topic: 'CapEx',
@@ -239,7 +239,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     keyTakeaways: [
       'Capital Employed = Total Assets minus Current Liabilities, which is mathematically equivalent to Shareholders\' Equity plus Long-term Debt.',
       'Current liabilities are excluded because they represent short-term funding that cycles through the business within 12 months, not permanent invested capital.',
-      'Capital Employed is the denominator in ROCE (Return on Capital Employed = EBIT / Capital Employed x 100).',
+      'Capital Employed is the denominator in <a href="/glossary/roce">ROCE</a> (Return on Capital Employed = <a href="/glossary/ebit">EBIT</a> / Capital Employed x 100).',
       'As assets depreciate over time, Capital Employed shrinks, which can inflate ROCE without any genuine operational improvement.',
       'For businesses with large mid-year acquisitions, analysts often use average Capital Employed (opening plus closing divided by 2) to avoid timing distortions.',
     ],
@@ -258,7 +258,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'Capital Employed shrinks as assets depreciate, even without operational improvements. A company with fully written-down plant and equipment shows a smaller denominator than a peer that recently invested in new machinery, inflating its apparent ROCE. For businesses with large mid-year acquisitions or disposals, analysts often use average Capital Employed - opening plus closing divided by two - to avoid timing distortions. Always check asset age and recent investment cycles before comparing Capital Employed figures across companies.',
     faqs: [
-      { q: 'What is the difference between Capital Employed and Working Capital?', a: 'Working Capital is Current Assets minus Current Liabilities - a short-term liquidity measure. Capital Employed is Total Assets minus Current Liabilities - a measure of long-term capital deployed. Working Capital is embedded within Capital Employed (current assets net of current liabilities), but Capital Employed also covers non-current assets like property, plant and equipment.' },
+      { q: 'What is the difference between Capital Employed and Working Capital?', a: '<a href="/glossary/working-capital">Working Capital</a> is Current Assets minus Current Liabilities - a short-term liquidity measure. Capital Employed is Total Assets minus Current Liabilities - a measure of long-term capital deployed. Working Capital is embedded within Capital Employed (current assets net of current liabilities), but Capital Employed also covers non-current assets like property, plant and equipment.' },
       { q: 'Is Capital Employed the same as total equity?', a: 'No. Capital Employed equals Shareholders\' Equity plus Long-term Debt. Total equity includes only the shareholders\' portion. A business funded 50% by equity and 50% by long-term debt has Capital Employed twice the size of its equity base.' },
       { q: 'Can Capital Employed be negative?', a: 'In theory yes, but it is rare and typically signals a data issue. Negative Capital Employed means Current Liabilities exceed Total Assets, implying technical insolvency. Some asset-light retailers with very high current liabilities can approach this. A genuinely negative Capital Employed figure always warrants closer scrutiny of the balance sheet.' },
     ],
@@ -373,7 +373,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'cogs': {
     definition: [
       'Cost of Goods Sold (COGS) is the aggregate of all direct costs incurred to produce the goods or deliver the services a company sells during a period. For a product business, this typically includes raw materials, direct labour (workers on the production line), and manufacturing overhead (factory rent, utilities, equipment depreciation). For a service business, it includes direct labour hours billed to clients and any direct project costs.',
-      'COGS is the first deduction from Revenue on an income statement: Revenue − COGS = Gross Profit. The lower the COGS relative to revenue, the higher the gross margin - and the more resources available to fund operations, R&D, and profit.',
+      'COGS is the first deduction from <a href="/glossary/revenue">Revenue</a> on an income statement: Revenue - COGS = <a href="/glossary/gross-profit">Gross Profit</a>. The lower the COGS relative to revenue, the higher the gross margin - and the more resources available to fund operations, R&D, and profit.',
       'What counts as COGS varies by industry and accounting policy. Software companies often count only hosting costs and customer support as COGS. Professional service firms count only billable hours. Retailers count the wholesale cost of goods sold. Understanding what a company includes in COGS is essential for cross-company margin comparisons.',
     ],
     keyTakeaways: [
@@ -383,7 +383,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'A SaaS company\'s COGS typically consists of only hosting and customer support costs, producing gross margins of 65-80%.',
       'Companies can improve reported gross margins by reclassifying costs from COGS to operating expenses - a sudden unexplained margin jump warrants scrutiny.',
     ],
-    fastFact: 'Average gross margins across S&P 500 companies range from roughly 20% in retail and manufacturing to over 70% in software, reflecting how dramatically COGS composition differs by business model. (NYU Stern Damodaran Database, 2023)',
+    fastFact: 'Average gross margins across S&P 500 companies range from roughly 20% in retail and manufacturing to over 70% in software, reflecting how dramatically COGS composition differs by business model. (<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html" target="_blank" rel="noopener noreferrer">NYU Stern Damodaran Database, 2023</a>)',
     beginnerExplain: [
       'Imagine you bake and sell cookies. Each batch uses $2 of flour, sugar, and eggs, plus $1 of your time mixing and baking - that is $3 of COGS per batch. If you sell each batch for $8, your gross profit is $5. You have not paid your rent, your marketing, or your delivery costs yet - those come later. COGS is just the direct cost of making the thing you sold.',
       'The reason businesses track COGS separately is to understand unit economics: are we making money on each item before we even think about overhead? A business where COGS alone exceeds the selling price is in trouble, regardless of how much it sells.',
@@ -399,7 +399,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'Companies can improve reported gross margins by reclassifying costs from COGS to operating expenses. A sudden improvement in gross margin without a corresponding operational change may indicate reclassification. Always compare gross margin trends against peers using consistent COGS definitions.',
     faqs: [
-      { q: 'What is the difference between COGS and operating expenses?', a: 'COGS covers only direct production costs - the costs that vary directly with units produced or services delivered. Operating expenses (SG&A, R&D) are the overhead costs of running the business. COGS appears above Gross Profit; OpEx appears below it.' },
+      { q: 'What is the difference between COGS and operating expenses?', a: 'COGS covers only direct production costs - the costs that vary directly with units produced or services delivered. Operating expenses (<a href="/glossary/sga">SG&A</a>, R&D) are the overhead costs of running the business. COGS appears above Gross Profit; OpEx appears below it.' },
       { q: 'Does COGS include salaries?', a: 'Only direct labour salaries - wages paid to workers directly involved in production or service delivery. Salaries of sales, marketing, HR, and executive staff are OpEx (SG&A), not COGS.' },
       { q: 'How is COGS calculated for a retailer vs a manufacturer?', a: 'For a retailer: COGS = Beginning Inventory + Purchases − Ending Inventory. For a manufacturer: COGS = Beginning Finished Goods + Cost of Goods Manufactured − Ending Finished Goods, where cost of goods manufactured includes materials, direct labour, and factory overhead.' },
     ],
@@ -442,8 +442,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'deflation': {
     definition: [
-      'Deflation is a sustained decrease in the general price level of goods and services - the opposite of inflation. When the year-on-year change in the Consumer Price Index (CPI) falls below 0%, the economy is in deflation: the same unit of currency buys more goods than it did a year ago. Deflation is distinct from disinflation, which is inflation slowing but remaining positive.',
-      'Despite raising purchasing power, economists consider prolonged deflation more dangerous than moderate inflation. As prices fall, consumers and businesses delay purchases expecting further drops - reducing demand, cutting revenues, and pushing companies to lay off workers. This self-reinforcing cycle, called a "deflation trap" or "debt deflation spiral," is extremely difficult for central banks to escape. Japan\'s experience from the mid-1990s to the 2010s is the most studied modern case.',
+      'Deflation is a sustained decrease in the general price level of goods and services - the opposite of <a href="/glossary/inflation">inflation</a>. When the year-on-year change in the <a href="/glossary/consumer-price-index">Consumer Price Index</a> (CPI) falls below 0%, the economy is in deflation: the same unit of currency buys more goods than it did a year ago. Deflation is distinct from disinflation, which is inflation slowing but remaining positive.',
+      'Despite raising <a href="/glossary/purchasing-power">purchasing power</a>, economists consider prolonged deflation more dangerous than moderate inflation. As prices fall, consumers and businesses delay purchases expecting further drops - reducing demand, cutting revenues, and pushing companies to lay off workers. This self-reinforcing cycle, called a "deflation trap" or "debt deflation spiral," is extremely difficult for central banks to escape. Japan\'s experience from the mid-1990s to the 2010s is the most studied modern case.',
     ],
     keyTakeaways: [
       'Deflation is a sustained decrease in the general price level, meaning the year-on-year change in the Consumer Price Index falls below 0%.',
@@ -452,12 +452,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Central banks fight deflation primarily through near-zero interest rates and quantitative easing (QE) to make borrowing cheap and discourage hoarding cash.',
       'Japan\'s deflation from roughly 1999 to 2012 is the most studied modern case of a sustained deflation trap.',
     ],
-    fastFact: 'Japan\'s GDP deflator fell for 15 of the 17 years between 1995 and 2012, making it the longest sustained peacetime deflation episode in any major economy since the Great Depression. (Bank of Japan, 2023)',
+    fastFact: 'Japan\'s GDP deflator fell for 15 of the 17 years between 1995 and 2012, making it the longest sustained peacetime deflation episode in any major economy since the Great Depression. (<a href="https://www.boj.or.jp/en/statistics/" target="_blank" rel="noopener noreferrer">Bank of Japan, 2023</a>)',
     beginnerExplain: [
       'Imagine a TV that costs $500 today. If deflation sets in at 5% a year, that TV costs $475 next year and $451 the year after. That sounds good - until you realize the store owner can\'t cover payroll because revenue keeps shrinking, and the manufacturer stops hiring because it\'s not worth producing TVs at lower prices each year.',
       'This is why central banks target 2% inflation rather than 0%: mild inflation keeps money moving through the economy. Deflation can freeze it. The phrase "cash is king" becomes literally true - money held under a mattress grows in purchasing power without any investment - which is exactly the behavior central banks need to prevent.',
     ],
-    whenToUse: 'Use the Inflation Calculator to spot deflation directly: any blue bar in the annual inflation rate chart means prices fell that year. Japan shows multiple blue bars between 1999 and 2012. Switzerland shows blue bars in 2012-2016. The US shows sharp deflation during 1929-1933 (the Great Depression).',
+    whenToUse: 'Use the <a href="/finance/inflation-calculator">Inflation Calculator</a> to spot deflation directly: any blue bar in the annual inflation rate chart means prices fell that year. Japan shows multiple blue bars between 1999 and 2012. Switzerland shows blue bars in 2012-2016. The US shows sharp deflation during 1929-1933 (the Great Depression).',
     examples: {
       headers: ['Country / Period', 'Peak deflation rate', 'Duration', 'Primary cause'],
       rows: [
@@ -517,13 +517,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'depreciation-amortization': {
     definition: [
       'Depreciation is the systematic allocation of a tangible asset\'s cost over its useful life. When a company buys a machine for $500,000 with a 10-year useful life, it records $50,000 of depreciation expense each year rather than expensing the full cost immediately. Amortization is the same concept applied to intangible assets: patents, customer lists, trademarks, and software.',
-      'D&A is a non-cash charge: it reduces reported profit on the income statement without any cash leaving the business in that period. The cash left when the asset was purchased. This is why analysts add D&A back to Net Income when calculating EBITDA - to reveal cash-generative ability without the distortion of accounting depreciation schedules.',
+      'D&A is a non-cash charge: it reduces reported profit on the income statement without any cash leaving the business in that period. The cash left when the asset was purchased. This is why analysts add D&A back to <a href="/glossary/net-income">Net Income</a> when calculating <a href="/glossary/ebitda">EBITDA</a> - to reveal cash-generative ability without the distortion of accounting depreciation schedules.',
       'The choice of depreciation method (straight-line vs. accelerated) affects how quickly an asset\'s cost is expensed. Straight-line spreads the cost evenly. Accelerated methods (like double-declining balance) front-load depreciation, which reduces reported profit in early years and increases it later. Two companies with identical assets can report very different profits depending on their depreciation method.',
     ],
     keyTakeaways: [
       'Depreciation allocates the cost of a tangible asset over its useful life; amortization does the same for intangible assets like patents and customer lists.',
       'D&A is a non-cash charge - it reduces reported profit without any cash leaving the business in the period it is recorded.',
-      'EBITDA adds D&A back to Net Income because D&A is non-cash; EBIT retains D&A as a cost and reflects the true economic impact of using assets.',
+      '<a href="/glossary/ebitda">EBITDA</a> adds D&A back to Net Income because D&A is non-cash; <a href="/glossary/ebit">EBIT</a> retains D&A as a cost and reflects the true economic impact of using assets.',
       'Straight-line depreciation spreads the cost evenly; accelerated methods front-load it, reducing profit in early years and raising it later.',
       'D&A is a real economic cost even though it is non-cash: an asset that depreciates to zero must eventually be replaced, often at a higher cost.',
     ],
@@ -532,7 +532,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Suppose you buy a commercial oven for your bakery for $20,000. You do not write off $20,000 as a cost the day you buy it. Instead, you spread that cost over its 10-year life: $2,000 per year. That annual $2,000 entry is depreciation. It shows up as an expense on your income statement each year, reducing your profit, even though no cash left your account that year.',
       'This matters because it means a business\'s profit on paper can look lower than the cash it actually generates. If a business earns $50,000 in profit but includes $10,000 of depreciation, its actual cash generated is closer to $60,000. EBITDA adds that depreciation back to give a clearer picture of cash earnings.',
     ],
-    whenToUse: 'Pay close attention to D&A when comparing EBITDA vs EBIT: the gap between them equals D&A. Asset-heavy businesses (telecom, manufacturing, oil & gas) have large D&A charges, making EBITDA much higher than EBIT - and therefore making EBITDA-based valuation look cheaper than EBIT-based valuation. Also track whether annual D&A approximates CapEx - if CapEx consistently exceeds D&A, the company is growing its asset base.',
+    whenToUse: 'Pay close attention to D&A when comparing EBITDA vs EBIT: the gap between them equals D&A. Asset-heavy businesses (telecom, manufacturing, oil & gas) have large D&A charges, making EBITDA much higher than EBIT - and therefore making EBITDA-based valuation look cheaper than EBIT-based valuation. Also track whether annual D&A approximates <a href="/glossary/capex">CapEx</a> - if CapEx consistently exceeds D&A, the company is growing its asset base.',
     examples: {
       headers: ['Asset', 'Cost', 'Useful life', 'Annual depreciation (straight-line)', 'Method'],
       rows: [
@@ -587,8 +587,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'ebit': {
     definition: [
-      'EBIT (Earnings Before Interest and Tax) is Operating Profit - the income generated from a company\'s core business activities after deducting COGS and all operating expenses (including depreciation and amortization), but before accounting for how the business is financed (interest) or taxed.',
-      'EBIT is used interchangeably with "Operating Profit" and "Operating Income" in most contexts. It sits between Gross Profit (which only deducts COGS) and EBT (which further deducts interest) on the income statement. The difference between EBIT and EBITDA is depreciation and amortization - adding D&A to Net Income stops at EBIT before reaching EBITDA.',
+      'EBIT (Earnings Before Interest and Tax) is Operating Profit - the income generated from a company\'s core business activities after deducting <a href="/glossary/cogs">COGS</a> and all operating expenses (including depreciation and amortization), but before accounting for how the business is financed (interest) or taxed.',
+      'EBIT is used interchangeably with "Operating Profit" and "Operating Income" in most contexts. It sits between <a href="/glossary/gross-profit">Gross Profit</a> (which only deducts COGS) and <a href="/glossary/ebt">EBT</a> (which further deducts interest) on the income statement. The difference between EBIT and <a href="/glossary/ebitda">EBITDA</a> is depreciation and amortization - adding D&A to <a href="/glossary/net-income">Net Income</a> stops at EBIT before reaching EBITDA.',
       'EBIT is the cleanest measure of operational performance when comparing companies with similar asset bases. Unlike EBITDA, it does not ignore the cost of using long-lived assets. Unlike Net Income, it removes the distortion of different capital structures and tax environments.',
     ],
     keyTakeaways: [
@@ -598,7 +598,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'EBIT is more conservative than EBITDA because it treats depreciation as a real cost of using assets.',
       'EBIT is preferred over EBITDA for operational comparisons when companies have similar capital intensity.',
     ],
-    fastFact: 'In a typical S&P 500 industrial company, the gap between EBIT margin and EBITDA margin is 4-8 percentage points, representing the D&A charge as a share of revenue. (Damodaran, NYU Stern, 2023)',
+    fastFact: 'In a typical S&P 500 industrial company, the gap between EBIT margin and EBITDA margin is 4-8 percentage points, representing the D&A charge as a share of revenue. (<a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html" target="_blank" rel="noopener noreferrer">Damodaran, NYU Stern, 2023</a>)',
     beginnerExplain: [
       'Imagine two lemonade stands that both earn $500 from selling lemonade, both pay $200 in ingredients and $100 in supplies. Each stand has $200 in EBIT - the profit from actually running the stand, before you account for any loans or taxes. But Stand A borrowed money to set up and pays $80 in loan interest; Stand B used savings and pays nothing. Their EBIT is identical, but their final profit after interest differs. EBIT lets you compare how well the operations run, separate from how they were funded.',
     ],
@@ -661,15 +661,15 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'ebitda': {
     definition: [
-      'EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) measures the cash profit generated by a company\'s core operations, stripped of financing decisions, accounting depreciation methods, and tax policies. By removing these four items from Net Income, EBITDA reveals how much operating cash flow the business generates on a comparable, policy-neutral basis.',
+      'EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) measures the cash profit generated by a company\'s core operations, stripped of financing decisions, accounting depreciation methods, and tax policies. By removing these four items from <a href="/glossary/net-income">Net Income</a>, EBITDA reveals how much operating cash flow the business generates on a comparable, policy-neutral basis.',
       'The metric was popularised in the 1980s by leveraged buyout analysts who needed to assess how much debt a target company could service. Today it is the universal language of business valuation: investment bankers quote deals as multiples of EBITDA (e.g. "acquired at 8× EBITDA"), private equity firms measure portfolio company performance in EBITDA, and lenders set debt covenants relative to EBITDA (e.g. "net debt may not exceed 4× EBITDA").',
       'EBITDA is calculated using the bottom-up method: start with Net Income and add back Interest Expense, Tax Expense, Depreciation, and Amortization. The top-down method starts with Revenue and subtracts only cash operating costs, arriving at the same figure.',
     ],
     keyTakeaways: [
       'EBITDA = Net Income + Interest + Tax + Depreciation + Amortization; it strips out financing decisions, tax policy, and non-cash accounting charges.',
       'It was popularised in the 1980s by leveraged buyout analysts who needed to assess how much debt a target company could service.',
-      'EBITDA multiples (EV/EBITDA) are the standard language of M&A valuation; SaaS companies trade at 10-25x, manufacturers at 5-8x.',
-      'EBITDA is not cash flow - it ignores CapEx requirements and working capital changes that can consume significant cash.',
+      'EBITDA multiples (<a href="/glossary/ev-ebitda">EV/EBITDA</a>) are the standard language of M&A valuation; SaaS companies trade at 10-25x, manufacturers at 5-8x.',
+      'EBITDA is not cash flow - it ignores <a href="/glossary/capex">CapEx</a> requirements and <a href="/glossary/working-capital">working capital</a> changes that can consume significant cash.',
       'EBITDA is not a GAAP metric, so always request a reconciliation from Net Income when comparing across companies.',
     ],
     fastFact: 'Global M&A deal multiples averaged approximately 10.5x EBITDA in 2022, with technology transactions averaging over 14x, according to S&P Global Market Intelligence data cited in the 2023 Kroll Valuation Handbook.',
@@ -685,7 +685,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'EBITDA is not cash flow. It ignores CapEx requirements (a capital-intensive business that needs heavy reinvestment is worth less than its EBITDA implies), changes in working capital (which can consume or release cash), and the quality of earnings. Always review free cash flow conversion (FCF / EBITDA) alongside EBITDA. EBITDA is also not a GAAP metric - companies can define it differently, so always compare like-for-like.',
     faqs: [
-      { q: 'Is EBITDA the same as operating cash flow?', a: 'No. EBITDA ignores changes in working capital and capital expenditures. A business with high EBITDA but rising accounts receivable and heavy CapEx may generate very little actual cash. Free cash flow (FCF = Operating Cash Flow − CapEx) is a more complete measure.' },
+      { q: 'Is EBITDA the same as operating cash flow?', a: 'No. EBITDA ignores changes in <a href="/glossary/working-capital">working capital</a> and capital expenditures. A business with high EBITDA but rising accounts receivable and heavy CapEx may generate very little actual cash. <a href="/glossary/free-cash-flow">Free cash flow</a> (FCF = Operating Cash Flow - CapEx) is a more complete measure.' },
       { q: 'Why do acquirers use EBITDA for valuation?', a: 'Because it allows comparison across companies with different debt loads, tax rates, and depreciation policies. The EV/EBITDA multiple tells an acquirer how many years of current EBITDA they are paying for the entire business, on a capital-structure-neutral basis.' },
       { q: 'What is a normal EBITDA multiple?', a: 'It varies by industry and growth profile. SaaS companies trade at 10–25× EBITDA; traditional manufacturers at 5–8×; retail at 4–7×. High growth and high margins command premium multiples. Always use sector-specific comparable transactions.' },
     ],
@@ -728,7 +728,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'ebitda-margin': {
     definition: [
-      'EBITDA Margin is EBITDA divided by Revenue, expressed as a percentage. While absolute EBITDA tells you how much operating profit a business generates, the EBITDA Margin tells you how efficiently it generates that profit - what percentage of each revenue dollar becomes EBITDA.',
+      'EBITDA Margin is <a href="/glossary/ebitda">EBITDA</a> divided by <a href="/glossary/revenue">Revenue</a>, expressed as a percentage. While absolute EBITDA tells you how much operating profit a business generates, the EBITDA Margin tells you how efficiently it generates that profit - what percentage of each revenue dollar becomes EBITDA.',
       'The margin is scale-independent: a $1M EBITDA on $3M revenue (33% margin) represents a more profitable business than $10M EBITDA on $200M revenue (5% margin), even though the absolute EBITDA is ten times larger. This makes EBITDA Margin the preferred metric for cross-company comparisons within an industry.',
       'Investors and acquirers use EBITDA Margin to benchmark a target company against sector peers. A significantly lower margin than peers signals a cost problem or a pricing problem. A significantly higher margin may indicate a competitive moat or superior operating leverage.',
     ],
@@ -737,7 +737,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'It is scale-independent: a 33% margin on $5M revenue is more efficient than a 5% margin on $200M revenue, even though the absolute EBITDA is much larger.',
       'Typical ranges by industry: SaaS 15-30%, telecom 30-40%, retail 5-10%, grocery 3-8%.',
       'A high EBITDA Margin is not automatically positive - some high-margin businesses underinvest in growth or maintenance CapEx.',
-      'EBITDA Margin is preferred over Net Profit Margin for cross-company comparisons because it removes the distortion of different capital structures and tax environments.',
+      'EBITDA Margin is preferred over <a href="/glossary/net-profit-margin">Net Profit Margin</a> for cross-company comparisons because it removes the distortion of different capital structures and tax environments.',
     ],
     fastFact: 'Microsoft reported an EBITDA margin of approximately 53% in fiscal year 2023, illustrating the extreme operating leverage possible in large-scale software businesses where marginal delivery costs approach zero. (Microsoft FY2023 Annual Report)',
     whenToUse: 'Use EBITDA Margin when comparing the operational efficiency of companies within the same sector - particularly in M&A, private equity portfolio management, or competitive benchmarking. It is less useful for cross-industry comparisons because margin norms differ dramatically (5–10% for grocery, 20–35% for SaaS).',
@@ -795,12 +795,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'ebt': {
     definition: [
-      'EBT (Earnings Before Tax), also called Pre-Tax Income or Pre-Tax Profit, is the profit a company earns after all operating costs and interest expenses, but before income tax is applied. It sits one line above Net Income on the income statement: EBT × (1 − Tax Rate) = Net Income.',
+      'EBT (Earnings Before Tax), also called Pre-Tax Income or Pre-Tax Profit, is the profit a company earns after all operating costs and interest expenses, but before income tax is applied. It sits one line above <a href="/glossary/net-income">Net Income</a> on the income statement: EBT x (1 - Tax Rate) = Net Income.',
       'The primary use of EBT is cross-jurisdictional comparison. Because corporate tax rates vary significantly between countries (and even between states within a country), Net Income is influenced by geography as much as operations. EBT strips out this variable, revealing how profitable the business is on a pre-tax basis regardless of where it is domiciled.',
-      'EBT is also the base for calculating a company\'s Effective Tax Rate: Tax Expense / EBT × 100. This ratio shows the actual percentage of pre-tax income paid in taxes - which often differs from the statutory rate due to deductions, credits, and deferred tax items.',
+      'EBT is also the base for calculating a company\'s <a href="/glossary/effective-tax-rate">Effective Tax Rate</a>: Tax Expense / EBT x 100. This ratio shows the actual percentage of pre-tax income paid in taxes - which often differs from the statutory rate due to deductions, credits, and deferred tax items.',
     ],
     keyTakeaways: [
-      'EBT (Earnings Before Tax) equals Net Income plus Tax Expense, or equivalently EBIT minus Interest Expense.',
+      'EBT (Earnings Before Tax) equals Net Income plus Tax Expense, or equivalently <a href="/glossary/ebit">EBIT</a> minus Interest Expense.',
       'It is the base for calculating the Effective Tax Rate: Tax Expense / EBT x 100.',
       'EBT is preferred over Net Income for cross-jurisdictional comparisons because it strips out the tax variable.',
       'A company with negative EBT (pre-tax loss) typically pays zero tax or records a deferred tax asset.',
@@ -861,8 +861,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'effective-tax-rate': {
     definition: [
-      'The Effective Tax Rate is the actual percentage of a company\'s pre-tax income (EBT) paid as income tax in a given period. It is calculated as Tax Expense / EBT × 100. This contrasts with the Statutory Tax Rate - the legal rate set by the government - which is rarely what companies actually pay.',
-      'The gap between statutory and effective rates arises from tax deductions, credits, loss carry-forwards, tax-exempt income, accelerated depreciation allowances, R&D credits, and the mix of income across different tax jurisdictions. Large multinationals often have effective rates significantly below statutory rates by routing income through lower-tax jurisdictions.',
+      'The Effective Tax Rate is the actual percentage of a company\'s pre-tax income (<a href="/glossary/ebt">EBT</a>) paid as income tax in a given period. It is calculated as Tax Expense / EBT x 100. This contrasts with the Statutory Tax Rate - the legal rate set by the government - which is rarely what companies actually pay.',
+      'The gap between statutory and effective rates arises from tax deductions, credits, loss carry-forwards, tax-exempt income, accelerated depreciation allowances, <a href="/glossary/rnd">R&D</a> credits, and the mix of income across different tax jurisdictions. Large multinationals often have effective rates significantly below statutory rates by routing income through lower-tax jurisdictions.',
       'The effective tax rate fluctuates year to year based on the profit mix across jurisdictions, the availability of deferred tax assets, one-time tax credits, and changes in tax law. A sudden change in effective tax rate - up or down - often requires explanation in a company\'s financial statements.',
     ],
     keyTakeaways: [
@@ -872,7 +872,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'An unusually low effective tax rate should be investigated - if it depends on temporary credits or arrangements under regulatory scrutiny, it may not persist.',
       'A negative effective tax rate is possible in rare cases when tax credits or deferred tax benefits exceed the gross tax liability.',
     ],
-    fastFact: 'The statutory U.S. federal corporate tax rate is 21%, yet the average effective tax rate for S&P 500 companies was approximately 18% in 2022 due to deductions, R&D credits, and international income allocation. (Institute on Taxation and Economic Policy, 2023)',
+    fastFact: 'The statutory U.S. federal corporate tax rate is 21%, yet the average effective tax rate for S&P 500 companies was approximately 18% in 2022 due to deductions, R&D credits, and international income allocation. (<a href="https://itep.org/corporate-tax-avoidance-in-the-first-year-of-the-trump-tax-law/" target="_blank" rel="noopener noreferrer">Institute on Taxation and Economic Policy, 2023</a>)',
     whenToUse: 'Use the Effective Tax Rate when reconciling EBT to Net Income, or when assessing the sustainability of a company\'s after-tax profitability. An unusually low effective rate should prompt investigation into whether it is sustainable (e.g. from permanent credits) or temporary (e.g. from a one-time deferred tax release).',
     examples: {
       headers: ['Company', 'EBT', 'Tax Expense', 'Effective Tax Rate', 'Statutory Rate'],
@@ -929,7 +929,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'enterprise-value': {
     definition: [
       'Enterprise Value (EV) is the total economic value of a company - what it would theoretically cost an acquirer to buy the entire business, including taking on its debt and receiving its cash. It is calculated as Market Capitalisation plus Total Debt minus Cash and Cash Equivalents.',
-      'EV provides a capital-structure-neutral view of value: it does not matter whether a company has financed itself with debt or equity - the EV represents the value of the underlying business regardless. This makes EV the correct numerator when calculating valuation multiples like EV/EBITDA, EV/EBIT, and EV/Revenue, which are used in M&A and investment analysis.',
+      'EV provides a capital-structure-neutral view of value: it does not matter whether a company has financed itself with debt or equity - the EV represents the value of the underlying business regardless. This makes EV the correct numerator when calculating valuation multiples like <a href="/glossary/ev-ebitda">EV/EBITDA</a>, <a href="/glossary/ebit">EV/EBIT</a>, and EV/Revenue, which are used in M&A and investment analysis.',
       'Market cap alone (Equity Value) is insufficient for comparing companies with different capital structures. A company with $100M market cap and $50M debt is actually worth $150M to an acquirer (who must assume the debt). Another company with $100M market cap and $50M in cash is worth only $50M net (the buyer gets $50M cash back). EV captures both of these correctly.',
     ],
     keyTakeaways: [
@@ -943,7 +943,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     beginnerExplain: [
       'Imagine you want to buy a house listed at $400,000. But the house has a $200,000 mortgage you must take over, and there is $10,000 cash sitting in an account that transfers with the house. The true cost to you is $400,000 + $200,000 - $10,000 = $590,000. Enterprise Value works exactly like this: start with the market cap (the listing price), add the debt you take on, subtract the cash you receive. It is the true all-in cost of buying the business.',
     ],
-    whenToUse: 'Use EV when computing valuation multiples for M&A, comparable company analysis (comps), or precedent transaction analysis. EV is always paired with an income metric that is also capital-structure-neutral - EBITDA, EBIT, or Revenue. Never divide EV by Net Income (that is the P/E ratio, which uses Equity Value).',
+    whenToUse: 'Use EV when computing valuation multiples for M&A, comparable company analysis (comps), or precedent transaction analysis. EV is always paired with an income metric that is also capital-structure-neutral - <a href="/glossary/ebitda">EBITDA</a>, EBIT, or Revenue. Never divide EV by <a href="/glossary/net-income">Net Income</a> (that is the <a href="/glossary/pe-ratio">P/E ratio</a>, which uses Equity Value). You can compute EV directly with the <a href="/finance/enterprise-value-calculator">enterprise value calculator</a>.',
     examples: {
       headers: ['Component', 'Company A', 'Company B'],
       rows: [
@@ -1000,8 +1000,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'ev-ebitda': {
     definition: [
-      'EV/EBITDA is a valuation multiple that divides a company\'s Enterprise Value (EV) by its EBITDA. It answers the question: how many years of current EBITDA would it take to pay the full price of the business? A multiple of 8× means the buyer is paying eight years\' worth of current EBITDA.',
-      'EV/EBITDA is the most widely used valuation multiple in M&A and private equity. Unlike the Price-to-Earnings (P/E) ratio, EV/EBITDA is capital-structure-neutral - both EV and EBITDA remove the effects of interest and tax, making it valid for comparing companies regardless of their debt levels or tax rates.',
+      'EV/EBITDA is a valuation multiple that divides a company\'s <a href="/glossary/enterprise-value">Enterprise Value</a> (EV) by its <a href="/glossary/ebitda">EBITDA</a>. It answers the question: how many years of current EBITDA would it take to pay the full price of the business? A multiple of 8x means the buyer is paying eight years\' worth of current EBITDA.',
+      'EV/EBITDA is the most widely used valuation multiple in M&A and private equity. Unlike the Price-to-Earnings (<a href="/glossary/pe-ratio">P/E</a>) ratio, EV/EBITDA is capital-structure-neutral - both EV and EBITDA remove the effects of interest and tax, making it valid for comparing companies regardless of their debt levels or tax rates.',
       'The multiple varies significantly by industry, growth rate, and margin profile. High-growth, high-margin businesses (SaaS, pharma) trade at premium multiples. Mature, lower-margin businesses (manufacturing, retail) trade at lower multiples. The appropriate multiple for any business reflects the market\'s expectation of future EBITDA growth and margin sustainability.',
     ],
     keyTakeaways: [
@@ -1011,7 +1011,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'In M&A, NTM (Next Twelve Months) EBITDA is used because buyers pay for future performance; LTM (Last Twelve Months) is used for historical benchmarking.',
       'Two companies with identical EV/EBITDA but different CapEx requirements are not equally valued - always also calculate EV/EBIT and EV/FCF to triangulate.',
     ],
-    fastFact: 'The average EV/EBITDA multiple for technology sector acquisitions globally reached approximately 20x in 2021 before declining to around 14x in 2023 as rising interest rates compressed valuation multiples. (S&P Global Market Intelligence, 2023)',
+    fastFact: 'The average EV/EBITDA multiple for technology sector acquisitions globally reached approximately 20x in 2021 before declining to around 14x in 2023 as rising interest rates compressed valuation multiples. (<a href="https://www.spglobal.com/marketintelligence/en/" target="_blank" rel="noopener noreferrer">S&P Global Market Intelligence, 2023</a>)',
     beginnerExplain: [
       'Imagine a corner shop earns $100,000 profit per year (EBITDA). If someone offers $800,000 to buy it, they are paying 8x EBITDA. The question the multiple answers is: how many years of current profits am I paying? An 8x deal pays back in 8 years at current earnings - assuming nothing changes. A 20x deal takes 20 years. Higher multiples make sense for businesses whose earnings are expected to grow rapidly, compressing the real payback period.',
     ],
@@ -1081,7 +1081,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Automatic gratuity (service charge) is often added for groups of 6 or more. Check the bill before tipping extra.',
       'Delivery tips: 15-20% is standard, with a minimum of $3-5 for small orders.',
     ],
-    fastFact: 'In the US, restaurant servers earn a federal tipped minimum wage of $2.13 per hour (US Department of Labor, 2024); tips typically make up 60-70% of their total income.',
+    fastFact: 'In the US, restaurant servers earn a federal tipped minimum wage of $2.13 per hour (<a href="https://www.dol.gov/agencies/whd/state/tipped" target="_blank" rel="noopener noreferrer">US Department of Labor, 2024</a>); tips typically make up 60-70% of their total income.',
     beginnerExplain: [
       'Think of it this way: your restaurant bill is $50. You want to leave an 18% tip. Multiply $50 by 0.18 = $9. Your total payment is $59. That $9 goes directly to the server as a thank-you for their service.',
       'If you are splitting the $50 bill with a friend and want to tip 18%, add the tip first: $50 + $9 = $59, then divide by two: $29.50 each. This is different from each of you tipping separately on your half, which could lead to uneven or forgotten tips.',
@@ -1141,9 +1141,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   },
   'gross-profit': {
     definition: [
-      'Gross Profit is the first profitability figure on an income statement. It is calculated as Revenue minus Cost of Goods Sold (COGS) - what remains after paying the direct costs of producing goods or delivering services, before any overhead, R&D, SG&A, interest, or tax.',
+      'Gross Profit is the first profitability figure on an income statement. It is calculated as <a href="/glossary/revenue">Revenue</a> minus <a href="/glossary/cogs">Cost of Goods Sold (COGS)</a> - what remains after paying the direct costs of producing goods or delivering services, before any overhead, R&D, <a href="/glossary/sga">SG&A</a>, interest, or tax.',
       'In absolute dollar terms, Gross Profit represents the pool of money available to cover all other business expenses and ultimately generate net profit. A business with $10M revenue and $7M COGS has $3M Gross Profit - $3M to cover SG&A, R&D, and debt service before generating net income.',
-      'Gross Profit alone is useful but incomplete - it must be read alongside Gross Profit Margin (the percentage) to understand efficiency. A high absolute Gross Profit on a large revenue base may still represent a thin margin if COGS is proportionally high.',
+      'Gross Profit alone is useful but incomplete - it must be read alongside <a href="/glossary/gross-profit-margin">Gross Profit Margin</a> (the percentage) to understand efficiency. A high absolute Gross Profit on a large revenue base may still represent a thin margin if COGS is proportionally high.',
     ],
     keyTakeaways: [
       'Gross Profit = Revenue minus COGS; it is the first profitability figure on the income statement, before operating expenses, interest, or tax.',
@@ -1211,7 +1211,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'gross-profit-margin': {
     definition: [
-      'Gross Profit Margin is Gross Profit expressed as a percentage of Revenue. It measures what proportion of each revenue dollar remains after paying the direct costs of producing goods or services. A 40% Gross Profit Margin means 40 cents of every dollar of revenue is available to cover operating expenses and generate profit.',
+      'Gross Profit Margin is <a href="/glossary/gross-profit">Gross Profit</a> expressed as a percentage of <a href="/glossary/revenue">Revenue</a>. It measures what proportion of each revenue dollar remains after paying the direct costs of producing goods or services. A 40% Gross Profit Margin means 40 cents of every dollar of revenue is available to cover operating expenses and generate profit.',
       'Gross Profit Margin is the first and most fundamental test of a business\'s unit economics. It reflects pricing power (can the company charge a premium?), production efficiency (can it make things cheaply?), and input cost exposure (how vulnerable is it to raw material price increases?).',
       'Gross Profit Margin varies enormously by industry and business model. Software companies with near-zero marginal delivery costs can achieve 70–80%+ margins. Grocery retailers with thin mark-ups on commodity goods often achieve only 20–25%. Cross-industry comparison is therefore less meaningful than benchmarking within a sector.',
     ],
@@ -1222,7 +1222,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Three main levers for improving gross margin: raising prices, reducing input costs, and shifting the product mix toward higher-margin items.',
       'Cross-industry comparisons of gross margin are misleading; always benchmark against direct sector peers.',
     ],
-    fastFact: 'Apple\'s gross margin expanded from approximately 38% in 2019 to over 44% in fiscal year 2023, driven by a growing share of high-margin Services revenue (which carries 70%+ margins) within its overall product mix. (Apple 10-K, FY2023)',
+    fastFact: 'Apple\'s gross margin expanded from approximately 38% in 2019 to over 44% in fiscal year 2023, driven by a growing share of high-margin Services revenue (which carries 70%+ margins) within its overall product mix. (<a href="https://investor.apple.com/sec-filings/annual-reports/" target="_blank" rel="noopener noreferrer">Apple 10-K, FY2023</a>)',
     beginnerExplain: [
       'If you run a lemonade stand and earn $2 from selling a cup that cost $0.50 to make, your gross margin is 75% - you kept 75 cents of every revenue dollar after covering direct costs. If your competitor uses more expensive lemons and only keeps 50 cents, their gross margin is 50%. Same price, same cups sold, different unit economics.',
       'Gross margin is the first test of whether a business model is inherently profitable at the unit level. A company with a very low gross margin needs enormous volume to survive - any rise in input costs can immediately threaten the entire business. A company with a high gross margin has far more room to invest, grow, and absorb cost shocks.',
@@ -1242,7 +1242,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     pitfalls: 'Gross Profit Margin improvements can sometimes result from COGS reclassification rather than genuine efficiency gains - costs moved from COGS to SG&A improve gross margin without any real change. When gross margin improves suddenly, always check whether the improvement is operational or definitional.',
     faqs: [
       { q: 'What is a good Gross Profit Margin?', a: 'It depends on the industry. Software: 65–80%. Pharma: 60–75%. Consumer goods: 30–50%. Manufacturing: 20–40%. Grocery: 20–30%. A margin well below the sector average usually signals a pricing or cost disadvantage.' },
-      { q: 'How is Gross Profit Margin different from Net Profit Margin?', a: 'Gross Profit Margin only deducts COGS. Net Profit Margin deducts all costs including SG&A, R&D, interest, and tax. Net Profit Margin is always lower. The gap between them represents the weight of overhead and financing costs.' },
+      { q: 'How is Gross Profit Margin different from Net Profit Margin?', a: 'Gross Profit Margin only deducts <a href="/glossary/cogs">COGS</a>. <a href="/glossary/net-profit-margin">Net Profit Margin</a> deducts all costs including SG&A, R&D, interest, and tax. Net Profit Margin is always lower. The gap between them represents the weight of overhead and financing costs.' },
       { q: 'Can Gross Profit Margin be improved?', a: 'Yes. The main levers are: raising prices (increases revenue without increasing COGS), reducing input costs (renegotiating supplier contracts, improving manufacturing efficiency), and changing product mix (selling more high-margin products). Scale can also improve margins if fixed production costs are spread over higher volume.' },
     ],
     quiz: {
@@ -1284,8 +1284,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'net-income': {
     definition: [
-      'Net Income (also called Net Profit, Net Earnings, or "the bottom line") is a company\'s profit after deducting every cost: COGS, operating expenses (SG&A, R&D), interest expense, and income tax. It is the final line of the income statement and represents what is left for shareholders after all obligations are met.',
-      'Net Income flows into the balance sheet through Retained Earnings (if not distributed as dividends). For public companies, Net Income divided by shares outstanding gives Earnings Per Share (EPS) - the most widely followed profitability metric in equity markets.',
+      'Net Income (also called Net Profit, Net Earnings, or "the bottom line") is a company\'s profit after deducting every cost: <a href="/glossary/cogs">COGS</a>, operating expenses (<a href="/glossary/sga">SG&A</a>, R&D), interest expense, and income tax. It is the final line of the income statement and represents what is left for shareholders after all obligations are met.',
+      'Net Income flows into the balance sheet through Retained Earnings (if not distributed as dividends). For public companies, Net Income divided by shares outstanding gives <a href="/glossary/eps">Earnings Per Share (EPS)</a> - the most widely followed profitability metric in equity markets.',
       'Net Income can be positive (profitable) or negative (a net loss). Sustained negative Net Income requires external financing (new debt or equity) to fund ongoing operations. Growth companies often run at a net loss deliberately, investing in future revenue at the expense of near-term profitability.',
     ],
     keyTakeaways: [
@@ -1360,8 +1360,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'net-profit-margin': {
     definition: [
-      'Net Profit Margin is Net Income expressed as a percentage of Revenue. It is the most comprehensive profitability ratio - measuring what percentage of each revenue dollar ultimately becomes profit for shareholders after every cost has been deducted: COGS, operating expenses, interest, and tax.',
-      'Unlike Gross Profit Margin (which only deducts COGS) or EBITDA Margin (which strips out interest, tax, and D&A), Net Profit Margin hides nothing. A business that looks profitable at the gross margin level may be unprofitable at the net margin level if it carries excessive overhead or debt.',
+      'Net Profit Margin is <a href="/glossary/net-income">Net Income</a> expressed as a percentage of <a href="/glossary/revenue">Revenue</a>. It is the most comprehensive profitability ratio - measuring what percentage of each revenue dollar ultimately becomes profit for shareholders after every cost has been deducted: <a href="/glossary/cogs">COGS</a>, operating expenses, interest, and tax.',
+      'Unlike <a href="/glossary/gross-profit-margin">Gross Profit Margin</a> (which only deducts COGS) or <a href="/glossary/ebitda-margin">EBITDA Margin</a> (which strips out interest, tax, and D&A), Net Profit Margin hides nothing. A business that looks profitable at the gross margin level may be unprofitable at the net margin level if it carries excessive overhead or debt.',
       'Net Profit Margin is most meaningful within an industry, not across industries. Grocery retailers operating at 1–3% net margins are not necessarily worse businesses than software companies at 20–30% - they have different unit economics, capital requirements, and growth profiles. The margin must be evaluated in the context of return on equity and asset turnover.',
     ],
     keyTakeaways: [
@@ -1374,7 +1374,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     beginnerExplain: [
       'If a bakery earns $100,000 in revenue but pays $40,000 in ingredients, $30,000 in wages, $8,000 in rent, $5,000 in loan interest, and $3,000 in taxes, its net profit is $14,000 - a net margin of 14%. For every dollar of revenue, 14 cents end up as actual profit. A grocery store might have a 2% net margin on vastly more revenue; a software company might have 25%. Neither is inherently better - it depends on the industry\'s cost structure and asset requirements.',
     ],
-    whenToUse: 'Use Net Profit Margin to assess overall bottom-line efficiency, calculate EPS sensitivities in financial models, and compare profitability across peers within the same sector. It is the most relevant metric for shareholders focused on reported earnings rather than operational cash flow.',
+    whenToUse: 'Use Net Profit Margin to assess overall bottom-line efficiency, calculate EPS sensitivities in financial models, and compare profitability across peers within the same sector. It is the most relevant metric for shareholders focused on reported earnings rather than operational cash flow. Calculate it quickly with the <a href="/finance/net-profit-margin-calculator">net profit margin calculator</a>.',
     examples: {
       headers: ['Company type', 'Net Income', 'Revenue', 'Net Margin', 'Context'],
       rows: [
@@ -1429,8 +1429,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'operating-expenses': {
     definition: [
-      'Operating Expenses (OpEx) are the ongoing costs of running the business that are not directly tied to producing goods or services (those are COGS). OpEx typically includes SG&A (Selling, General & Administrative expenses), R&D (Research & Development), and depreciation of operating assets. These costs appear on the income statement between Gross Profit and Operating Profit (EBIT).',
-      'OpEx is distinct from CapEx: CapEx is spending on long-lived assets (recorded on the balance sheet, expensed via depreciation), while OpEx is immediately expensed in the period incurred. This distinction matters for tax and for understanding the true cash cost of operating the business.',
+      'Operating Expenses (OpEx) are the ongoing costs of running the business that are not directly tied to producing goods or services (those are <a href="/glossary/cogs">COGS</a>). OpEx typically includes <a href="/glossary/sga">SG&A</a> (Selling, General & Administrative expenses), <a href="/glossary/rnd">R&D</a> (Research & Development), and depreciation of operating assets. These costs appear on the income statement between <a href="/glossary/gross-profit">Gross Profit</a> and <a href="/glossary/operating-profit">Operating Profit</a> (EBIT).',
+      'OpEx is distinct from <a href="/glossary/capex">CapEx</a>: CapEx is spending on long-lived assets (recorded on the balance sheet, expensed via depreciation), while OpEx is immediately expensed in the period incurred. This distinction matters for tax and for understanding the true cash cost of operating the business.',
       'The relationship between revenue growth and OpEx growth is critical to understanding operating leverage. If revenue grows faster than OpEx, operating leverage is positive - margins expand. If OpEx grows faster than revenue (as in aggressive growth investments), margins compress. Most growth company financial models include explicit assumptions about when OpEx will scale more slowly than revenue.',
     ],
     keyTakeaways: [
@@ -1499,9 +1499,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'operating-profit': {
     definition: [
-      'Operating Profit (also called EBIT - Earnings Before Interest and Tax, or Operating Income) is the profit generated from a company\'s core business operations after deducting COGS and all operating expenses, but before accounting for how the business is financed (interest) or taxed. It is the third major profit figure on an income statement, below Gross Profit and above EBT.',
+      'Operating Profit (also called EBIT - Earnings Before Interest and Tax, or Operating Income) is the profit generated from a company\'s core business operations after deducting <a href="/glossary/cogs">COGS</a> and all operating expenses, but before accounting for how the business is financed (interest) or taxed. It is the third major profit figure on an income statement, below <a href="/glossary/gross-profit">Gross Profit</a> and above <a href="/glossary/ebt">EBT</a>.',
       'Operating Profit is the clearest signal of how well management runs the core business, independent of the financing and tax decisions made at the corporate level. Two identical businesses - one debt-free and one heavily leveraged - will show the same Operating Profit but very different EBT and Net Income.',
-      'Operating Profit is closely related to EBITDA, differing only by the inclusion of depreciation and amortization: EBITDA = Operating Profit + D&A. Operating Profit is a more conservative measure of performance because it treats depreciation as a real cost of using assets, which it is.',
+      'Operating Profit is closely related to <a href="/glossary/ebitda">EBITDA</a>, differing only by the inclusion of depreciation and amortization: EBITDA = Operating Profit + D&A. Operating Profit is a more conservative measure of performance because it treats depreciation as a real cost of using assets, which it is.',
     ],
     keyTakeaways: [
       'Operating Profit, EBIT, and Operating Income are three names for the same metric: profit from core operations before interest and tax.',
@@ -1573,8 +1573,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'operating-profit-margin': {
     definition: [
-      'Operating Profit Margin (also called EBIT Margin) is Operating Profit (EBIT) expressed as a percentage of Revenue. It measures how efficiently a company converts revenue into operating profit - the percentage of each revenue dollar that remains after paying COGS and all operating expenses, but before interest and tax.',
-      'Operating Profit Margin sits between Gross Profit Margin (which only deducts COGS) and Net Profit Margin (which deducts everything). The gap between Gross Margin and Operating Margin reflects the weight of SG&A and R&D. The gap between Operating Margin and Net Margin reflects the cost of debt (interest) and the tax burden.',
+      'Operating Profit Margin (also called EBIT Margin) is <a href="/glossary/operating-profit">Operating Profit</a> (EBIT) expressed as a percentage of <a href="/glossary/revenue">Revenue</a>. It measures how efficiently a company converts revenue into operating profit - the percentage of each revenue dollar that remains after paying COGS and all operating expenses, but before interest and tax.',
+      'Operating Profit Margin sits between <a href="/glossary/gross-profit-margin">Gross Profit Margin</a> (which only deducts COGS) and <a href="/glossary/net-profit-margin">Net Profit Margin</a> (which deducts everything). The gap between Gross Margin and Operating Margin reflects the weight of SG&A and R&D. The gap between Operating Margin and Net Margin reflects the cost of debt (interest) and the tax burden.',
       'The margin is capital-structure-neutral: a highly leveraged company and a debt-free company with identical operations will show the same Operating Profit Margin but different Net Profit Margins. This makes it a fair basis for operational benchmarking across peers with different financing histories.',
     ],
     keyTakeaways: [
@@ -1588,7 +1588,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'If a business earns $1,000,000 in revenue and its Operating Profit (after COGS and all overhead, but before paying interest and taxes) is $200,000, its Operating Profit Margin is 20%. This means 20 cents of every revenue dollar survive all the operating costs of running the business. The remaining 80 cents went to ingredients, staff, rent, and other day-to-day costs.',
       'Think of Operating Profit Margin as the efficiency score for the business operations themselves - not for how it was financed or where it is headquartered. Two businesses in the same industry with very different Operating Margins are running their operations very differently, regardless of their debt.',
     ],
-    whenToUse: 'Use Operating Profit Margin to benchmark operational efficiency across companies with different capital structures or in cross-border M&A where tax rates differ. It is more conservative than EBITDA Margin (includes depreciation) and more comparable than Net Profit Margin (excludes financing and tax effects).',
+    whenToUse: 'Use Operating Profit Margin to benchmark operational efficiency across companies with different capital structures or in cross-border M&A where tax rates differ. It is more conservative than <a href="/glossary/ebitda-margin">EBITDA Margin</a> (includes depreciation) and more comparable than Net Profit Margin (excludes financing and tax effects). Calculate it with the <a href="/finance/operating-profit-margin-calculator">operating profit margin calculator</a>.',
     examples: {
       headers: ['Industry', 'Typical operating margin', 'Key driver'],
       rows: [
@@ -1645,7 +1645,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'revenue': {
     definition: [
       'Revenue (also called "the top line," "sales," or "turnover") is the total income a company earns from its primary business activities - selling goods, delivering services, charging subscriptions, or collecting fees - before any costs are deducted. It is literally the first line of an income statement, above all profit metrics.',
-      'Every profitability ratio - Gross Margin, EBITDA Margin, Net Profit Margin - divides a profit figure by Revenue. Revenue is therefore the common denominator of business performance measurement. Growing revenue while maintaining or improving margins is the primary value creation path for most businesses.',
+      'Every profitability ratio - <a href="/glossary/gross-profit-margin">Gross Margin</a>, <a href="/glossary/ebitda-margin">EBITDA Margin</a>, <a href="/glossary/net-profit-margin">Net Profit Margin</a> - divides a profit figure by Revenue. Revenue is therefore the common denominator of business performance measurement. Growing revenue while maintaining or improving margins is the primary value creation path for most businesses.',
       'Revenue recognition rules (GAAP ASC 606, IFRS 15) determine when revenue is recorded. The principle is that revenue is recognised when a performance obligation is satisfied - not necessarily when cash is received. This creates the possibility of revenue being booked before cash is collected (accounts receivable) or after cash is received (deferred revenue).',
     ],
     keyTakeaways: [
@@ -1655,7 +1655,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Recurring subscription revenue (SaaS) commands premium valuation multiples because it is predictable; transactional and project revenue is less visible and valued lower.',
       'Revenue growth without gross margin expansion or positive unit economics is not inherently valuable - discounting or high acquisition costs can inflate revenue while destroying value.',
     ],
-    fastFact: 'Global SaaS revenue reached approximately $195 billion in 2023, up from $31 billion in 2015, growing at a compound annual rate of roughly 26%, driven by the shift from perpetual licence to recurring subscription models. (Gartner, 2023)',
+    fastFact: 'Global SaaS revenue reached approximately $195 billion in 2023, up from $31 billion in 2015, growing at a compound annual rate of roughly 26%, driven by the shift from perpetual licence to recurring subscription models. (<a href="https://www.gartner.com/en/newsroom" target="_blank" rel="noopener noreferrer">Gartner, 2023</a>)',
     beginnerExplain: [
       'Revenue is the easiest concept in finance: it is simply the total amount customers paid you for your products or services, before you subtract any costs. If a bakery sells 200 loaves at $5 each, its revenue is $1,000. If 50 of those customers are regulars who prepay monthly, that $250 is still revenue - it was earned by delivering the bread.',
       'Revenue is called "the top line" because it literally sits at the top of the income statement. Every other financial metric - gross profit, operating profit, net income - is derived by subtracting costs from it. Growing revenue is the primary way most businesses create value, but only if each additional dollar of revenue leaves more profit behind after costs.',
@@ -1711,7 +1711,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'sga': {
     definition: [
       'SG&A (Selling, General & Administrative expenses) is the collective label for all operating costs that are not directly related to producing goods or services. Selling expenses include the sales force, sales commissions, marketing, and customer acquisition costs. General & Administrative (G&A) expenses cover executive salaries, finance and legal functions, HR, IT infrastructure, office rent, and insurance.',
-      'SG&A sits below Gross Profit on the income statement and is the primary driver of the gap between Gross Profit Margin and Operating Profit Margin. A business with 60% Gross Margin and 25% SG&A-to-revenue ratio will have a 35% Operating Margin. One with the same Gross Margin but 45% SG&A will have only 15% Operating Margin.',
+      'SG&A sits below <a href="/glossary/gross-profit">Gross Profit</a> on the income statement and is the primary driver of the gap between <a href="/glossary/gross-profit-margin">Gross Profit Margin</a> and <a href="/glossary/operating-profit-margin">Operating Profit Margin</a>. A business with 60% Gross Margin and 25% SG&A-to-revenue ratio will have a 35% Operating Margin. One with the same Gross Margin but 45% SG&A will have only 15% Operating Margin.',
       'SG&A is often the largest lever for margin improvement in mature businesses. Cost reduction programmes, shared service centres, and automation all target SG&A. In growth-stage companies, however, elevated SG&A is intentional - heavy sales and marketing investment to acquire customers and grow revenue faster than costs.',
     ],
     keyTakeaways: [
@@ -1738,7 +1738,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'SG&A cuts can be a short-term profit lever that damages long-term growth - particularly cuts to sales and marketing. When comparing SG&A across companies, always separate Selling expenses (tied to growth) from G&A (overhead). A company with lower G&A but higher Selling costs may actually be more efficiently structured if it is converting that spend into revenue.',
     faqs: [
-      { q: 'Is SG&A the same as operating expenses?', a: 'SG&A is a major component of operating expenses, but not all of them. R&D is usually reported separately (especially for tech and pharma companies). Depreciation of operating assets is also an operating expense, often reported separately from SG&A.' },
+      { q: 'Is SG&A the same as operating expenses?', a: 'SG&A is a major component of operating expenses, but not all of them. <a href="/glossary/rnd">R&D</a> is usually reported separately (especially for tech and pharma companies). Depreciation of operating assets is also an operating expense, often reported separately from SG&A.' },
       { q: 'Why do SaaS companies have high SG&A?', a: 'SaaS businesses invest heavily in sales and marketing to acquire subscribers and grow ARR. Customer acquisition costs (CAC) are typically expensed immediately as SG&A even though the customer will generate recurring revenue for multiple years. This front-loading of cost is why SaaS businesses often run at operating losses in growth phases despite strong gross margins.' },
       { q: 'What is a normal SG&A-to-revenue ratio?', a: 'It varies significantly. Mature, efficient businesses aim for SG&A below 20% of revenue. Growth-stage SaaS companies may run at 50–80% during rapid expansion. Industrial companies often target below 15%. There is no universal benchmark - compare against direct peers.' },
     ],
@@ -1782,8 +1782,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'rnd': {
     definition: [
       'R&D expense covers all costs directly associated with research (generating new knowledge) and development (converting that knowledge into products or processes). Under US GAAP (ASC 730), nearly all R&D costs must be expensed as incurred - meaning they reduce profit in the period they occur rather than being capitalised as an asset. This treatment depresses reported earnings in the current period even when R&D spending generates long-lived competitive advantages.',
-      'R&D sits as a separate line item below Gross Profit on the income statement, alongside SG&A, and above Operating Profit (EBIT). Unlike COGS (which varies with production volume) and SG&A (which covers overhead and sales), R&D is a discretionary investment in future capability. A company can cut R&D to hit a short-term earnings target - but doing so sacrifices the product pipeline and long-term competitiveness.',
-      'R&D intensity (R&D as a percentage of revenue) varies enormously by industry. Pharmaceutical and biotech companies may spend 15-25% of revenue on R&D to advance drug pipelines. Semiconductor companies run at 15-20%. Enterprise software runs at 10-20%. By contrast, consumer staples and retail may spend under 2%. When comparing EBIT margins across companies, always check whether differences in R&D intensity explain part of the gap.',
+      'R&D sits as a separate line item below Gross Profit on the income statement, alongside <a href="/glossary/sga">SG&A</a>, and above Operating Profit (<a href="/glossary/ebit">EBIT</a>). Unlike COGS (which varies with production volume) and SG&A (which covers overhead and sales), R&D is a discretionary investment in future capability. A company can cut R&D to hit a short-term earnings target - but doing so sacrifices the product pipeline and long-term competitiveness.',
+      'R&D intensity (R&D as a percentage of revenue) varies enormously by industry. Pharmaceutical and biotech companies may spend 15-25% of revenue on R&D to advance drug pipelines. Semiconductor companies run at 15-20%. Enterprise software runs at 10-20%. By contrast, consumer staples and retail may spend under 2%. When comparing <a href="/glossary/ebitda">EBITDA</a> and EBIT margins across companies, always check whether differences in R&D intensity explain part of the gap.',
     ],
     keyTakeaways: [
       'R&D expense covers research (generating new knowledge) and development (converting knowledge into products); under US GAAP (ASC 730), nearly all R&D is expensed immediately rather than capitalised as an asset.',
@@ -1792,7 +1792,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Under IFRS (IAS 38), development costs (not research) may be capitalised if six specific criteria are met, creating a GAAP/IFRS divergence that inflates reported EBIT for IFRS-reporting peers.',
       'Cutting R&D to hit a short-term earnings target immediately improves reported profit while quietly depleting the future product pipeline and competitive position.',
     ],
-    fastFact: 'Global pharmaceutical R&D spending reached approximately $245 billion in 2022, up from $137 billion a decade earlier, reflecting the escalating cost of bringing new drugs through regulatory approval - a typical new drug now requires over $2 billion and 10-15 years from discovery to approval. (IQVIA Institute, 2023)',
+    fastFact: 'Global pharmaceutical R&D spending reached approximately $245 billion in 2022, up from $137 billion a decade earlier, reflecting the escalating cost of bringing new drugs through regulatory approval - a typical new drug now requires over $2 billion and 10-15 years from discovery to approval. (<a href="https://www.iqvia.com/insights/the-iqvia-institute" target="_blank" rel="noopener noreferrer">IQVIA Institute, 2023</a>)',
     beginnerExplain: [
       'Imagine you run a bakery and you hire a baker specifically to experiment with new recipes - trying different ingredients, testing new ovens, developing a gluten-free line. Those wages do not go into the cost of today\'s bread. Instead, the entire experimentation cost is written off as an expense immediately, even though the resulting recipe might generate revenue for years.',
       'That is essentially what R&D expense is: money a company spends on experiments that might - or might not - become profitable products in the future. Under US accounting rules, almost all R&D is expensed immediately, which depresses current profits even when the spending is building real future value. This is why pharmaceutical companies can report operating losses while simultaneously building drug pipelines worth tens of billions of dollars.',
@@ -1866,8 +1866,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The Cash Conversion Cycle (DSO + DIO - DPO) provides a granular measure of how many days of cash are tied up in the operating cycle.',
       'In M&A, Working Capital normalisation defines the target level expected at closing; deviations above or below trigger purchase price adjustments - a major deal mechanic in most transactions.',
     ],
-    fastFact: 'Amazon has operated with negative working capital throughout most of its history - in 2022, its current liabilities exceeded current assets by over $30 billion - because it collects from customers days before paying suppliers, effectively using supplier credit as interest-free funding. (Amazon 10-K, 2022)',
-    whenToUse: 'Monitor Working Capital trends to assess liquidity and cash conversion efficiency. Use the Cash Conversion Cycle (Days Sales Outstanding + Days Inventory Outstanding − Days Payables Outstanding) for a more granular view. In M&A, analyse Working Capital normalisation - the target Working Capital level that a buyer would expect at closing.',
+    fastFact: 'Amazon has operated with negative working capital throughout most of its history - in 2022, its current liabilities exceeded current assets by over $30 billion - because it collects from customers days before paying suppliers, effectively using supplier credit as interest-free funding. (<a href="https://ir.aboutamazon.com/sec-filings/annual-reports/" target="_blank" rel="noopener noreferrer">Amazon 10-K, 2022</a>)',
+    whenToUse: 'Monitor Working Capital trends to assess liquidity and cash conversion efficiency. Use the Cash Conversion Cycle (Days Sales Outstanding + Days Inventory Outstanding - Days Payables Outstanding) for a more granular view. In M&A, analyse Working Capital normalisation - the target Working Capital level that a buyer would expect at closing. Calculate it with the <a href="/finance/working-capital-calculator">working capital calculator</a>.',
     examples: {
       headers: ['Current Asset / Liability', 'Typical range (% of revenue)', 'What it signals'],
       rows: [
@@ -1924,19 +1924,19 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'free-cash-flow': {
     definition: [
-      'Free cash flow (FCF) is the cash a business generates from its operations after funding the capital expenditure required to maintain and grow its asset base. The standard formula is: $$\\text{FCF} = \\text{Operating Cash Flow} - \\text{Capital Expenditure}$$ A more granular derivation starts from EBITDA: $$\\text{FCF} \\approx \\text{EBITDA} - \\text{CapEx} - \\Delta\\text{Working Capital} - \\text{Cash Taxes}$$ This version makes explicit the four principal claims on operating earnings before any capital is available to providers of finance.',
-      'The gap between EBITDA and FCF can be vast in capital-intensive or fast-growing businesses. A manufacturer with strong EBITDA that is simultaneously expanding capacity can have negative FCF for years. A software company with minimal CapEx and stable working capital converts nearly all of its EBITDA into cash.',
+      'Free cash flow (FCF) is the cash a business generates from its operations after funding the capital expenditure required to maintain and grow its asset base. The standard formula is: $$\\text{FCF} = \\text{Operating Cash Flow} - \\text{Capital Expenditure}$$ A more granular derivation starts from <a href="/glossary/ebitda">EBITDA</a>: $$\\text{FCF} \\approx \\text{EBITDA} - \\text{CapEx} - \\Delta\\text{Working Capital} - \\text{Cash Taxes}$$ This version makes explicit the four principal claims on operating earnings before any capital is available to providers of finance.',
+      'The gap between EBITDA and FCF can be vast in capital-intensive or fast-growing businesses. A manufacturer with strong EBITDA that is simultaneously expanding capacity can have negative FCF for years. A software company with minimal <a href="/glossary/capex">CapEx</a> and stable <a href="/glossary/working-capital">working capital</a> converts nearly all of its EBITDA into cash.',
       'FCF represents the discretionary cash available to the firm after it has paid all operating costs and reinvested in its business. This cash can be returned to equity holders via dividends or buybacks, used to repay debt, or deployed into acquisitions. It is the purest measure of economic value generation available from public financial statements.',
     ],
     keyTakeaways: [
-      'Free Cash Flow (FCF) = Operating Cash Flow - Capital Expenditure; it is the cash remaining after the business has funded all reinvestment required to maintain and grow its asset base.',
+      'Free Cash Flow (FCF) = <a href="/glossary/operating-cash-flow">Operating Cash Flow</a> - Capital Expenditure; it is the cash remaining after the business has funded all reinvestment required to maintain and grow its asset base.',
       'EBITDA and FCF can diverge enormously: CapEx, working capital investment, and cash taxes are the three main claims that separate reported EBITDA from actual cash generation.',
       'FCF yield (FCF / Market Capitalization) is a valuation metric comparable to earnings yield but far more resistant to accounting manipulation because it is anchored to actual cash movements.',
       'Asset-light businesses (SaaS, professional services) typically convert 70-90% of EBITDA to FCF; capital-intensive businesses (utilities, manufacturing) may convert only 15-30% after heavy equipment investment.',
       'If CapEx is persistently below depreciation, the business may be under-investing - near-term FCF looks high while the underlying asset base quietly deteriorates.',
     ],
-    fastFact: 'Alphabet (Google) generated approximately $69 billion in free cash flow in 2023, representing a FCF margin of roughly 23% on $307 billion of revenue - illustrating the exceptional cash conversion of asset-light digital advertising and cloud businesses. (Alphabet 10-K, 2023)',
-    whenToUse: 'Use FCF - rather than net income or EBITDA - when you want to assess how much economic value a business is actually creating for its owners after accounting for reinvestment requirements. Use FCF yield (FCF / Market Cap) as a valuation metric comparable to earnings yield but more resistant to accounting manipulation. Use FCF when stress-testing a leveraged company\'s ability to service debt, since interest and principal must be paid in cash, not accounting profit.',
+    fastFact: 'Alphabet (Google) generated approximately $69 billion in free cash flow in 2023, representing a FCF margin of roughly 23% on $307 billion of revenue - illustrating the exceptional cash conversion of asset-light digital advertising and cloud businesses. (<a href="https://abc.xyz/investor/" target="_blank" rel="noopener noreferrer">Alphabet 10-K, 2023</a>)',
+    whenToUse: 'Use FCF - rather than <a href="/glossary/net-income">net income</a> or <a href="/glossary/ebitda">EBITDA</a> - when you want to assess how much economic value a business is actually creating for its owners after accounting for reinvestment requirements. Use FCF yield (FCF / Market Cap) as a valuation metric comparable to earnings yield but more resistant to accounting manipulation. Use FCF when stress-testing a leveraged company\'s ability to service debt, since interest and principal must be paid in cash, not accounting profit. Calculate it with the <a href="/finance/free-cash-flow-calculator">free cash flow calculator</a>.',
     examples: {
       headers: ['Company type', 'EBITDA', 'CapEx', 'ΔWorking Capital', 'Cash taxes', 'FCF', 'FCF / EBITDA'],
       rows: [
@@ -1991,9 +1991,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'operating-cash-flow': {
     definition: [
-      'Operating Cash Flow (OCF) is the cash generated by a company\'s core business operations in an accounting period - before any capital expenditure or financing activities. It appears as the subtotal of the "Cash from Operating Activities" section of the three-part cash flow statement. The starting point is net income; non-cash charges such as depreciation and amortisation are added back because they reduced reported income but consumed no cash; changes in working capital accounts (receivables, inventory, payables) are then adjusted because cash collection and payment timing differs from when revenue and expenses are recognised under accrual accounting.',
-      'The core equation is OCF = Net Income + Depreciation & Amortisation - Increase in Working Capital. Working capital changes are the most variable and often misunderstood component. When receivables grow (more sales on credit, not yet collected), cash is consumed even though revenue is already booked - OCF falls below net income. When a company collects subscriptions in advance, deferred revenue (a liability) rises and OCF exceeds net income. Inventory build, payables stretch, and prepaid expenses all affect OCF without appearing on the income statement.',
-      'OCF is the input for Free Cash Flow: FCF = OCF - CapEx. It is also used independently to test quality of earnings. An OCF-to-Net Income ratio consistently above 1.0x indicates cash earnings are exceeding accrual earnings - a mark of financial quality. A ratio persistently below 0.8x in a mature business signals that accrual profits may be overstated relative to actual cash generation.',
+      'Operating Cash Flow (OCF) is the cash generated by a company\'s core business operations in an accounting period - before any capital expenditure or financing activities. It appears as the subtotal of the "Cash from Operating Activities" section of the three-part cash flow statement. The starting point is <a href="/glossary/net-income">net income</a>; non-cash charges such as <a href="/glossary/depreciation-amortization">depreciation and amortization</a> are added back because they reduced reported income but consumed no cash; changes in <a href="/glossary/working-capital">working capital</a> accounts (receivables, inventory, payables) are then adjusted because cash collection and payment timing differs from when revenue and expenses are recognised under accrual accounting.',
+      'The core equation is OCF = Net Income + Depreciation & Amortization - Increase in Working Capital. Working capital changes are the most variable and often misunderstood component. When receivables grow (more sales on credit, not yet collected), cash is consumed even though revenue is already booked - OCF falls below net income. When a company collects subscriptions in advance, deferred revenue (a liability) rises and OCF exceeds net income. Inventory build, payables stretch, and prepaid expenses all affect OCF without appearing on the income statement.',
+      'OCF is the input for <a href="/glossary/free-cash-flow">Free Cash Flow</a>: FCF = OCF - <a href="/glossary/capex">CapEx</a>. It is also used independently to test quality of earnings. An OCF-to-Net Income ratio consistently above 1.0x indicates cash earnings are exceeding accrual earnings - a mark of financial quality. A ratio persistently below 0.8x in a mature business signals that accrual profits may be overstated relative to actual cash generation.',
     ],
     keyTakeaways: [
       'Operating Cash Flow (OCF) = Net Income + Depreciation & Amortisation - Increase in Working Capital; it measures actual cash from core operations before capital expenditure or financing.',
@@ -2060,7 +2060,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'fraction': {
     definition: [
-      'A fraction represents a part of a whole as a ratio of two integers: a numerator (top) and a denominator (bottom), written $$\\frac{a}{b}$$ where $$b \\neq 0$$. The denominator defines the size of each equal part; the numerator counts how many of those parts are taken. Fractions are exact - unlike decimals, which may require infinite digits to express a value like $$\\frac{1}{3}$$, a fraction represents the quantity precisely without rounding.',
+      'A fraction represents a part of a whole as a ratio of two integers: a <a href="/glossary/numerator">numerator</a> (top) and a <a href="/glossary/denominator">denominator</a> (bottom), written $$\\frac{a}{b}$$ where $$b \\neq 0$$. The denominator defines the size of each equal part; the numerator counts how many of those parts are taken. Fractions are exact - unlike decimals, which may require infinite digits to express a value like $$\\frac{1}{3}$$, a fraction represents the quantity precisely without rounding.',
       'Fractions are classified by the relationship between numerator and denominator. A proper fraction has a numerator smaller than the denominator ($$\\frac{3}{4}$$) and represents a value less than 1. An improper fraction has a numerator equal to or greater than the denominator ($$\\frac{7}{4}$$) and represents 1 or more. A mixed number combines a whole-number part with a proper fraction ($$1\\frac{3}{4}$$) and is the human-readable form of an improper fraction.',
       'Arithmetic with fractions requires attention to the denominator. Multiplication and division operate directly on numerators and denominators. Addition and subtraction require a common denominator first - the least common denominator (LCD) is the smallest integer divisible by all denominators in the expression.',
     ],
@@ -2126,7 +2126,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'percentage': {
     definition: [
       'A percentage is a dimensionless ratio expressed as a fraction of 100. The word derives from the Latin "per centum," meaning "by the hundred." It is the universal language for expressing proportions because it places all comparisons on a common scale - 40 out of 80 and 50 out of 100 are both immediately legible as 50% without further calculation.',
-      'Percentages, decimals, and fractions are three representations of the same underlying ratio. A percentage divides the numerator by the denominator and multiplies by 100; a decimal divides without the multiplication; a fraction leaves the division unexpressed. Converting between them is routine, but context determines which form is most communicable: financial reports favour percentages, engineering calculations favour decimals, and exact computation favours fractions.',
+      'Percentages, decimals, and <a href="/glossary/fraction">fractions</a> are three representations of the same underlying ratio. A percentage divides the numerator by the denominator and multiplies by 100; a decimal divides without the multiplication; a fraction leaves the division unexpressed. Converting between them is routine, but context determines which form is most communicable: financial reports favour percentages, engineering calculations favour decimals, and exact computation favours fractions.',
       'A critical property of percentages is their asymmetry under reversal. A 50% increase followed by a 50% decrease does not return to the original value - it leaves you at 75% of the start, because each percentage is applied to a different base. Understanding base effects is essential for interpreting compounding, discounts, and sequential changes correctly.',
     ],
     keyTakeaways: [
@@ -2140,7 +2140,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'A percentage is just a way of saying "out of 100." If 30 students out of 120 passed a test, divide 30 by 120 (which gives 0.25) and multiply by 100 to get 25%. You have converted "30 out of 120" into a number everyone can instantly compare - regardless of how big the class is.',
       'That standardization is the whole point of percentages: they make proportions from completely different-sized groups directly comparable. A 25% pass rate in a class of 120 and a 25% pass rate in a class of 4,000 describe the same proportion, even though the absolute numbers are completely different.',
     ],
-    whenToUse: 'Use percentages when communicating proportions to a general audience or when comparing parts of different-sized wholes on a common scale. Use decimals when inputting values into formulas or calculations. Use fractions when exact rational representation is required without rounding error.',
+    whenToUse: 'Use percentages when communicating proportions to a general audience or when comparing parts of different-sized wholes on a common scale. Use decimals when inputting values into formulas or calculations. Use fractions when exact rational representation is required without rounding error. Try the <a href="/math/percentage-calculator">percentage calculator</a> for quick calculations.',
     examples: {
       headers: ['Value', 'As fraction', 'As decimal', 'As percentage'],
       rows: [
@@ -2155,7 +2155,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     faqs: [
       { q: 'What is the formula for calculating a percentage?', a: 'The standard formula is: Percentage = (Part / Whole) × 100. For example, if 30 students out of 120 passed an exam, the pass rate is (30 / 120) × 100 = 25%. Identify the "whole" carefully - it is the reference value against which the part is being measured.' },
       { q: 'Can a percentage exceed 100%?', a: 'Yes. A percentage exceeds 100% whenever the part is larger than the whole - for example, a value that has more than doubled is above 200% of its original. Percentages below 0% are also valid in contexts like negative returns or temperature changes below a reference point.' },
-      { q: 'What is the difference between a percentage and a percentage point?', a: 'A percentage expresses a proportion. A percentage point is the arithmetic difference between two percentages. If a tax rate rises from 20% to 25%, it increased by 5 percentage points but by 25% relative to its original value. Confusing the two is one of the most common errors in financial and statistical reporting.' },
+      { q: 'What is the difference between a percentage and a percentage point?', a: 'A percentage expresses a proportion. A <a href="/glossary/percentage-point">percentage point</a> is the arithmetic difference between two percentages. If a tax rate rises from 20% to 25%, it increased by 5 percentage points but by 25% relative to its original value. Confusing the two is one of the most common errors in financial and statistical reporting.' },
     ],
     quiz: {
       topic: 'percentages',
@@ -2191,7 +2191,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'percentage-change': {
     definition: [
       'Percentage change measures how much a quantity has changed relative to its original (starting) value, expressed as a percentage. It is signed: a positive result is an increase; a negative result is a decrease. The formula anchors the comparison to the starting point: $$\\text{Percentage Change} = \\frac{\\text{New} - \\text{Old}}{|\\text{Old}|} \\times 100$$',
-      'This directionality is what distinguishes percentage change from percentage difference. Percentage change has a clear temporal or causal order - there is a "before" and an "after." When that order does not exist (two independent measurements, two simultaneous observations), percentage difference using the average as the base is the appropriate metric.',
+      'This directionality is what distinguishes percentage change from <a href="/glossary/percentage-difference">percentage difference</a>. Percentage change has a clear temporal or causal order - there is a "before" and an "after." When that order does not exist (two independent measurements, two simultaneous observations), percentage difference using the average as the base is the appropriate metric.',
       'Sequential percentage changes do not add linearly. A 30% increase followed by a 20% decrease yields a net change of 4% - not 10% - because the second change is applied to the already-modified value. Percentage changes must be multiplied as growth factors (1.30 × 0.80 = 1.04) rather than summed.',
     ],
     keyTakeaways: [
@@ -2205,7 +2205,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Percentage change tells you how much something grew or shrank relative to where it started. The starting value is always the yardstick. If your salary goes from $2,000 to $2,500, the increase is $500. Divide that by the original $2,000: 500 ÷ 2,000 = 25%.',
       'If you mistakenly divided by the new salary ($2,500) you would get 20% - a different answer. The starting point is the only fair reference because that is what you were actually comparing against. This same principle explains why a 50% increase followed by a 50% decrease does not net to zero: the second 50% is taken from the larger, new number.',
     ],
-    whenToUse: 'Use percentage change when there is a clear reference point - a prior period, a baseline measurement, or an original value - and you want to express how much it has grown or shrunk. Use percentage difference instead when comparing two values with no defined starting point. Use percentage points when comparing two percentage figures directly.',
+    whenToUse: 'Use percentage change when there is a clear reference point - a prior period, a baseline measurement, or an original value - and you want to express how much it has grown or shrunk. Use <a href="/glossary/percentage-difference">percentage difference</a> instead when comparing two values with no defined starting point. Use <a href="/glossary/percentage-point">percentage points</a> when comparing two percentage figures directly.',
     examples: {
       headers: ['Scenario', 'Old value', 'New value', 'Calculation', 'Result'],
       rows: [
@@ -2412,7 +2412,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     faqs: [
       { q: 'How do I reverse a percentage increase?', a: 'To find the percentage decrease needed to return to the original value after a P% increase, use: Decrease% = P / (100 + P) × 100. After a 25% increase, you need a 20% decrease. After a 100% increase (doubling), you need a 50% decrease. The reversal percentage is always smaller than the original increase.' },
       { q: 'What does a 100% increase mean?', a: 'A 100% increase means the value has doubled. The new value equals the original plus 100% of it: New = Old + Old = 2 × Old. A 200% increase means the value has tripled. Note that "increase by 200%" and "increase to 200%" mean different things - the latter means the value doubled.' },
-      { q: 'Is percentage increase the same as a growth rate?', a: 'Yes, when calculated over a single period. A period-over-period percentage increase is a simple growth rate. When growth compounds over multiple periods, a compound annual growth rate (CAGR) is more appropriate, as it accounts for the multiplicative nature of sequential percentage increases.' },
+      { q: 'Is percentage increase the same as a growth rate?', a: 'Yes, when calculated over a single period. A period-over-period percentage increase is a simple growth rate. When growth compounds over multiple periods, a <a href="/glossary/cagr">compound annual growth rate (CAGR)</a> is more appropriate, as it accounts for the multiplicative nature of sequential percentage increases.' },
     ],
     quiz: {
       topic: 'percentage increase',
@@ -2448,7 +2448,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'percentage-point': {
     definition: [
       'A percentage point (pp) is the arithmetic difference between two percentage values. If a central bank raises its benchmark rate from 3% to 5%, the increase is 2 percentage points. This is a unit of measurement, not a relative change. It is distinct from saying the rate increased "by 2%" - that phrasing would mean 2% of the original 3%, which equals 0.06 percentage points, a fundamentally different magnitude.',
-      'The confusion between percentage points and percentage change is pervasive in journalism, politics, and business reporting, and it materially changes the meaning of a statement. An interest rate rising from 1% to 2% is a 1 percentage point increase but a 100% relative increase. Whether you use percentage points or percentage change can make the same event appear trivially small or dramatically large.',
+      'The confusion between percentage points and <a href="/glossary/percentage-change">percentage change</a> is pervasive in journalism, politics, and business reporting, and it materially changes the meaning of a statement. An interest rate rising from 1% to 2% is a 1 percentage point increase but a 100% relative increase. Whether you use percentage points or percentage change can make the same event appear trivially small or dramatically large.',
       'Percentage points are dimensionless and absolute - they represent the raw difference on the percentage scale. They are most useful when the underlying percentages are of the same type and are being compared directly, such as comparing rates across time or groups.',
     ],
     keyTakeaways: [
@@ -2523,7 +2523,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     ],
     keyTakeaways: [
       'Standard Pomodoro: 25 minutes focused work, 5-minute short break, 15-30 minute long break after every 4 Pomodoros.',
-      'The 25-minute block is a default, not a rule. People with ADHD often do better with 10-15 minute blocks; deep work sessions can extend to 40-50 minutes.',
+      'The 25-minute block is a default, not a rule. People with <a href="/glossary/adhd">ADHD</a> often do better with 10-15 minute blocks; deep work sessions can extend to 40-50 minutes.',
       'Stopping when the timer rings is as important as starting. Skipping breaks undercuts the technique\'s core mechanism.',
       'Francesco Cirillo published the technique formally in 2006. The 25-minute interval was selected by experimenting with different durations as a student.',
     ],
@@ -2554,7 +2554,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       },
       {
         q: 'Does the Pomodoro Technique work for ADHD?',
-        a: 'It can, but the standard 25-minute block often needs adjusting. Many adults with ADHD find that 10 to 20 minute blocks work better. The technique\'s core benefit - breaking work into finite intervals with a known end point - addresses one of ADHD\'s key barriers: task initiation friction. The ADHD break calculator adjusts the interval based on your actual attention span.',
+        a: 'It can, but the standard 25-minute block often needs adjusting. Many adults with ADHD find that 10 to 20 minute blocks work better. The technique\'s core benefit - breaking work into finite intervals with a known end point - addresses one of ADHD\'s key barriers: task initiation friction. The <a href="/health/adhd-break-calculator">ADHD break calculator</a> adjusts the interval based on your actual attention span.',
       },
       {
         q: 'What counts as a valid break in the Pomodoro Technique?',
@@ -2599,7 +2599,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   },
   'proportion': {
     definition: [
-      'A proportion is a statement of equality between two ratios: $$\\frac{a}{b} = \\frac{c}{d}$$ It asserts that two quantities scale together at the same rate. If 4 workers can complete a task in 6 hours, a proportion allows you to find how long 10 workers would take under the same conditions. Proportions are the algebraic backbone of scaling, unit conversion, and similarity in geometry.',
+      'A proportion is a statement of equality between two <a href="/glossary/ratio">ratios</a>: $$\\frac{a}{b} = \\frac{c}{d}$$ It asserts that two quantities scale together at the same rate. If 4 workers can complete a task in 6 hours, a proportion allows you to find how long 10 workers would take under the same conditions. Proportions are the algebraic backbone of scaling, unit conversion, and similarity in geometry.',
       'The fundamental property of a proportion is the cross-multiplication rule: if $$\\frac{a}{b} = \\frac{c}{d}$$, then $$a \\times d = b \\times c$$. This allows any one unknown to be solved as long as the other three values are known. Direct proportion (as x increases, y increases proportionally) is distinguished from inverse proportion (as x increases, y decreases proportionally, so that x × y = k).',
       'Proportional reasoning is one of the most broadly applicable mathematical skills across disciplines. It underlies dosage calculation in medicine, stress-load analysis in engineering, scaling in architecture, and price normalisation in economics.',
     ],
@@ -2665,7 +2665,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'phi': {
     definition: [
       'Phi (φ), also called the golden ratio, is the unique positive irrational number defined by the proportion $$\\frac{a+b}{a} = \\frac{a}{b} = \\varphi$$. Its exact value is $$\\varphi = \\frac{1 + \\sqrt{5}}{2} \\approx 1.6180339887\\ldots$$ This self-referencing property - a ratio that equals its own reciprocal plus one - produces a number with no exact fractional representation and no repeating decimal digits.',
-      'φ satisfies the quadratic identity $$\\varphi^2 = \\varphi + 1$$, the only positive number for which this holds. Two remarkable consequences follow. Its square (φ² ≈ 2.618) equals φ + 1. Its reciprocal (1/φ ≈ 0.618) equals φ - 1. This means 1/φ and φ share the same decimal part (0.6180339887...), a property unique to φ among all real numbers.',
+      'φ satisfies the quadratic identity $$\\varphi^2 = \\varphi + 1$$, the only positive number for which this holds. Two remarkable consequences follow. Its square (φ² ≈ 2.618) equals φ + 1. Its <a href="/glossary/reciprocal">reciprocal</a> (1/φ ≈ 0.618) equals φ - 1. This means 1/φ and φ share the same decimal part (0.6180339887...), a property unique to φ among all real numbers.',
       'φ emerges from the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13, 21, 34, 55...) through consecutive ratios. The ratios 13/8 = 1.625, 21/13 ≈ 1.615, 34/21 ≈ 1.619, 55/34 ≈ 1.6176 oscillate above and below φ, converging exponentially. The error shrinks by a factor of φ² ≈ 2.618 with each step. This connection to additive growth explains why φ appears in plant spirals, pine cone scales, and sunflower seed arrangements.',
     ],
     keyTakeaways: [
@@ -2763,7 +2763,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'A ratio expresses the relative sizes of two or more quantities of the same kind. Written as a:b or $$\\frac{a}{b}$$, it answers the question "how many times larger is one quantity than another?" A ratio of 3:1 means the first quantity is three times the second. The two quantities must share the same unit for the ratio to be dimensionless - mixing kilograms and meters produces a rate, not a ratio.',
       'A ratio does not carry information about absolute magnitudes - only proportions. A 3:1 ratio describes a recipe with 3 cups flour to 1 cup sugar, a business with 3 assets for every 1 unit of liability, or a sample with 3 red marbles to 1 blue marble. The underlying scale is irrelevant to the ratio itself.',
-      'Ratios are expressed in simplest form by dividing both terms by their greatest common divisor. The ratio 12:8 simplifies to 3:2. When more than two quantities are compared, extended ratios (a:b:c) are used - a concrete mix of 1:2:4 (cement:sand:gravel) retains the same interpretation: proportional relationships among all listed quantities.',
+      'Ratios are expressed in simplest form by dividing both terms by their <a href="/glossary/gcd">greatest common divisor</a>. The ratio 12:8 simplifies to 3:2. When more than two quantities are compared, extended ratios (a:b:c) are used - a concrete mix of 1:2:4 (cement:sand:gravel) retains the same interpretation: proportional relationships among all listed quantities.',
     ],
     keyTakeaways: [
       'A ratio a:b expresses the relative sizes of two same-unit quantities; both terms must share the same unit for the ratio to be dimensionless.',
@@ -2826,7 +2826,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'reciprocal': {
     definition: [
-      'The reciprocal of a fraction a/b is b/a - formed by swapping numerator and denominator. For whole numbers, the reciprocal of n is 1/n. Every non-zero number has exactly one reciprocal, and a number multiplied by its reciprocal always equals 1: $$\\frac{a}{b} \\times \\frac{b}{a} = \\frac{ab}{ab} = 1$$ Zero has no reciprocal because 1/0 is undefined.',
+      'The reciprocal of a <a href="/glossary/fraction">fraction</a> a/b is b/a - formed by swapping <a href="/glossary/numerator">numerator</a> and <a href="/glossary/denominator">denominator</a>. For whole numbers, the reciprocal of n is 1/n. Every non-zero number has exactly one reciprocal, and a number multiplied by its reciprocal always equals 1: $$\\frac{a}{b} \\times \\frac{b}{a} = \\frac{ab}{ab} = 1$$ Zero has no reciprocal because 1/0 is undefined.',
       'Reciprocals are the foundation of fraction division. Dividing by any fraction is identical to multiplying by its reciprocal: $$\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$$ The keep-change-flip method taught in school is simply a name for this reciprocal substitution - keep the first fraction, change ÷ to ×, flip the second fraction.',
       'For negative fractions, the reciprocal carries the same sign: the reciprocal of -3/4 is -4/3. For mixed numbers, you must convert to an improper fraction first: the reciprocal of 2½ is not ½/2. Convert to 5/2, then flip to get 2/5.',
     ],
@@ -2908,7 +2908,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Weight (g, kg, oz, lb) and volume (ml, L, fl oz) cannot be directly compared; only compare like for like.',
       'EU Directive 98/6/EC (2000) requires unit price on all retail pre-packaged goods in EU member states.',
     ],
-    fastFact: 'US households spend an average of $412 per month on groceries (Bureau of Labor Statistics Consumer Expenditure Survey, 2023); consistently choosing the lower unit price product across routine items saves an estimated $400-600 per year.',
+    fastFact: 'US households spend an average of $412 per month on groceries (<a href="https://www.bls.gov/cex/" target="_blank" rel="noopener noreferrer">Bureau of Labor Statistics Consumer Expenditure Survey, 2023</a>); consistently choosing the lower unit price product across routine items saves an estimated $400-600 per year.',
     beginnerExplain: [
       'Think of two boxes of pasta at the grocery store. One is 400 g for $2.40 and the other is 500 g for $2.75. The bigger box looks more expensive at a glance. But divide each price by its weight: $2.40 / 400 = $0.006 per gram; $2.75 / 500 = $0.0055 per gram. Multiply by 100 to get the more readable number: $0.60 per 100 g vs. $0.55 per 100 g.',
       'The 500 g box is actually 8% cheaper per gram, even though it costs more overall. That single number - cost per 100 g - is the unit price. It works the same for liquids (price per 100 ml), cleaning products (price per wash), or toilet paper (price per sheet). One division, then compare.',
@@ -2928,7 +2928,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       { q: 'What is unit price?', a: 'Unit price is the cost per standard unit of a product - per 100 g, per kg, per lb, or per litre. Divide total price by package quantity to get it. It is used to compare differently sized products on the same basis and is legally required on retail labels in the EU and many US states.' },
       { q: 'How do you calculate price per kg?', a: 'Divide the total price by the weight in kilograms. If the weight is in grams, divide by 1,000 first to convert. Example: $4.99 for 750 g = $4.99 / 0.75 kg = $6.65 per kg. This is the standard metric unit price used across Europe.' },
       { q: 'Is a bigger pack always cheaper per unit?', a: 'Usually, but not always. Premium brand large sizes can cost more per gram than a store brand small size. Promotional pricing on smaller packs can temporarily make them cheaper. The only reliable method is to calculate unit price for every option before buying.' },
-      { q: 'What is the difference between unit price and unit rate?', a: 'Unit price is specifically the cost per unit of product. Unit rate is the broader mathematical concept of any quantity expressed per one unit - speed (km/h), pay ($ per hour), or calorie density (kcal per 100 g). Every unit price is a unit rate, but not all unit rates are prices.' },
+      { q: 'What is the difference between unit price and unit rate?', a: 'Unit price is specifically the cost per unit of product. <a href="/glossary/unit-rate">Unit rate</a> is the broader mathematical concept of any quantity expressed per one unit - speed (km/h), pay ($ per hour), or calorie density (kcal per 100 g). Every unit price is a unit rate, but not all unit rates are prices.' },
     ],
     quiz: {
       topic: 'unit pricing',
@@ -2962,9 +2962,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   },
   'unit-rate': {
     definition: [
-      'A unit rate is a ratio in which the denominator is exactly 1, expressing how much of one quantity corresponds to a single unit of another. The formula is: $$\\text{Unit Rate} = \\frac{\\text{Quantity A}}{1 \\text{ unit of Quantity B}}$$ Common examples include speed (kilometers per 1 hour), price (euros per 1 kilogram), fuel efficiency (litres per 1 kilometer), and productivity (units per 1 worker per hour). The "per one" structure makes unit rates the most intuitive form for direct comparison.',
+      'A unit rate is a <a href="/glossary/ratio">ratio</a> in which the denominator is exactly 1, expressing how much of one quantity corresponds to a single unit of another. The formula is: $$\\text{Unit Rate} = \\frac{\\text{Quantity A}}{1 \\text{ unit of Quantity B}}$$ Common examples include speed (kilometers per 1 hour), price (euros per 1 kilogram), fuel efficiency (litres per 1 kilometer), and productivity (units per 1 worker per hour). The "per one" structure makes unit rates the most intuitive form for direct comparison.',
       'Unit rates are produced by dividing both terms of any ratio by the denominator. A ratio of 240 km driven on 8 litres of fuel becomes a unit rate of 30 km per litre (240 ÷ 8 = 30). This simplification converts a context-specific ratio into a normalised metric that can be compared across different totals.',
-      'Unit rates bridge the concepts of ratio and proportion. A unit rate is a simplified ratio; a proportion uses a unit rate to scale to a new quantity. If a machine produces 45 widgets per hour (unit rate), you find how many it produces in 7 hours by multiplying: 45 × 7 = 315.',
+      'Unit rates bridge the concepts of ratio and <a href="/glossary/proportion">proportion</a>. A unit rate is a simplified ratio; a proportion uses a unit rate to scale to a new quantity. If a machine produces 45 widgets per hour (unit rate), you find how many it produces in 7 hours by multiplying: 45 × 7 = 315.',
     ],
     keyTakeaways: [
       'A unit rate is a ratio where the denominator is exactly 1, expressing how much of one quantity corresponds to a single unit of another (speed, price per kg, fuel efficiency).',
@@ -3037,16 +3037,16 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Body Mass Index (BMI) is a screening metric that estimates whether a person\'s weight is appropriate for their height. It is calculated by dividing body weight in kilograms by the square of height in meters: $$\\text{BMI} = \\frac{\\text{weight (kg)}}{\\text{height (m)}^2}$$',
       'The World Health Organization classifies BMI into four primary categories: below 18.5 is underweight, 18.5–24.9 is normal weight, 25.0–29.9 is overweight, and 30.0 or above is obese. Obesity is further subdivided into Class I (30–34.9), Class II (35–39.9), and Class III (≥40).',
-      'For adults aged 65 and over, research consistently shows that the optimal BMI range shifts upward to approximately 23–27.5. A slightly higher BMI in older adults is associated with better survival outcomes, greater bone density, and improved resilience during illness - the standard thresholds do not apply directly to this population.',
+      'For adults aged 65 and over, research consistently shows that the <a href="/glossary/geriatric-bmi">optimal BMI range shifts upward</a> to approximately 23–27.5. A slightly higher BMI in older adults is associated with better survival outcomes, greater bone density, and improved resilience during illness - the standard thresholds do not apply directly to this population.',
     ],
     keyTakeaways: [
       'BMI = weight (kg) / height (m)²; the WHO defines four categories: underweight (<18.5), normal weight (18.5-24.9), overweight (25-29.9), and obese (≥30).',
       'BMI cannot distinguish fat mass from muscle mass - a heavily muscled athlete may appear overweight despite very low body fat, severely limiting individual-level interpretation.',
       'For adults 65 and over, the optimal BMI range shifts upward to approximately 23-27.5, associated with better survival, bone density, and resilience during illness.',
       'South Asian and East Asian populations have higher cardiometabolic risk at lower BMI values; some guidelines recommend an overweight threshold of 23 (instead of 25) for these groups.',
-      'BMI is a population-level screening tool; pair it with waist circumference, body fat percentage, or DEXA for a complete individual assessment.',
+      'BMI is a population-level screening tool; pair it with <a href="/glossary/waist-circumference">waist circumference</a>, body fat percentage, or DEXA for a complete individual assessment.',
     ],
-    fastFact: 'A 2016 UCLA study found that approximately 54 million Americans classified as "overweight" or "obese" by BMI were actually metabolically healthy, while approximately 21 million people in the "normal weight" BMI range had poor cardiometabolic health markers - illustrating BMI\'s well-documented limitations as an individual diagnostic. (Tomiyama et al., International Journal of Obesity, 2016)',
+    fastFact: 'A 2016 UCLA study found that approximately 54 million Americans classified as "overweight" or "obese" by BMI were actually metabolically healthy, while approximately 21 million people in the "normal weight" BMI range had poor cardiometabolic health markers - illustrating BMI\'s well-documented limitations as an individual diagnostic. (<a href="https://pubmed.ncbi.nlm.nih.gov/26841729/" target="_blank" rel="noopener noreferrer">Tomiyama et al., International Journal of Obesity, 2016</a>)',
     beginnerExplain: [
       'BMI is a simple formula: divide your weight in kilograms by your height in meters squared. A person who is 70 kg and 1.75 m tall has a BMI of 70 ÷ (1.75 × 1.75) = 70 ÷ 3.06 ≈ 22.9 - "normal weight" by WHO standards.',
       'The formula was invented as a quick population-level screen, not a precise individual health tool - which is why a stocky, muscular rugby player and a sedentary person with identical numbers can have completely different health profiles. Think of BMI as the first signal in a longer investigation, not the final answer.',
@@ -3170,7 +3170,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'adiposity-rebound': {
     definition: [
-      'Adiposity rebound is the natural rise in BMI that follows the early-childhood BMI dip. From birth, a child\'s BMI rises steeply, then falls through toddlerhood and early childhood as height growth outpaces weight gain. It reaches its lowest point - the adiposity nadir - typically between ages 4 and 6, then begins to rise again. This upswing is adiposity rebound. It happens in every child; the clinically relevant question is not whether it occurs but when.',
+      'Adiposity rebound is the natural rise in <a href="/glossary/bmi">BMI</a> that follows the early-childhood BMI dip. From birth, a child\'s BMI rises steeply, then falls through toddlerhood and early childhood as height growth outpaces weight gain. It reaches its lowest point - the <a href="/glossary/adiposity-nadir">adiposity nadir</a> - typically between ages 4 and 6, then begins to rise again. This upswing is adiposity rebound. It happens in every child; the clinically relevant question is not whether it occurs but when.',
       'The timing of rebound is a strong predictor of long-term adiposity. Research by Rolland-Cachera et al. (1984) found that children whose rebound begins before age 5 have a substantially higher risk of adult obesity and metabolic disease compared to those who rebound at age 6 or later - even when their BMI percentile at the time of early rebound looks normal. The mechanism involves earlier and more prolonged proliferation of adipose cells during the sensitive period of fat development.',
       'Because the risk signal lies in the timing rather than the current percentile, tracking BMI trajectory across multiple pediatric visits is more informative than any single measurement. A child at the 50th percentile who has been rising steeply since age 4 carries more long-term risk than a child who has been stable at the 70th percentile since age 3.',
     ],
@@ -3231,8 +3231,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'adiposity-nadir': {
     definition: [
-      'The adiposity nadir is the lowest point in a child\'s BMI trajectory - the trough of the U-shaped curve that characterizes normal childhood development. From birth, BMI rises steeply, then falls through toddlerhood and early childhood as height growth outpaces weight gain. The nadir is the bottom of this dip, typically occurring between ages 4 and 6.',
-      'After the nadir, BMI begins its long rise through childhood and adolescence - the phase known as adiposity rebound. The age at which the nadir occurs is a key prognostic marker: children who reach their nadir early (before age 5) tend to begin rebound earlier and accumulate more adipose tissue over the following years, compared to children whose nadir occurs at age 6 or later.',
+      'The adiposity nadir is the lowest point in a child\'s <a href="/glossary/bmi">BMI</a> trajectory - the trough of the U-shaped curve that characterizes normal childhood development. From birth, BMI rises steeply, then falls through toddlerhood and early childhood as height growth outpaces weight gain. The nadir is the bottom of this dip, typically occurring between ages 4 and 6.',
+      'After the nadir, BMI begins its long rise through childhood and adolescence - the phase known as <a href="/glossary/adiposity-rebound">adiposity rebound</a>. The age at which the nadir occurs is a key prognostic marker: children who reach their nadir early (before age 5) tend to begin rebound earlier and accumulate more adipose tissue over the following years, compared to children whose nadir occurs at age 6 or later.',
     ],
     keyTakeaways: [
       'The adiposity nadir is the lowest point in a child\'s BMI trajectory, typically occurring between ages 4 and 6; the age of the nadir is more clinically significant than the BMI value at that point.',
@@ -3298,8 +3298,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Body composition divides body weight into fat mass and fat-free mass (FFM); the two-compartment model is used clinically, while the four-compartment (4C) model is the research gold standard.',
       'DEXA scanning is the most practical clinical gold standard (±1-2% accuracy), measuring fat mass, lean mass by segment, and bone mineral density in a single 10-minute scan.',
       'Never switch measurement methods mid-programme - results are not interchangeable between DEXA, BIA, and caliper methods, making progress tracking unreliable if methods change.',
-      'BIA (bioimpedance) devices can shift by 3-5 percentage points on the same person in the same day due to hydration; always measure under standardised conditions (morning, fasted, post-void, no prior exercise).',
-      'Body composition is superior to BMI for detecting sarcopenic obesity (normal-weight individuals with high fat and low muscle mass), a risk profile BMI cannot identify.',
+      '<a href="/glossary/bioelectrical-impedance-analysis">BIA</a> (bioimpedance) devices can shift by 3-5 percentage points on the same person in the same day due to hydration; always measure under standardised conditions (morning, fasted, post-void, no prior exercise).',
+      'Body composition is superior to <a href="/glossary/bmi">BMI</a> for detecting sarcopenic obesity (normal-weight individuals with high fat and low muscle mass), a risk profile BMI cannot identify.',
     ],
     beginnerExplain: [
       'Body composition answers a question that weight alone cannot: what are you actually made of? Two people can weigh exactly the same but have completely different bodies - one could be 30% fat and sedentary, the other 12% fat and highly muscular. Same weight, completely different health picture.',
@@ -3360,10 +3360,10 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Healthy body fat ranges vary by gender and age. General reference ranges for adults are: men 8–19% (fit to acceptable), women 21–33% (fit to acceptable). Athletes typically fall below these ranges, and body fat naturally increases with age even when weight remains stable, due to the gradual replacement of lean tissue with fat.',
     ],
     keyTakeaways: [
-      'Body fat percentage = (Fat Mass / Total Body Weight) × 100; it is a direct measure of adiposity independent of muscle mass - the key limitation of BMI.',
+      'Body fat percentage = (Fat Mass / Total Body Weight) × 100; it is a direct measure of adiposity independent of muscle mass - the key limitation of <a href="/glossary/bmi">BMI</a>.',
       'Essential fat minimums are approximately 2-5% in men and 10-13% in women; below these thresholds, hormonal and organ function are compromised.',
       'Healthy ranges for most adults: men 8-19% (fit to acceptable), women 21-33%; athletes typically fall below these ranges due to higher lean mass.',
-      'BIA devices (consumer smart scales) are convenient but sensitive to hydration, varying by 3-5 percentage points on the same person; DEXA is the clinical gold standard at ±1-2% accuracy.',
+      '<a href="/glossary/bioelectrical-impedance-analysis">BIA</a> devices (consumer smart scales) are convenient but sensitive to hydration, varying by 3-5 percentage points on the same person; DEXA is the clinical gold standard at ±1-2% accuracy.',
       'Whether a given body fat percentage is "healthy" is context-dependent: an endurance athlete at 7% may be healthy, while a sedentary person at the same level may experience hormonal suppression.',
     ],
     whenToUse: 'Use body fat percentage when you need a direct assessment of adiposity that is independent of muscle mass. It is the preferred metric for tracking body composition changes during training, dieting, or clinical weight management programmes - particularly where BMI would be misleading, such as with muscular individuals, post-menopausal women, and the elderly.',
@@ -3427,7 +3427,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'FFMI gained research prominence from a landmark 1995 study by Kouri et al., which found that among a large sample of male athletes, natural (drug-free) competitors almost never exceeded an FFMI of 25. This led to the informal use of 25 as a threshold above which performance-enhancing drug use is considered plausible, though it is not a definitive marker.',
     ],
     keyTakeaways: [
-      'FFMI = Lean Body Mass (kg) / Height (m)²; it measures muscularity relative to height using only the fat-free component of weight, unlike BMI which uses total body weight.',
+      'FFMI = Lean Body Mass (kg) / Height (m)²; it measures muscularity relative to height using only the fat-free component of weight, unlike <a href="/glossary/bmi">BMI</a> which uses total body weight.',
       'A normalised FFMI adjusts for height using: FFMI + 6.1 × (1.8 - height in meters), standardising comparisons to a 1.80m reference frame.',
       'The Kouri 1995 study found natural male athletes rarely exceeded FFMI 25; this threshold is a statistical observation from one study, not a diagnostic criterion for PED use.',
       'FFMI for men: below 18 (below average) to 25+ (suspected PED range); women\'s values run roughly 3-4 points lower across all categories.',
@@ -3499,13 +3499,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The Devine formula (1974) is the most widely used: 50 + 2.3 × (height in inches - 60) for men; 45.5 + 2.3 × (height in inches - 60) for women.',
       'The four major IBW formulas (Devine, Robinson, Miller, Hamwi) can differ by 5-10 kg for the same person - no formula is universally superior.',
       'IBW does not account for body composition, frame size, age, ethnicity, or fitness level; a muscular individual may be well above their IBW while in excellent health.',
-      'For individual weight management, BMI combined with body fat percentage and waist circumference provides more meaningful personal targets than IBW alone.',
+      'For individual weight management, <a href="/glossary/bmi">BMI</a> combined with <a href="/glossary/body-fat-percentage">body fat percentage</a> and <a href="/glossary/waist-circumference">waist circumference</a> provides more meaningful personal targets than IBW alone.',
     ],
     beginnerExplain: [
       'Ideal body weight gives you a rough target weight based only on your height and gender. A man who is 5\'9" (175cm) has a Devine IBW of about 68.6 kg - but that number was originally invented by a doctor in 1974 to help calculate medication doses, not to define a fitness goal.',
       'The important thing to understand is that IBW has no knowledge of how much of your weight is muscle versus fat. A muscular athlete at 80 kg and a sedentary person at 80 kg would both be equally "above their IBW" by 11 kg, but they have completely different health profiles. Use IBW as one rough reference point, not a hard target.',
     ],
-    whenToUse: 'Use IBW as a reference baseline when calculating adjusted body weight for drug dosing in obese patients, or as a starting point for nutritional assessment in clinical settings. For general weight management, use IBW alongside BMI, body fat percentage, and waist circumference rather than as a precise personal target.',
+    whenToUse: 'Use IBW as a reference baseline when calculating adjusted body weight for drug dosing in obese patients, or as a starting point for nutritional assessment in clinical settings. For general weight management, use IBW alongside <a href="/glossary/bmi">BMI</a>, <a href="/glossary/body-fat-percentage">body fat percentage</a>, and <a href="/glossary/waist-circumference">waist circumference</a> rather than as a precise personal target.',
     examples: {
       headers: ['Height', 'Devine IBW (men)', 'Devine IBW (women)', 'Robinson IBW (men)', 'Robinson IBW (women)'],
       rows: [
@@ -3693,8 +3693,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'estrogen': {
     definition: [
-      'Estrogen is the primary female gender hormone, though it is present and necessary in both genders. In women, estrogen is produced mainly in the ovaries and regulates the menstrual cycle, reproduction, and fat distribution toward the hips, thighs, and breasts. In men, small amounts are produced in the testes and adrenal glands, but the dominant source is peripheral conversion of testosterone to estradiol - the most potent estrogen - by the aromatase enzyme in adipose tissue.',
-      'In men, estrogen plays important regulatory roles at normal concentrations: it maintains bone mineral density, supports cognitive function, and modulates libido. Problems arise when the testosterone-to-estrogen ratio falls too far - a pattern called relative estrogen excess - which occurs when aromatase activity in excess body fat converts too much testosterone to estradiol. This suppresses the hypothalamic-pituitary-gonadal (HPG) axis and reduces further testosterone production, worsening the imbalance.',
+      'Estrogen is the primary female gender hormone, though it is present and necessary in both genders. In women, estrogen is produced mainly in the ovaries and regulates the menstrual cycle, reproduction, and fat distribution toward the hips, thighs, and breasts. In men, small amounts are produced in the testes and adrenal glands, but the dominant source is peripheral conversion of <a href="/glossary/testosterone">testosterone</a> to estradiol - the most potent estrogen - by the aromatase enzyme in adipose tissue.',
+      'In men, estrogen plays important regulatory roles at normal concentrations: it maintains bone mineral density, supports cognitive function, and modulates libido. Problems arise when the testosterone-to-estrogen ratio falls too far - a pattern called relative estrogen excess - which occurs when aromatase activity in excess <a href="/glossary/visceral-fat">body fat</a> converts too much testosterone to estradiol. This suppresses the hypothalamic-pituitary-gonadal (HPG) axis and reduces further testosterone production, worsening the imbalance.',
       'There are three main endogenous estrogens: estradiol (E2, most potent, dominant during reproductive years), estriol (E3, produced during pregnancy), and estrone (E1, dominant after menopause). For body composition and cardiometabolic purposes, estradiol is the clinically relevant marker in both genders.',
     ],
     keyTakeaways: [
@@ -3790,7 +3790,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Visceral fat is body fat stored inside the abdominal cavity, surrounding the liver, pancreas, kidneys, and intestines. Unlike subcutaneous fat stored beneath the skin, visceral fat sits within the peritoneal cavity and drains directly into the portal circulation - the blood supply that goes to the liver before anywhere else in the body.',
       'This anatomical position makes visceral fat metabolically distinct and more harmful than subcutaneous fat. Visceral fat is biologically active: it releases pro-inflammatory cytokines (TNF-alpha, IL-6), free fatty acids, and hormones (including resistin and leptin) directly into the portal vein. This constant inflammatory signal drives insulin resistance, raises triglycerides, lowers HDL cholesterol, and elevates blood pressure - the cluster known as metabolic syndrome. Higher visceral fat mass is independently associated with type 2 diabetes, cardiovascular disease, non-alcoholic fatty liver disease, and certain cancers regardless of total body weight.',
-      'BMI cannot distinguish visceral fat from subcutaneous fat or muscle. Two men with identical BMI and waist circumference may have very different visceral fat volumes depending on genetics, age, gender hormone levels, and lifestyle. CT and MRI imaging are the gold standard for measuring visceral fat; DEXA scanning provides an estimate. In clinical and consumer settings, waist circumference and waist-to-height ratio are the most practical validated proxies.',
+      '<a href="/glossary/bmi">BMI</a> cannot distinguish visceral fat from subcutaneous fat or muscle. Two men with identical BMI and <a href="/glossary/waist-circumference">waist circumference</a> may have very different visceral fat volumes depending on genetics, age, gender hormone levels, and lifestyle. CT and MRI imaging are the gold standard for measuring visceral fat; DEXA scanning provides an estimate. In clinical and consumer settings, waist circumference and waist-to-height ratio are the most practical validated proxies.',
     ],
     keyTakeaways: [
       'Visceral fat sits inside the abdominal cavity and drains into the portal vein, delivering pro-inflammatory cytokines and free fatty acids directly to the liver before the rest of the body.',
@@ -3887,7 +3887,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Testosterone is the primary male gender hormone, produced mainly in the Leydig cells of the testes under regulation from the hypothalamic-pituitary-gonadal (HPG) axis. Normal total testosterone in adult men ranges from 300 to 1,000 ng/dL (10.4-34.7 nmol/L), with free testosterone - the biologically active fraction not bound to proteins - representing roughly 1-3% of the total.',
       'Testosterone drives two critical body composition processes: anabolism (stimulating muscle protein synthesis and lean mass accretion) and lipolysis (promoting fat breakdown, especially in visceral depots). This dual action means that well-maintained testosterone levels support a leaner, more metabolically active body composition - while declining levels push body composition in the opposite direction.',
-      'The relationship between body fat and testosterone is bidirectional. Adipose tissue contains aromatase, an enzyme that converts testosterone to estradiol (estrogen). Men with higher visceral fat have more aromatase activity, which lowers free testosterone. Low testosterone then reduces muscle mass and raises fat mass, increasing aromatase activity further. Research shows total testosterone declines by approximately 2% for each 1-unit rise in BMI in men with obesity.',
+      'The relationship between body fat and testosterone is bidirectional. Adipose tissue contains aromatase, an enzyme that converts testosterone to estradiol (<a href="/glossary/estrogen">estrogen</a>). Men with higher <a href="/glossary/visceral-fat">visceral fat</a> have more aromatase activity, which lowers free testosterone. Low testosterone then reduces muscle mass and raises fat mass, increasing aromatase activity further. Research shows total testosterone declines by approximately 2% for each 1-unit rise in BMI in men with obesity.',
     ],
     keyTakeaways: [
       'Normal total testosterone in adult men: 300-1,000 ng/dL; free testosterone (the biologically active fraction) is only 1-3% of the total but is the clinically meaningful measure.',
@@ -3971,8 +3971,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'normal-weight-obesity': {
     definition: [
-      'Normal weight obesity (NWO) is a clinical condition in which a person\'s BMI falls within the normal range (18.5-24.9) while their body fat percentage is elevated to levels associated with obesity - typically above 30% in women and above 25% in men. BMI measures weight relative to height, not fat relative to lean tissue, so a person with very low muscle mass can carry substantial fat while remaining within a normal BMI range. Research published in the European Heart Journal found NWO present in approximately 30% of women with normal BMI, making it common rather than exceptional.',
-      'NWO typically develops through a combination of low muscle mass and elevated fat mass, most often in sedentary adults who have never built meaningful lean tissue. The classic profile is a person who weighs a normal amount for their height but has little muscle - resulting in a high fat-to-muscle ratio that BMI cannot detect. Fat in NWO tends to concentrate in the abdomen, meaning visceral fat accumulation can reach clinically significant levels even at a normal total weight.',
+      'Normal weight obesity (NWO) is a clinical condition in which a person\'s <a href="/glossary/bmi">BMI</a> falls within the normal range (18.5-24.9) while their body fat percentage is elevated to levels associated with obesity - typically above 30% in women and above 25% in men. BMI measures weight relative to height, not fat relative to lean tissue, so a person with very low muscle mass can carry substantial fat while remaining within a normal BMI range. Research published in the European Heart Journal found NWO present in approximately 30% of women with normal BMI, making it common rather than exceptional.',
+      'NWO typically develops through a combination of low muscle mass and elevated fat mass, most often in sedentary adults who have never built meaningful lean tissue. The classic profile is a person who weighs a normal amount for their height but has little muscle - resulting in a high fat-to-muscle ratio that BMI cannot detect. Fat in NWO tends to concentrate in the abdomen, meaning <a href="/glossary/visceral-fat">visceral fat</a> accumulation can reach clinically significant levels even at a normal total weight.',
       'The metabolic consequences of NWO are equivalent to those of standard obesity. Studies associate NWO with insulin resistance, elevated triglycerides, reduced HDL cholesterol, hypertension, and increased cardiovascular risk - the same cluster defining metabolic syndrome. This means a person with NWO faces comparable health risks to someone with a BMI of 30+, despite appearing healthy by standard weight-based screening.',
     ],
     keyTakeaways: [
@@ -3986,7 +3986,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Imagine two backpacks that weigh exactly the same. One is packed with textbooks (dense, compact - like muscle). The other is stuffed with foam packing material (light and voluminous - like fat). Both register the same number on a luggage scale, but the foam backpack is taking up far more space and putting far more stress on the seams. BMI is the luggage scale. NWO is what happens when the backpack is mostly foam.',
       'The most accessible check is waist circumference. A waist above 80 cm (31.5 inches) in a woman with a normal BMI is a warning sign worth investigating, even if the scale looks fine. Body fat percentage measurement - via DEXA scan or bioelectrical impedance - gives the definitive answer. A reading above 30% in a woman with a normal BMI confirms NWO.',
     ],
-    whenToUse: 'Use NWO when explaining why BMI alone is insufficient for health screening in sedentary adults, postmenopausal women, and older individuals where muscle loss raises the fat-to-muscle ratio without changing total weight. It is most relevant for people with a BMI of 20-24.9 who are sedentary, have never trained regularly, or have lost significant muscle with age. For these groups, waist circumference and body fat percentage provide critical context that BMI cannot.',
+    whenToUse: 'Use NWO when explaining why BMI alone is insufficient for health screening in sedentary adults, postmenopausal women, and older individuals where muscle loss raises the fat-to-muscle ratio without changing total weight. It is most relevant for people with a BMI of 20-24.9 who are sedentary, have never trained regularly, or have lost significant muscle with age. For these groups, <a href="/glossary/waist-circumference">waist circumference</a> and body fat percentage provide critical context that BMI cannot.',
     examples: {
       headers: ['Profile', 'BMI', 'Body fat %', 'Waist circumference', 'Metabolic risk'],
       rows: [
@@ -4073,7 +4073,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     keyTakeaways: [
       'Perimenopause typically begins in the mid-40s and lasts 4-8 years, ending when 12 consecutive months have passed without a menstrual period - the formal marker of menopause.',
       'The defining hormonal pattern is fluctuating estrogen (swinging high and low within a month), not simply declining estrogen - this distinguishes perimenopause from postmenopause.',
-      'BMI may remain stable during perimenopause while body fat percentage and waist circumference gradually increase, making BMI alone an insufficient monitoring metric during this phase.',
+      '<a href="/glossary/bmi">BMI</a> may remain stable during perimenopause while <a href="/glossary/body-fat-percentage">body fat percentage</a> and <a href="/glossary/waist-circumference">waist circumference</a> gradually increase, making BMI alone an insufficient monitoring metric during this phase.',
       'Perimenopause is an actionable window: resistance training and adequate protein intake during this phase reduce the cardiometabolic impact of the full estrogen withdrawal that follows menopause.',
       'The average age of menopause in the US is 52, meaning perimenopause typically spans from the mid-40s to the early 50s for most women.',
     ],
@@ -4096,7 +4096,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       { q: 'How long does perimenopause last?', a: 'Perimenopause typically lasts 4-8 years, though the range is wide (1-10+ years). It ends officially when 12 consecutive months have passed without a menstrual period. The final year before that 12-month mark is often the most symptomatic, with the most frequent hot flashes and the most irregular cycles.' },
       { q: 'Can I still get pregnant during perimenopause?', a: 'Yes. Ovulation still occurs during perimenopause, though less predictably. Conception is possible until menopause is confirmed (12 months after the last period). Contraception remains important during perimenopause if pregnancy is not desired.' },
       { q: 'Does perimenopause cause weight gain?', a: 'Perimenopause is associated with fat redistribution rather than large weight gain. The average weight gain during the menopausal transition is roughly 2-3 kg (4-6 lbs). More significant is the shift of fat from hips and thighs to the abdomen - a change that can occur even without meaningful changes in BMI.' },
-      { q: 'Is HRT appropriate during perimenopause?', a: 'Yes. Hormone replacement therapy can be appropriate during perimenopause to manage hot flashes, sleep disruption, and early bone loss. Most international guidelines support HRT for perimenopausal women without contraindications, particularly those below age 60. Discuss timing and type with a clinician.' },
+      { q: 'Is HRT appropriate during perimenopause?', a: 'Yes. <a href="/glossary/hormone-replacement-therapy">Hormone replacement therapy</a> can be appropriate during perimenopause to manage hot flashes, sleep disruption, and early bone loss. Most international guidelines support HRT for perimenopausal women without contraindications, particularly those below age 60. Discuss timing and type with a clinician.' },
     ],
     quiz: {
       topic: 'perimenopause',
@@ -4131,8 +4131,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'hormone-replacement-therapy': {
     definition: [
-      'Hormone replacement therapy (HRT) is a medical treatment that restores hormones - primarily estrogen, and in most cases progesterone as well - to reduce the physiological consequences of menopause. At menopause, the ovaries sharply reduce estrogen production, triggering hot flashes, sleep disruption, vaginal atrophy, and accelerated bone loss. For women without specific contraindications, HRT is the recommended treatment in most international guidelines for women below age 60 or within 10 years of menopause onset.',
-      'The body composition effects of HRT are distinct from its symptomatic effects. Estrogen plays a direct role in fat storage location - directing fat toward subcutaneous (hip and thigh) depots in pre-menopausal women and away from visceral depots. After menopause, the loss of this estrogen signal causes fat to redistribute abdominally. Estrogen-containing HRT partially restores this signal, slowing visceral fat accumulation and supporting lean muscle mass preservation at a given body weight. Two women with identical BMIs may have meaningfully different body compositions depending on their HRT status.',
+      'Hormone replacement therapy (HRT) is a medical treatment that restores hormones - primarily <a href="/glossary/estrogen">estrogen</a>, and in most cases progesterone as well - to reduce the physiological consequences of menopause. At menopause, the ovaries sharply reduce estrogen production, triggering hot flashes, sleep disruption, vaginal atrophy, and accelerated bone loss. For women without specific contraindications, HRT is the recommended treatment in most international guidelines for women below age 60 or within 10 years of menopause onset.',
+      'The body composition effects of HRT are distinct from its symptomatic effects. Estrogen plays a direct role in fat storage location - directing fat toward subcutaneous (hip and thigh) depots in pre-menopausal women and away from <a href="/glossary/visceral-fat">visceral depots</a>. After menopause, the loss of this estrogen signal causes fat to redistribute abdominally. Estrogen-containing HRT partially restores this signal, slowing visceral fat accumulation and supporting lean muscle mass preservation at a given body weight. Two women with identical <a href="/glossary/bmi">BMIs</a> may have meaningfully different body compositions depending on their HRT status.',
       'HRT comes in several formulations. Combined HRT includes both estrogen and progesterone (or a synthetic progestogen) and is prescribed to women who have not had a hysterectomy, to protect the uterine lining from unopposed estrogen. Estrogen-only HRT is used by women who have had a hysterectomy. Delivery methods include oral tablets, transdermal patches and gels, vaginal preparations, and implants - and the type, dose, and route of delivery affect both the clinical benefits and the risk profile.',
     ],
     keyTakeaways: [
@@ -4229,7 +4229,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Waist circumference is a direct measure of abdominal adiposity - the accumulation of fat in the trunk region. It is measured at the narrowest point of the torso, typically at or just above the navel, and is a strong independent predictor of metabolic disease risk beyond what BMI captures.',
       'The WHO defines two risk thresholds for each gender. For men: ≥94 cm indicates increased risk; ≥102 cm indicates high risk. For women: ≥80 cm indicates increased risk; ≥88 cm indicates high risk. These thresholds were derived from European populations; some guidelines recommend lower cut-points for South Asian, East Asian, and other ethnic groups where cardiometabolic risk increases at smaller waist sizes.',
-      'The clinical significance of waist circumference lies in what it captures that BMI cannot: visceral adipose tissue (VAT). Visceral fat surrounds the abdominal organs and is metabolically active in ways that subcutaneous fat is not - it drives insulin resistance, systemic inflammation, dyslipidaemia, and hypertension at higher rates than the same quantity of subcutaneous fat.',
+      'The clinical significance of waist circumference lies in what it captures that <a href="/glossary/bmi">BMI</a> cannot: <a href="/glossary/visceral-fat">visceral adipose tissue (VAT)</a>. Visceral fat surrounds the abdominal organs and is metabolically active in ways that subcutaneous fat is not - it drives insulin resistance, systemic inflammation, dyslipidaemia, and hypertension at higher rates than the same quantity of subcutaneous fat.',
     ],
     keyTakeaways: [
       'WHO high-risk thresholds are ≥102 cm for men and ≥88 cm for women; increased-risk thresholds are ≥94 cm for men and ≥80 cm for women.',
@@ -4238,7 +4238,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The waist-to-height ratio (WHtR) below 0.5 is associated with lower cardiometabolic risk across a broad range of ethnic groups and is an alternative to absolute thresholds.',
       'WHO thresholds were derived from European populations; South Asian, East Asian, and other ethnic groups face elevated cardiometabolic risk at smaller waist sizes, so ethnicity-specific cut-points should be applied.',
     ],
-    whenToUse: 'Use waist circumference alongside BMI to stratify cardiometabolic risk, particularly in individuals with BMI in the overweight range (25–29.9) where clinical significance is ambiguous. It is especially valuable for identifying normal-weight individuals with central adiposity - those with a healthy BMI but an elevated waist measurement - who carry metabolic risk that BMI alone would miss.',
+    whenToUse: 'Use waist circumference alongside <a href="/glossary/bmi">BMI</a> to stratify cardiometabolic risk, particularly in individuals with BMI in the overweight range (25–29.9) where clinical significance is ambiguous. It is especially valuable for identifying <a href="/glossary/normal-weight-obesity">normal-weight individuals with central adiposity</a> - those with a healthy BMI but an elevated waist measurement - who carry metabolic risk that BMI alone would miss.',
     examples: {
       headers: ['Risk category', 'Men (waist)', 'Women (waist)', 'Associated health risk'],
       rows: [
@@ -4294,16 +4294,16 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Return on Investment (ROI) measures how much an investment gains or loses relative to its cost. It is calculated by subtracting the initial cost from the final value, dividing by the initial cost, and multiplying by 100 to express the result as a percentage. A positive ROI means the investment was profitable; a negative ROI means it lost money.',
       'ROI\'s power lies in its universality: it reduces any investment - a stock purchase, a marketing campaign, a factory machine, or a new hire - to a single comparable percentage. A marketing campaign that cost $10,000 and generated $40,000 in attributable revenue has an ROI of 300%, making it directly comparable to a $50,000 equipment upgrade that saves $15,000 per year (30% annual ROI).',
-      'The main limitation of simple ROI is that it ignores time. An ROI of 50% is excellent in one year but mediocre over a decade. For multi-year investments, CAGR (Compound Annual Growth Rate) is the more useful companion metric, as it converts total ROI into an annualised rate that accounts for the time value of money.',
+      'The main limitation of simple ROI is that it ignores time. An ROI of 50% is excellent in one year but mediocre over a decade. For multi-year investments, <a href="/glossary/cagr">CAGR</a> (Compound Annual Growth Rate) is the more useful companion metric, as it converts total ROI into an annualised rate that accounts for the time value of money.',
     ],
     keyTakeaways: [
       'ROI = (Final Value - Initial Cost) / Initial Cost x 100. A 45% ROI means you earned $0.45 for every $1 invested.',
       'ROI ignores time - a 100% ROI over 10 years is far less impressive than a 100% ROI over 1 year. Use CAGR to compare returns across different time horizons.',
       'Always use fully-loaded costs: a marketing ROI calculation that omits agency fees and staff time will be inflated and misleading.',
-      'Compare ROI against the company\'s WACC: a 10% ROI is not attractive if the cost of capital is 12%, because the investment destroys value.',
-      'The only valid universal benchmark for ROI is the opportunity cost - what else could the same capital have earned in the next-best alternative.',
+      'Compare ROI against the company\'s <a href="/glossary/wacc">WACC</a>: a 10% ROI is not attractive if the cost of capital is 12%, because the investment destroys value.',
+      'The only valid universal benchmark for ROI is the <a href="/glossary/opportunity-cost">opportunity cost</a> - what else could the same capital have earned in the next-best alternative.',
     ],
-    fastFact: 'Stock market investors have historically earned approximately 7-10% annualized ROI (inflation-adjusted) over long holding periods, making this the informal baseline against which other investment returns are compared. (Damodaran, NYU Stern, 2024)',
+    fastFact: 'Stock market investors have historically earned approximately 7-10% annualized ROI (inflation-adjusted) over long holding periods, making this the informal baseline against which other investment returns are compared. (<a href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener noreferrer">Damodaran, NYU Stern, 2024</a>)',
     beginnerExplain: [
       'ROI answers one question: did I get more back than I put in? If you spend $1,000 on a course and it leads to a $5,000 raise, you earned $4,000 net on a $1,000 investment - an ROI of 400%. The formula is just net profit divided by cost.',
       'The thing ROI does not tell you is how long it took. A 400% ROI is extraordinary if it happened in a year; it is unremarkable if it took 20 years. That is why ROI is almost always paired with a time dimension - either the holding period stated explicitly, or CAGR which converts the total return into a per-year rate you can compare fairly across investments.',
@@ -4322,7 +4322,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     faqs: [
       { q: 'What is a good ROI?', a: 'There is no universal benchmark - it depends on the investment type, risk level, and time horizon. Stock market investors historically target 7–10% annualised (inflation-adjusted). Marketing campaigns are often evaluated against a minimum 3:1 return ($3 return per $1 spent, i.e., 200% ROI). The only valid comparison is against the opportunity cost: what else could the capital have earned?' },
       { q: 'What is the difference between ROI and CAGR?', a: 'ROI measures total return over the full investment period regardless of length. CAGR converts that total return into an equivalent annual rate, enabling fair comparison across investments held for different periods. A 100% ROI over 2 years equals a CAGR of approximately 41.4%; the same 100% ROI over 5 years equals a CAGR of 14.9%.' },
-      { q: 'How does ROI differ from ROE?', a: 'ROI is a general-purpose investment return metric that applies to any asset. ROE (Return on Equity) is a specific corporate finance metric comparing net income to shareholders\' equity - it measures management\'s efficiency in using owner capital. A company\'s overall ROE informs investors; project-level ROI informs internal capital allocation decisions.' },
+      { q: 'How does ROI differ from ROE?', a: 'ROI is a general-purpose investment return metric that applies to any asset. <a href="/glossary/roe">ROE</a> (Return on Equity) is a specific corporate finance metric comparing net income to shareholders\' equity - it measures management\'s efficiency in using owner capital. A company\'s overall ROE informs investors; project-level ROI informs internal capital allocation decisions.' },
     ],
     quiz: {
       topic: 'ROI',
@@ -4364,7 +4364,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'cagr': {
     definition: [
       'CAGR (Compound Annual Growth Rate) is the annualised growth rate that would take an investment from its starting value to its ending value if it grew at a constant rate each year with compounding. Because most investments do not grow at a perfectly steady rate, CAGR is a mathematical smoothing of actual year-to-year performance into a single representative annual figure.',
-      'The formula uses exponents: the ratio of End Value to Start Value is raised to the power of 1/n (where n is the number of years), and 1 is subtracted. This is the inverse of the compound interest formula - instead of calculating future value from a known rate, CAGR derives the implied rate from known values.',
+      'The formula uses exponents: the ratio of End Value to Start Value is raised to the power of 1/n (where n is the number of years), and 1 is subtracted. This is the inverse of the <a href="/glossary/compound-interest">compound interest</a> formula - instead of calculating future value from a known rate, CAGR derives the implied rate from known values.',
       'CAGR is the standard language of investment performance. When a fund says it has "returned 12% annually over 10 years," that is a CAGR. It is equally applicable to revenue growth ("our revenues CAGR\'d at 25% over 5 years"), user growth, or any time-series metric where you want to describe the average annual pace of change.',
     ],
     keyTakeaways: [
@@ -4379,7 +4379,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of CAGR as the steady pace of a race. If a runner covers 10 miles in 2 hours, their average pace is 5 mph - even if they actually ran 6 mph for the first mile and 4 mph for the last. CAGR does the same thing for money: it tells you the smooth, consistent annual rate that would have produced the actual result, regardless of how bumpy the actual path was.',
       'Where CAGR is useful: comparing two investments over different time periods. If one investment returned 80% over 4 years and another returned 50% over 2 years, the simple totals are misleading. CAGR converts them both to annual rates - 16% and 22.5% respectively - making the comparison honest and fair.',
     ],
-    whenToUse: 'Use CAGR whenever you need to compare growth rates across different time periods or different investments. It is the right tool when evaluating fund performance, revenue growth trajectories, or multi-year ROI on capital projects. Do not use CAGR to represent volatile investments where interim drawdowns are important - CAGR ignores path, showing only start and end.',
+    whenToUse: 'Use CAGR whenever you need to compare growth rates across different time periods or different investments. It is the right tool when evaluating fund performance, revenue growth trajectories, or multi-year <a href="/glossary/roi">ROI</a> on capital projects. Do not use CAGR to represent volatile investments where interim drawdowns are important - CAGR ignores path, showing only start and end.',
     examples: {
       headers: ['Scenario', 'Start Value', 'End Value', 'Years', 'CAGR'],
       rows: [
@@ -4506,7 +4506,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'current-ratio': {
     definition: [
       'The current ratio divides a company\'s current assets (cash, receivables, inventory - anything convertible to cash within 12 months) by its current liabilities (accounts payable, short-term debt, accrued expenses - obligations due within 12 months). The result shows how many dollars of liquid assets cover each dollar of short-term obligations.',
-      'A current ratio above 1.0 means the company can theoretically meet all short-term obligations using its liquid assets. A ratio below 1.0 - sometimes called a working capital deficit - means current liabilities exceed current assets, which signals reliance on future cash generation or credit facilities to meet near-term payments.',
+      'A current ratio above 1.0 means the company can theoretically meet all short-term obligations using its liquid assets. A ratio below 1.0 - sometimes called a <a href="/glossary/working-capital">working capital</a> deficit - means current liabilities exceed current assets, which signals reliance on future cash generation or credit facilities to meet near-term payments.',
       'The current ratio is one of three core liquidity ratios. The quick ratio (or acid test) excludes inventory, which may not be quickly liquidable. The cash ratio is the most stringent, counting only cash and cash equivalents. Each gives a progressively more conservative view of short-term solvency.',
     ],
     keyTakeaways: [
@@ -4575,7 +4575,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'break-even-point': {
     definition: [
-      'The break-even point (BEP) is the exact level of sales volume at which total revenue equals total costs - the business earns no profit and incurs no loss. Below the break-even point, the business runs at a loss. Above it, every additional unit sold generates pure profit equal to the contribution margin per unit.',
+      'The break-even point (BEP) is the exact level of sales volume at which total revenue equals total costs - the business earns no profit and incurs no loss. Below the break-even point, the business runs at a loss. Above it, every additional unit sold generates pure profit equal to the <a href="/glossary/contribution-margin">contribution margin</a> per unit.',
       'Break-even analysis separates costs into two types: fixed costs (rent, salaries, insurance - unchanged regardless of volume) and variable costs (materials, commissions - rising proportionally with volume). The key derived metric is the contribution margin: Price minus Variable Cost Per Unit. This is the amount each sold unit contributes toward covering fixed costs before generating profit.',
       'Break-even can be expressed in units (how many to sell) or in revenue (what sales volume to achieve). The revenue break-even is useful when the business sells a mix of products at different price points. Both rely on the same underlying logic: fixed costs divided by contribution margin in the relevant units.',
     ],
@@ -4645,9 +4645,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'contribution-margin': {
     definition: [
-      'Contribution Margin (CM) is the revenue remaining after all variable costs are deducted. It represents the amount each unit sold contributes toward covering fixed costs and, once fixed costs are fully covered, to operating profit. It is calculated at the total level (CM = Revenue − Variable Costs) or at the per-unit level (CM per unit = Price − Variable Cost per Unit).',
+      'Contribution Margin (CM) is the revenue remaining after all variable costs are deducted. It represents the amount each unit sold contributes toward covering fixed costs and, once fixed costs are fully covered, to <a href="/glossary/operating-profit">operating profit</a>. It is calculated at the total level (CM = Revenue − Variable Costs) or at the per-unit level (CM per unit = Price − Variable Cost per Unit).',
       'Contribution Margin Ratio (CM Ratio) expresses CM as a percentage of revenue, showing how many cents out of every revenue dollar are available to cover fixed costs and profit. A 60% CM Ratio means for every $100 in sales, $60 is available for fixed costs and profit - the other $40 is consumed by variable costs.',
-      'CM differs from Gross Profit in an important way: COGS typically includes some fixed manufacturing overhead, while CM\'s variable cost definition includes only truly variable expenses. For decision-making - whether to accept a specific order, which product to prioritise, what happens if volume changes - CM is more decision-relevant than gross profit.',
+      'CM differs from <a href="/glossary/gross-profit">Gross Profit</a> in an important way: <a href="/glossary/cogs">COGS</a> typically includes some fixed manufacturing overhead, while CM\'s variable cost definition includes only truly variable expenses. For decision-making - whether to accept a specific order, which product to prioritise, what happens if volume changes - CM is more decision-relevant than gross profit.',
     ],
     keyTakeaways: [
       'CM = Revenue - Variable Costs only. CM Ratio = CM / Revenue, showing what fraction of each revenue dollar covers fixed costs and profit.',
@@ -4714,7 +4714,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'pe-ratio': {
     definition: [
-      'The P/E Ratio (Price-to-Earnings) is calculated by dividing a company\'s current stock price by its Earnings Per Share (EPS). It is the most widely cited equity valuation multiple because it directly answers the investor\'s most fundamental question: how much am I paying for each dollar of annual profit?',
+      'The P/E Ratio (Price-to-Earnings) is calculated by dividing a company\'s current stock price by its <a href="/glossary/eps">Earnings Per Share (EPS)</a>. It is the most widely cited equity valuation multiple because it directly answers the investor\'s most fundamental question: how much am I paying for each dollar of annual profit?',
       'The trailing P/E uses the most recent 12 months of reported EPS (also called LTM - last twelve months). The forward P/E uses consensus analyst estimates for the next 12 months of expected EPS. Forward P/E is typically lower than trailing P/E for growing companies (because earnings are expected to rise) and is the more decision-relevant figure for forward-looking investors.',
       'The inverse of the P/E - EPS divided by Price - is the earnings yield, expressed as a percentage. It makes P/E directly comparable to bond yields. A P/E of 20 implies a 5% earnings yield. If a 10-year government bond yields 4.5%, the equity risk premium is modest. If bonds yield 2%, the equity risk premium is more comfortable.',
     ],
@@ -4723,9 +4723,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The Shiller CAPE (10-year inflation-adjusted P/E) has historically averaged 16-17 for the S&P 500, providing a long-run baseline for market-level valuation.',
       'A high P/E requires high future earnings growth to justify - if growth disappoints, multiple compression can cause large stock price declines even when the business remains operationally sound.',
       'P/E is undefined (not negative) when earnings are negative. For loss-making companies, use Price/Sales, EV/Revenue, or DCF instead.',
-      'EV/EBITDA is preferred over P/E for comparing companies with different leverage because it is capital-structure neutral; P/E is distorted by interest expense and tax differences.',
+      '<a href="/glossary/ev-ebitda">EV/EBITDA</a> is preferred over P/E for comparing companies with different leverage because it is capital-structure neutral; P/E is distorted by interest expense and tax differences.',
     ],
-    fastFact: 'The Shiller CAPE (cyclically adjusted P/E) for the S&P 500 has averaged approximately 16-17 over its full history since 1871, though it has traded well above this level for much of the period since 2010. (Shiller, Yale, 2024)',
+    fastFact: 'The Shiller CAPE (cyclically adjusted P/E) for the S&P 500 has averaged approximately 16-17 over its full history since 1871, though it has traded well above this level for much of the period since 2010. (<a href="http://www.econ.yale.edu/~shiller/data.htm" target="_blank" rel="noopener noreferrer">Shiller, Yale, 2024</a>)',
     beginnerExplain: [
       'The P/E ratio tells you what the market is currently willing to pay per dollar of earnings. If a company earns $5 per share and the stock trades at $100, the P/E is 20 - you are paying $20 for each $1 of annual profit. If a peer earns the same $5 but trades at $50, its P/E is 10. The higher P/E company is "more expensive" per dollar of earnings.',
       'Why would anyone pay more? Because they expect faster earnings growth. A 20 P/E can be fair if earnings double in 3 years; it is expensive if earnings are flat. This is why a company trading at a P/E of 35 when peers average 15 is not automatically overvalued - it just means investors are betting on faster-than-average growth. The bet may or may not pay off.',
@@ -4785,7 +4785,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'eps': {
     definition: [
-      'Earnings Per Share (EPS) translates a company\'s total net income into a per-share figure, enabling investors to compare profitability across companies of vastly different sizes. A $10B company and a $500M company both reporting $1.00 EPS can be compared directly on the P/E ratio - something impossible when comparing total net income alone.',
+      'Earnings Per Share (EPS) translates a company\'s total <a href="/glossary/net-income">net income</a> into a per-share figure, enabling investors to compare profitability across companies of vastly different sizes. A $10B company and a $500M company both reporting $1.00 EPS can be compared directly on the <a href="/glossary/pe-ratio">P/E ratio</a> - something impossible when comparing total net income alone.',
       'Basic EPS uses the weighted average shares outstanding during the period. Diluted EPS - the figure that typically receives more analytical attention - adjusts for all dilutive instruments: stock options, restricted stock units, convertible bonds, and warrants. Diluted EPS is always equal to or lower than basic EPS and represents a fully converted worst-case scenario for existing shareholders.',
       'EPS is the direct input to the P/E ratio (P/E = Price / EPS) and the earnings yield (Earnings Yield = EPS / Price). It is also used to calculate EPS growth rates - one of the most watched metrics in equity analysis. Consensus analyst EPS estimates for future quarters are a central driver of short-term share price movements, as beats and misses against these estimates cause significant price reactions.',
     ],
@@ -4866,8 +4866,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'A luxury brand may achieve 20% ROE through high margins and low leverage; a bank achieves the same 20% through thin margins and 10x leverage - identical ROE, fundamentally different risk profiles.',
     ],
     definition: [
-      'Return on Equity (ROE) measures how many dollars of net income a company generates for each dollar of shareholders\' equity. Shareholders\' equity - also called book value - is the accounting value of assets minus liabilities: what would be left for equity holders if all assets were liquidated at book value and all debts paid. ROE converts this ownership stake into an efficiency ratio.',
-      'ROE is best understood through the DuPont decomposition, which breaks it into three multiplicative components: Net Profit Margin × Asset Turnover × Equity Multiplier. Net Profit Margin (Net Income / Revenue) shows profitability efficiency. Asset Turnover (Revenue / Total Assets) shows how productively assets generate revenue. The Equity Multiplier (Total Assets / Equity) reflects financial leverage - how much of the asset base is funded by debt.',
+      'Return on Equity (ROE) measures how many dollars of <a href="/glossary/net-income">net income</a> a company generates for each dollar of shareholders\' equity. Shareholders\' equity - also called book value - is the accounting value of assets minus liabilities: what would be left for equity holders if all assets were liquidated at book value and all debts paid. ROE converts this ownership stake into an efficiency ratio.',
+      'ROE is best understood through the DuPont decomposition, which breaks it into three multiplicative components: <a href="/glossary/net-profit-margin">Net Profit Margin</a> × Asset Turnover × Equity Multiplier. Net Profit Margin (Net Income / Revenue) shows profitability efficiency. Asset Turnover (Revenue / Total Assets) shows how productively assets generate revenue. The Equity Multiplier (Total Assets / Equity) reflects financial leverage - how much of the asset base is funded by debt.',
       'This decomposition is analytically powerful because two companies can have identical ROE for very different reasons. A luxury goods company might achieve 20% ROE through high margins (40%) and low leverage. A bank might achieve the same 20% ROE through thin margins (5%) and extreme leverage (multiplier of 10x). The DuPont framework diagnoses the source of ROE and enables meaningful peer comparison.',
     ],
     whenToUse: 'Use ROE to evaluate management\'s efficiency in deploying shareholder capital. A sustained ROE above 15–20% is generally considered excellent. For a more complete picture, always apply the DuPont decomposition to understand whether ROE is driven by profitability, operational efficiency, or financial leverage. Compare ROE to the company\'s cost of equity - an ROE below the cost of equity means the company is destroying value for shareholders.',
@@ -4926,7 +4926,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'roa': {
     definition: [
-      'Return on Assets (ROA) measures how much net income a company earns per dollar of total assets on its balance sheet. Total assets include everything the business owns or controls - property, equipment, inventory, receivables, cash - regardless of whether those assets were funded by equity or debt. This is what makes ROA fundamentally different from ROE: because both equity holders and debt holders\' contributions are in the denominator, ROA is not inflated by borrowing.',
+      'Return on Assets (ROA) measures how much <a href="/glossary/net-income">net income</a> a company earns per dollar of total assets on its balance sheet. Total assets include everything the business owns or controls - property, equipment, inventory, receivables, cash - regardless of whether those assets were funded by equity or debt. This is what makes ROA fundamentally different from <a href="/glossary/roe">ROE</a>: because both equity holders and debt holders\' contributions are in the denominator, ROA is not inflated by borrowing.',
       'The relationship between ROA and ROE is direct: ROE = ROA x Equity Multiplier. The equity multiplier (Total Assets / Equity) is the leverage factor. A company with ROA of 5% and an equity multiplier of 4x reports ROE of 20%. Two companies with identical ROA can show very different ROE simply because one uses more debt financing than the other.',
       'ROA is most useful when comparing companies within the same industry that carry different debt levels, or when tracking a single company\'s operational efficiency over time while abstracting away changes in its capital structure.',
     ],
@@ -4993,9 +4993,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'roce': {
     definition: [
-      'Return on Capital Employed (ROCE) measures how much EBIT (operating profit before interest and tax) a business generates per dollar of long-term capital committed to it. Capital Employed is defined as Total Assets minus Current Liabilities, which equals Shareholders\' Equity plus Long-term Debt. Using EBIT rather than net income makes ROCE independent of how the business is financed and which tax jurisdiction it operates in.',
+      'Return on Capital Employed (ROCE) measures how much <a href="/glossary/ebit">EBIT</a> (operating profit before interest and tax) a business generates per dollar of long-term capital committed to it. Capital Employed is defined as Total Assets minus Current Liabilities, which equals Shareholders\' Equity plus Long-term Debt. Using EBIT rather than net income makes ROCE independent of how the business is financed and which tax jurisdiction it operates in.',
       'ROCE is the preferred profitability metric for capital-intensive industries - utilities, oil & gas, mining, manufacturing, and infrastructure - where businesses routinely hold billions in fixed assets financed by a mixture of debt and equity. For these businesses, ROE is distorted by leverage variation; ROCE provides a clean comparison of how productively the core asset base is working.',
-      'A useful benchmark is to compare ROCE to the Weighted Average Cost of Capital (WACC). If ROCE exceeds WACC, the business is creating economic value; if ROCE falls below WACC, it is destroying value even if accounting profits look positive. This relationship is the foundation of Economic Value Added (EVA) analysis.',
+      'A useful benchmark is to compare ROCE to the <a href="/glossary/wacc">Weighted Average Cost of Capital (WACC)</a>. If ROCE exceeds WACC, the business is creating economic value; if ROCE falls below WACC, it is destroying value even if accounting profits look positive. This relationship is the foundation of Economic Value Added (EVA) analysis.',
     ],
     keyTakeaways: [
       'ROCE = EBIT / Capital Employed (Total Assets - Current Liabilities). Using EBIT rather than net income makes ROCE capital-structure and tax-neutral, unlike ROE.',
@@ -5260,13 +5260,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'gross-pay': {
     definition: [
       'Gross pay is the total compensation earned during a pay period before any deductions are applied. It includes base salary or hourly wages, overtime, bonuses, commissions, and other taxable compensation. When an employer quotes a salary of $60,000 per year, that is a gross pay figure.',
-      'Gross pay is distinct from net pay (take-home pay). Federal income tax, state income tax, Social Security (6.2%), Medicare (1.45%), health insurance premiums, and retirement contributions (e.g. 401k) are all deducted from gross pay to arrive at the amount actually deposited into your account.',
+      'Gross pay is distinct from <a href="/glossary/net-pay">net pay</a> (take-home pay). Federal income tax, state income tax, Social Security (6.2%), Medicare (1.45%), health insurance premiums, and retirement contributions (e.g. 401k) are all deducted from gross pay to arrive at the amount actually deposited into your account.',
     ],
     keyTakeaways: [
       'Gross pay = all compensation before any deductions: base salary, overtime, bonuses, and commissions. It is not the amount you receive - it is the amount you earn.',
       'For most US workers earning $40,000-$100,000, net (take-home) pay is approximately 65-75% of gross pay; higher earners in high-tax states may keep as little as 55-60%.',
       'A $60,000 annual salary is $5,000/month gross but roughly $3,200-$3,800/month net after taxes and deductions - never use gross pay for monthly expense budgeting.',
-      'Social Security is 6.2% of gross pay (up to the wage base); Medicare is 1.45%. These FICA deductions are mandatory and predictable regardless of filing status.',
+      'Social Security is 6.2% of gross pay (up to the wage base); Medicare is 1.45%. These <a href="/glossary/fica">FICA</a> deductions are mandatory and predictable regardless of filing status.',
       'Use gross pay for: comparing job offers, calculating hourly equivalents, and tax filings. Use net pay for: monthly budget planning and cash flow.',
     ],
     beginnerExplain: [
@@ -5331,7 +5331,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'rpm': {
     definition: [
       'RPM (Revenue Per Mille, from the Latin for "thousand") is the estimated earnings a publisher receives for every 1,000 page views on an ad-supported website. It is calculated by dividing total earnings by page views, then multiplying by 1,000. A site earning $50 from 10,000 page views has an RPM of $5.00.',
-      'RPM is the most practical metric for comparing ad monetisation performance because it combines both click-through rate (CTR) and cost per click (CPC) into a single number. A publisher with a high CPC but low CTR may have the same RPM as one with a lower CPC but higher CTR. Finance sites typically earn $15-40 RPM; general content sites average $2-8 RPM.',
+      'RPM is the most practical metric for comparing ad monetisation performance because it combines both <a href="/glossary/ctr">click-through rate (CTR)</a> and <a href="/glossary/cpc">cost per click (CPC)</a> into a single number. A publisher with a high CPC but low CTR may have the same RPM as one with a lower CPC but higher CTR. Finance sites typically earn $15-40 RPM; general content sites average $2-8 RPM.',
     ],
     keyTakeaways: [
       'RPM = (Total Earnings / Total Page Views) x 1,000. A site earning $50 from 10,000 page views has an RPM of $5.00.',
@@ -5407,7 +5407,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'CPC answers: how much do I earn per ad click? If your page gets 100 ad clicks per month and AdSense pays an average $0.50 per click, you earn $50 that month. If you could increase your average CPC to $1.00 - by targeting more valuable financial content, for example - you would earn $100 without any change in traffic or click rate.',
       'The geography factor surprises many publishers. A visitor from the US clicking a finance ad might earn you $3-$5. A visitor from a lower-income country clicking the same ad might earn $0.05-$0.10. Advertisers bid on ad inventory based on how valuable they expect a visitor from that location to be to their business - so audience origin and content niche are the two biggest levers for CPC improvement.',
     ],
-    whenToUse: 'Use CPC alongside CTR to calculate your Page RPM and forecast AdSense earnings. When optimising for revenue, improving CPC (by targeting higher-value content) is often more impactful than improving CTR, since a 2x CPC increase doubles earnings without needing any more traffic.',
+    whenToUse: 'Use CPC alongside <a href="/glossary/ctr">CTR</a> to calculate your Page RPM and forecast AdSense earnings. When optimising for revenue, improving CPC (by targeting higher-value content) is often more impactful than improving CTR, since a 2x CPC increase doubles earnings without needing any more traffic.',
     examples: {
       headers: ['Niche', 'Average CPC Range'],
       rows: [
@@ -5470,7 +5470,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'CTR tells you: out of everyone who saw your ad, what fraction actually clicked it? A 2% CTR means 2 out of every 100 ad impressions resulted in a click. That sounds small, but at high traffic volumes it drives significant revenue.',
       'Ad placement has a bigger effect on CTR than most publishers expect. An ad embedded in your article text after the first paragraph might get 3% CTR. The same ad in your sidebar might get 0.3%. Same site, same visitor, 10x different result - purely from where the ad sits on the page. That is why in-content ad placement is the first optimization most publishers should try before any other change.',
     ],
-    whenToUse: 'Use CTR with CPC to calculate your Page RPM and forecast AdSense earnings. When optimising for revenue, focus on CTR if your CPC is already strong - in that case, improving ad placement and format can significantly increase earnings without changing your content strategy.',
+    whenToUse: 'Use CTR with <a href="/glossary/cpc">CPC</a> to calculate your Page RPM and forecast AdSense earnings. When optimising for revenue, focus on CTR if your CPC is already strong - in that case, improving ad placement and format can significantly increase earnings without changing your content strategy.',
     pitfalls: 'A very high CTR (above 10%) can trigger a Google AdSense review for invalid traffic. Google monitors CTR patterns and may suspend accounts where clicks appear to be artificially inflated. Always aim for natural CTR from genuinely interested visitors rather than trying to maximise clicks through misleading placement. CTR above 3% through good placement is excellent; above 10% raises flags.',
     faqs: [
       { q: 'What is a good CTR for AdSense?', a: 'A good AdSense CTR is 1-3% for most content sites. Below 0.5% usually means ads are poorly placed or mismatched with the audience. Above 3% is strong and achievable with well-placed in-content ads. Google may review accounts with CTR above 10%, as unusually high rates can indicate invalid traffic or deceptive ad placement.' },
@@ -5510,7 +5510,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'pareto-principle': {
     definition: [
       'The Pareto principle, widely known as the 80/20 rule, states that roughly 80% of outcomes are produced by 20% of inputs. Italian economist Vilfredo Pareto first documented this pattern in 1896, observing that 20% of Italy\'s population owned 80% of the land. Management consultant Joseph M. Juran later named the principle after Pareto in the 1940s and applied it to quality control and business management.',
-      'In ratio terms, the 80/20 split is a 4:1 ratio. The high-impact 20% produces four times the output per unit compared to the remaining 80%. Enter 4:1 into the ratio-to-percentage calculator and you recover exactly 80% and 20%. This ratio framing makes it straightforward to compare against other distributions - a 3:1 ratio gives 75/25, a 9:1 ratio gives 90/10.',
+      'In <a href="/glossary/ratio">ratio</a> terms, the 80/20 split is a 4:1 ratio. The high-impact 20% produces four times the output per unit compared to the remaining 80%. Enter 4:1 into the ratio-to-percentage calculator and you recover exactly 80% and 20%. This ratio framing makes it straightforward to compare against other distributions - a 3:1 ratio gives 75/25, a 9:1 ratio gives 90/10.',
       'The principle is an empirical observation, not a mathematical law. Real distributions vary - 70/30 and 90/10 are both consistent with the underlying idea. The constant is the asymmetry: a minority of inputs accounts for a majority of outputs, almost regardless of domain.',
     ],
     keyTakeaways: [
@@ -5620,7 +5620,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'pay-period': {
     definition: [
-      'A pay period is the recurring cycle of time for which an employer calculates and pays wages or salary. The most common types in the US are weekly (52 pay cheques/year), bi-weekly (26 pay cheques/year), semi-monthly (24 pay cheques/year), and monthly (12 pay cheques/year). Bi-weekly and semi-monthly are often confused: bi-weekly means every two weeks; semi-monthly means twice a calendar month (e.g., the 1st and 15th).',
+      'A pay period is the recurring cycle of time for which an employer calculates and pays <a href="/glossary/gross-pay">wages or salary</a>. The most common types in the US are weekly (52 pay cheques/year), bi-weekly (26 pay cheques/year), semi-monthly (24 pay cheques/year), and monthly (12 pay cheques/year). Bi-weekly and semi-monthly are often confused: bi-weekly means every two weeks; semi-monthly means twice a calendar month (e.g., the 1st and 15th).',
       'Pay period choice does not affect total annual income - only how and when that income is distributed. A $62,400 annual salary pays out as $1,200/week, $2,400 bi-weekly, $2,600 semi-monthly, or $5,200/month. Bi-weekly workers receive two "extra" pay cheques per year compared to semi-monthly workers, which can help with budgeting for irregular expenses.',
     ],
     keyTakeaways: [
@@ -5634,7 +5634,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'A pay period is simply how often you get paid. Weekly means 52 checks a year - one every 7 days. Bi-weekly means 26 checks - one every 14 days. Semi-monthly means 24 checks - twice a month on fixed dates like the 1st and 15th.',
       'The confusion between bi-weekly and semi-monthly is common. The key: bi-weekly gives you 26 checks, semi-monthly gives you 24. At the same $60,000 salary, bi-weekly gives you $2,307 per check, semi-monthly gives you $2,500 per check. Bi-weekly checks are smaller, but you get two extra per year. Total annual pay is identical - the distribution across the year differs.',
     ],
-    whenToUse: 'Use pay period when converting between hourly and annual income, calculating payroll costs, or comparing job offers that quote salary on different schedules. Always confirm which type a new employer uses - bi-weekly and semi-monthly pay produce different per-cheque amounts even at the same annual salary.',
+    whenToUse: 'Use pay period when converting between <a href="/finance/salary-to-hourly-calculator">hourly and annual income</a>, calculating payroll costs, or comparing job offers that quote salary on different schedules. Always confirm which type a new employer uses - bi-weekly and semi-monthly pay produce different per-cheque amounts even at the same annual salary.',
     examples: {
       headers: ['Pay Period', 'Cheques/Year', '$62,400 annual salary'],
       rows: [
@@ -5677,7 +5677,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'payback-period': {
     definition: [
       'The payback period is the time required for an investment\'s cumulative savings - or income - to equal its initial cost. The formula divides the upfront cost by annual savings: a $10,000 machine saving $2,500 per year has a payback period of 4 years. After that point, every additional year of operation is net gain on top of a recovered cost.',
-      'Payback period and ROI are related but answer completely different questions. Payback period asks: "when do I break even?" ROI asks: "how much profit do I make over the investment\'s lifespan?" An investment can have a short payback and modest ROI, or a long payback and exceptional ROI. A solar panel array with an 8-year payback on a 25-year lifespan generates far more total profit than a subscription tool with a 2-month payback on a 2-year lifespan - even though the subscription tool wins on payback period alone. You need both metrics together for a complete picture.',
+      'Payback period and <a href="/glossary/roi">ROI</a> are related but answer completely different questions. Payback period asks: "when do I break even?" ROI asks: "how much profit do I make over the investment\'s lifespan?" An investment can have a short payback and modest ROI, or a long payback and exceptional ROI. A solar panel array with an 8-year payback on a 25-year lifespan generates far more total profit than a subscription tool with a 2-month payback on a 2-year lifespan - even though the subscription tool wins on payback period alone. You need both metrics together for a complete picture.',
       'The standard formula assumes constant annual savings. If savings grow over time - as is common when energy prices rise - the actual payback occurs earlier than the formula suggests. The discounted payback period applies a discount rate to each year\'s cash flows before summing them, giving a more conservative estimate for long-horizon investments. For most everyday decisions, the simple formula is sufficient.',
     ],
     keyTakeaways: [
@@ -5775,8 +5775,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'sarcopenia': {
     definition: [
       'Sarcopenia is the progressive, age-related loss of skeletal muscle mass, strength, and physical performance. The term comes from the Greek words for flesh (sarx) and poverty (penia). Muscle mass loss typically begins around age 40 at a rate of 3-8% per decade and accelerates after age 65; by age 80 many adults have lost 30-40% of their peak muscle mass. Sarcopenia is now formally recognized as a disease (ICD-10 code M62.84) and carries its own diagnostic criteria distinct from simply being underweight.',
-      'The European Working Group on Sarcopenia in Older People (EWGSOP2, 2019) defines sarcopenia by three components: low muscle strength (the primary criterion), low muscle quantity or quality (confirming the diagnosis), and poor physical performance (indicating severity). Practical screening thresholds include grip strength below 27 kg for men or 16 kg for women, and a gait speed below 0.8 meters per second. These can be measured in a clinical setting in under two minutes.',
-      'The critical implication for body weight assessment is that sarcopenia can be invisible on a standard scale or BMI reading. Muscle is replaced by fat during the sarcopenic process without necessarily changing total body weight - so a person can have a normal BMI of 23 while having lost substantial functional muscle and accumulated clinically significant fat mass in its place. This state, sometimes called sarcopenic obesity, carries higher fall, fracture, hospitalization, and mortality risk than either sarcopenia or obesity alone.',
+      'The European Working Group on Sarcopenia in Older People (<a href="https://pubmed.ncbi.nlm.nih.gov/30312372/" target="_blank" rel="noopener noreferrer">EWGSOP2, 2019</a>) defines sarcopenia by three components: low muscle strength (the primary criterion), low muscle quantity or quality (confirming the diagnosis), and poor physical performance (indicating severity). Practical screening thresholds include grip strength below 27 kg for men or 16 kg for women, and a gait speed below 0.8 meters per second. These can be measured in a clinical setting in under two minutes.',
+      'The critical implication for body weight assessment is that sarcopenia can be invisible on a standard scale or <a href="/glossary/bmi">BMI</a> reading. Muscle is replaced by fat during the sarcopenic process without necessarily changing total body weight - so a person can have a normal BMI of 23 while having lost substantial functional muscle and accumulated clinically significant fat mass in its place. This state, sometimes called sarcopenic obesity, carries higher fall, fracture, hospitalization, and mortality risk than either sarcopenia or obesity alone.',
     ],
     keyTakeaways: [
       'Muscle mass loss begins around age 40 at 3-8% per decade and accelerates after 65; by age 80 many adults have lost 30-40% of peak muscle mass.',
@@ -5858,7 +5858,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       '45 US states plus DC levy statewide sales tax, with rates from 2.9% (Colorado) to 7.25% (California). Five states have no statewide sales tax: Alaska, Delaware, Montana, New Hampshire, and Oregon.',
       'To reverse out sales tax from a total price, divide by (1 + rate), not subtract. For a $108 total at 8%: $108 / 1.08 = $100.00 - subtracting $8.64 gives the wrong answer.',
       'Most states allow counties and cities to layer additional local rates on top of the state rate - always use the combined state plus local rate for accurate calculations.',
-      'Sales tax is regressive: lower-income households spend a larger share of income on taxable goods, so the effective burden is proportionally heavier on them.',
+      'Sales tax is regressive: lower-income households spend a larger share of income on taxable goods, so the effective burden is proportionally heavier on them. Outside the US, most countries use <a href="/glossary/value-added-tax">VAT</a> or <a href="/glossary/gst">GST</a> as their primary consumption tax.',
       'Sales tax is collected by the seller at the point of sale and remitted to the government. The buyer pays it at purchase; the seller is the collection agent.',
     ],
     beginnerExplain: [
@@ -5920,14 +5920,14 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'value-added-tax': {
     definition: [
-      'Value Added Tax (VAT) is a multi-stage consumption tax. Unlike sales tax, which is collected only at the final retail sale, VAT is collected at every stage of production and distribution. A manufacturer pays VAT when buying raw materials, a wholesaler pays VAT when buying finished goods, and a retailer pays VAT when buying stock - but each claims back the VAT it paid on its inputs from the government. Only the net value added at each stage is actually taxed.',
-      'The end consumer bears the full VAT cost because they cannot reclaim it. For a business, VAT is broadly neutral - they collect it on sales and reclaim it on purchases. Over 175 of 193 UN member countries use VAT as their primary consumption tax, with standard rates ranging from 4.5% (Andorra) to 27% (Hungary). The EU average standard rate is 21.9% (Tax Foundation, 2026). The United States is the only major economy that does not have a federal VAT.',
+      'Value Added Tax (VAT) is a multi-stage consumption tax. Unlike <a href="/glossary/sales-tax">sales tax</a>, which is collected only at the final retail sale, VAT is collected at every stage of production and distribution. A manufacturer pays VAT when buying raw materials, a wholesaler pays VAT when buying finished goods, and a retailer pays VAT when buying stock - but each claims back the VAT it paid on its inputs from the government. Only the net value added at each stage is actually taxed.',
+      'The end consumer bears the full VAT cost because they cannot reclaim it. For a business, VAT is broadly neutral - they collect it on sales and reclaim it on purchases. Over 175 of 193 UN member countries use VAT as their primary consumption tax, with standard rates ranging from 4.5% (Andorra) to 27% (Hungary). The EU average standard rate is 21.9% (<a href="https://taxfoundation.org/research/all/eu/value-added-tax-vat/" target="_blank" rel="noopener noreferrer">Tax Foundation, 2026</a>). The United States is the only major economy that does not have a federal VAT.',
     ],
     keyTakeaways: [
       'VAT is collected at every stage of the supply chain; each business reclaims VAT paid on inputs. Only the end consumer cannot reclaim - they bear the full cost.',
       'Over 175 of 193 UN member countries use VAT as their primary consumption tax. The US is the only major economy without a federal VAT, using state-level sales tax instead.',
       'To reverse out VAT from a gross price, divide by (1 + rate): £120 gross at 20% VAT = £120 / 1.20 = £100 net. Subtracting 20% of the gross gives the wrong answer.',
-      'VAT and GST are the same tax with different names: Europe and the UK call it VAT; Australia, Canada, India, New Zealand, and Singapore call it GST.',
+      'VAT and <a href="/glossary/gst">GST</a> are the same tax with different names: Europe and the UK call it VAT; Australia, Canada, India, New Zealand, and Singapore call it GST.',
       'Standard VAT rates range from 4.5% (Andorra) to 27% (Hungary). The EU average standard rate is approximately 21.9%.',
     ],
     beginnerExplain: [
@@ -5993,7 +5993,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       "The key rates vary by country: Australia applies a flat 10% GST, New Zealand 15%, Singapore 9% (raised from 8% in January 2024), Canada's federal GST is 5% (combined with provincial taxes up to 15%), and India uses a multi-rate structure of 5%, 12%, 18%, and 28%. Despite the different name, any VAT calculator works for GST calculations, since the formula is identical.",
     ],
     keyTakeaways: [
-      'GST and VAT are the same tax with different names. Australia, Canada, India, New Zealand, and Singapore use GST; Europe and the UK use VAT. The formula is identical.',
+      'GST and <a href="/glossary/value-added-tax">VAT</a> are the same tax with different names. Australia, Canada, India, New Zealand, and Singapore use GST; Europe and the UK use VAT. The formula is identical.',
       'Key GST rates: Australia 10%, New Zealand 15%, Singapore 9%, Canada federal 5% (combined with provincial up to 15%), India 5-28% (multi-rate by category).',
       'Canada\'s combined GST rate ranges from 5% (Alberta) to 15% (New Brunswick, Newfoundland, Nova Scotia, PEI) due to provincial taxes layered on top of the federal 5%.',
       'To reverse GST from a price, divide by (1 + rate): AU$110 / 1.10 = AU$100 net. Never subtract the rate percentage directly from the gross.',
@@ -6059,7 +6059,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'hst': {
     definition: [
       'HST (Harmonised Sales Tax) is a blended federal-provincial consumption tax used in five Canadian provinces. Rather than collecting the 5% federal GST and a separate provincial sales tax (PST) in two distinct streams, participating provinces merged both into a single rate administered by the Canada Revenue Agency (CRA). Ontario applies 13% (5% federal + 8% provincial); New Brunswick, Newfoundland and Labrador, Nova Scotia, and Prince Edward Island each apply 15% (5% federal + 10% provincial).',
-      'Like GST and VAT, HST is a multi-stage tax with input tax credits. Registered businesses collect HST on taxable sales and recover it on business purchases by claiming Input Tax Credits (ITCs). Only end consumers bear the full economic cost, since they cannot reclaim HST. The calculation formula is identical to GST and VAT - the only differences are the rate and the fact that both the federal and provincial components arrive in a single charge.',
+      'Like GST and <a href="/glossary/value-added-tax">VAT</a>, HST is a multi-stage tax with input tax credits. Registered businesses collect HST on taxable sales and recover it on business purchases by claiming Input Tax Credits (ITCs). Only end consumers bear the full economic cost, since they cannot reclaim HST. The calculation formula is identical to GST and VAT - the only differences are the rate and the fact that both the federal and provincial components arrive in a single charge.',
     ],
     keyTakeaways: [
       'HST combines the 5% federal GST with a provincial portion into one tax: Ontario 13% (5%+8%), New Brunswick/Newfoundland/Nova Scotia/PEI 15% (5%+10%).',
@@ -6129,7 +6129,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'obstetrics': {
     definition: [
       'Obstetrics is the branch of medicine focused on pregnancy, labor, delivery, and the postpartum period - typically the first six weeks after birth. An obstetrician (OB) is a physician who completes a four-year residency in obstetrics and gynecology after medical school. Most OBs practice as OB/GYNs, handling both obstetric care (pregnancy-related) and gynecologic care (reproductive health more broadly).',
-      'Obstetric care spans three distinct phases: prenatal (before birth), intrapartum (during labor and delivery), and postpartum (after birth). Each phase involves standardized monitoring protocols - prenatal visits follow a scheduled frequency that increases as the due date approaches, intrapartum care monitors contractions and fetal heart rate, and postpartum care checks for complications such as postpartum hemorrhage, infection, and mood disorders.',
+      'Obstetric care spans three distinct phases: prenatal (before birth), intrapartum (during labor and delivery), and postpartum (after birth). Each phase involves standardized monitoring protocols - prenatal visits follow a scheduled frequency that increases as the due date approaches (calculated using <a href="/glossary/naegeles-rule">Naegele\'s rule</a>), intrapartum care monitors contractions and <a href="/glossary/gestational-age">gestational age</a>, and postpartum care checks for complications such as postpartum hemorrhage, infection, and mood disorders.',
     ],
     keyTakeaways: [
       'Obstetric care covers three phases: prenatal (before birth), intrapartum (labor and delivery), and postpartum (first six weeks after birth).',
@@ -6187,7 +6187,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'naegeles-rule': {
     definition: [
       "Naegele's rule is the standard formula for calculating a pregnancy's estimated due date (EDD): add 280 days (40 weeks) to the first day of the last menstrual period (LMP). An equivalent formulation is to add one calendar year, subtract three months, and add seven days to the LMP date. The rule was published by German obstetrician Franz Karl Naegele in 1812 and remains the universal clinical standard for estimating due dates more than 200 years later.",
-      "The formula is based on the observation that most pregnancies last approximately 280 days from the LMP in a woman with a standard 28-day cycle. Because ovulation and conception typically occur around day 14 of the cycle, the actual fetal development period is about 266 days (38 weeks) - but gestational age, the universal clinical measure, starts from the LMP. For cycles longer or shorter than 28 days, the EDD is adjusted by the difference from 28 days.",
+      "The formula is based on the observation that most pregnancies last approximately 280 days from the LMP in a woman with a standard 28-day cycle. Because ovulation and conception typically occur around day 14 of the cycle, the actual fetal development period is about 266 days (38 weeks) - but <a href=\"/glossary/gestational-age\">gestational age</a>, the universal clinical measure, starts from the LMP. For cycles longer or shorter than 28 days, the EDD is adjusted by the difference from 28 days.",
     ],
     keyTakeaways: [
       "Naegele's rule: EDD = LMP + 280 days, or equivalently LMP + 1 year - 3 months + 7 days. It assumes a 28-day cycle with ovulation on day 14.",
@@ -6242,13 +6242,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'net-pay': {
     definition: [
-      'Net pay, also called take-home pay, is the amount deposited into your bank account after all deductions are removed from gross pay. Mandatory deductions include federal income tax, state income tax (where applicable), Social Security (6.2% up to the wage base), and Medicare (1.45%). Voluntary deductions include health insurance premiums, dental, vision, 401k contributions, and HSA contributions.',
+      'Net pay, also called take-home pay, is the amount deposited into your bank account after all deductions are removed from <a href="/glossary/gross-pay">gross pay</a>. Mandatory deductions include federal income tax, state income tax (where applicable), Social Security (6.2% up to the wage base), and Medicare (1.45%). Voluntary deductions include health insurance premiums, dental, vision, 401k contributions, and HSA contributions.',
       'Net pay is the figure that matters for day-to-day budgeting. It is always lower than gross pay - sometimes significantly so. For a $60,000 annual salary, net pay for a single filer in a median-tax US state is typically $42,000-$46,000 per year, or $1,600-$1,770 bi-weekly.',
     ],
     keyTakeaways: [
       'Net pay = gross pay minus all deductions: mandatory (federal/state income tax, Social Security 6.2%, Medicare 1.45%) and voluntary (health insurance, 401k, HSA).',
       'For a $60,000 salary, a single filer in a median-tax US state typically takes home $42,000-$46,000/year - roughly 70-77 cents on the dollar.',
-      'Traditional 401k contributions reduce taxable income, so a $200/paycheck contribution may only reduce net pay by $140-$160 depending on marginal tax rate.',
+      'Traditional 401k contributions reduce taxable income, so a $200/paycheck contribution may only reduce net pay by $140-$160 depending on <a href="/glossary/marginal-tax-rate">marginal tax rate</a>.',
       'Net pay is not the same as disposable income - fixed expenses (rent, loan payments) reduce what is truly discretionary further.',
       'Use net pay for monthly budgeting and rent-to-income calculations. Use gross pay for comparing job offers.',
     ],
@@ -6295,7 +6295,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'merit-increase': {
     definition: [
-      'A merit increase is a salary raise tied directly to an individual employee\'s job performance, distinct from automatic cost-of-living adjustments or across-the-board increases. Employers budget a merit pool - typically 3-5% of total payroll - and allocate larger raises to high performers, smaller ones to average performers, and nothing to below-average performers.',
+      'A merit increase is a salary raise tied directly to an individual employee\'s job performance, distinct from automatic <a href="/glossary/cost-of-living-adjustment">cost-of-living adjustments</a> or across-the-board increases. Employers budget a merit pool - typically 3-5% of total payroll - and allocate larger raises to high performers, smaller ones to average performers, and nothing to below-average performers.',
       'Merit increases are usually applied during annual performance review cycles. A typical distribution gives the top 10-20% of performers 5-8% raises, middle performers 3-4%, and bottom performers 0-2%. The dollar impact scales with base salary, meaning the same percentage raise delivers more money to higher earners.',
     ],
     keyTakeaways: [
@@ -6321,7 +6321,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     },
     pitfalls: 'Merit increases compound over time. A 5% raise versus a 3% raise on a $60,000 salary is only $1,200 in year one, but over 10 years the higher raise trajectory produces a significantly larger base. Negotiate each raise as if it is permanent, because it is - your future raises are percentages of the new, higher figure.',
     faqs: [
-      { q: 'Is a merit increase the same as a cost-of-living raise?', a: 'No. A merit increase rewards individual performance; a cost-of-living adjustment (COLA) simply offsets inflation for all employees. Many companies issue a COLA to everyone and a separate merit increase to strong performers. A raise of only 2-3% when inflation is 3% is effectively a COLA with no merit component.' },
+      { q: 'Is a merit increase the same as a cost-of-living raise?', a: 'No. A merit increase rewards individual performance; a <a href="/glossary/cost-of-living-adjustment">cost-of-living adjustment (COLA)</a> simply offsets inflation for all employees. Many companies issue a COLA to everyone and a separate merit increase to strong performers. A raise of only 2-3% when inflation is 3% is effectively a COLA with no merit component.' },
       { q: 'How do I negotiate a higher merit increase?', a: 'Document specific, quantifiable contributions before your review: revenue generated, costs saved, projects delivered ahead of schedule. Frame your ask around market data - know the median salary for your role and location. A raise 1-2% above the stated merit pool is achievable with strong evidence.' },
     ],
     quiz: {
@@ -6363,7 +6363,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'cost-of-living-adjustment': {
     definition: [
-      'A cost-of-living adjustment (COLA) is an automatic increase to wages, salaries, or benefits designed to offset inflation - keeping purchasing power stable as the general price level rises. The adjustment is typically tied to a price index, most commonly the Consumer Price Index for All Urban Consumers (CPI-U) in the United States.',
+      'A cost-of-living adjustment (COLA) is an automatic increase to wages, salaries, or benefits designed to offset <a href="/glossary/inflation">inflation</a> - keeping <a href="/glossary/purchasing-power">purchasing power</a> stable as the general price level rises. The adjustment is typically tied to a price index, most commonly the <a href="/glossary/consumer-price-index">Consumer Price Index</a> for All Urban Consumers (CPI-U) in the United States.',
       'Social Security benefits receive an official COLA each year determined by the SSA. For 2026, the COLA was 2.8%, based on Q3 2025 CPI data. Many private employers also issue a COLA - sometimes bundled into a single annual increase with a merit component, sometimes paid as a separate flat adjustment for all employees.',
     ],
     keyTakeaways: [
@@ -6436,10 +6436,10 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Compare overtime value against time-off-in-lieu: for most non-exempt workers, 1.5x pay is more valuable than one hour of comp time for each overtime hour worked.',
     ],
     beginnerExplain: [
-      'Overtime pay kicks in when you work more than 40 hours in a week (in the US). Every hour above 40 must be paid at "time and a half" - your normal hourly rate multiplied by 1.5. If you earn $20/hour normally, each overtime hour earns $30.',
+      'Overtime pay kicks in when you work more than 40 hours in a week (in the US). Every hour above 40 must be paid at <a href="/glossary/time-and-a-half">"time and a half"</a> - your normal hourly rate multiplied by 1.5. If you earn $20/hour normally, each overtime hour earns $30.',
       'Overtime is taxed the same as your regular pay. You might see higher withholding on a paycheck with overtime, but that is just your employer estimating higher annual income for that paycheck cycle. At year-end, your total tax bill is the same whether the income came from overtime or regular hours - it is all ordinary income.',
     ],
-    whenToUse: 'Calculate overtime pay whenever you work beyond the standard threshold for your country or employment contract. Use the overtime rate to verify your paycheck, compare the value of overtime versus time-off-in-lieu, or plan your earnings for a high-hours week.',
+    whenToUse: 'Calculate overtime pay whenever you work beyond the standard threshold for your country or employment contract. Use the <a href="/finance/overtime-calculator">overtime calculator</a> to verify your paycheck, compare the value of overtime versus time-off-in-lieu, or plan your earnings for a high-hours week.',
     examples: {
       headers: ['Scenario', 'Regular pay', 'Overtime pay', 'Total'],
       rows: [
@@ -6486,7 +6486,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'time-and-a-half': {
     definition: [
-      'Time and a half is an overtime pay rate equal to 1.5 times an employee\'s regular hourly wage. It is the minimum overtime rate required by the US Fair Labor Standards Act for non-exempt employees working more than 40 hours in a workweek.',
+      'Time and a half is an <a href="/glossary/overtime-pay">overtime pay</a> rate equal to 1.5 times an employee\'s regular hourly wage. It is the minimum overtime rate required by the US Fair Labor Standards Act for non-exempt employees working more than 40 hours in a workweek.',
       'The name refers to the structure of the payment: you receive your normal time (1x) plus an additional half (0.5x), totalling 1.5x. At $20/hr, time and a half is $30/hr for each overtime hour.',
     ],
     keyTakeaways: [
@@ -6496,7 +6496,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Non-discretionary bonuses tied to attendance or production targets must be included in the regular rate before applying the 1.5x multiplier, which can push the effective overtime rate above the nominal 1.5x of base wages.',
       'Outside the US, 1.5x is not universal. France starts at 1.25x for hours 36-43, Japan uses 1.25x standard overtime, and India requires 2x. Always verify the applicable jurisdiction when working across borders.',
     ],
-    fastFact: 'The US Department of Labor recovered approximately $274 million in back wages owed to around 163,000 workers for overtime and minimum wage violations in fiscal year 2023, with food service and retail accounting for the largest share of cases. (US DOL Wage and Hour Division, FY2023)',
+    fastFact: 'The US Department of Labor recovered approximately $274 million in back wages owed to around 163,000 workers for overtime and minimum wage violations in fiscal year 2023, with food service and retail accounting for the largest share of cases. (<a href="https://www.dol.gov/agencies/whd" target="_blank" rel="noopener noreferrer">US DOL Wage and Hour Division, FY2023</a>)',
     beginnerExplain: [
       'Your regular hourly rate is your normal time - 1x. Time and a half adds half of that on top, bringing it to 1.5x. At $20/hr, multiply by 1.5 to get $30/hr. The shortcut: $20 + ($20 / 2) = $20 + $10 = $30. The extra $10 is the half.',
       'If you work 45 hours in a week, you earn your flat $20/hr for the first 40 hours ($800), then $30/hr for the extra 5 hours ($150). Weekly total: $950. Without overtime, it would have been $900. The difference is exactly 5 hours x $10 premium = $50.',
@@ -6565,7 +6565,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of FICA as two automatic deductions from every paycheck, routed into two separate government programs. The first - Social Security (6.2%) - funds retirement and disability benefits. The second - Medicare (1.45%) - funds hospital insurance for people 65 and older. You cannot opt out; they come off every dollar of wages before you see the money.',
       'What you see on your paystub is only half the story. Your employer sends a matching 7.65% on top of your salary to the same two programs. On a $50,000 salary, you contribute $3,825 and your employer contributes another $3,825 - a combined $7,650 in FICA on your payroll, though only half of it appears on your pay stub.',
     ],
-    whenToUse: 'Use FICA estimates when comparing job offers by true take-home value, calculating the real employer cost of a hire (wages plus 7.65% FICA match), or planning self-employment income where you owe the full 15.3% self-employment tax. Also use it when evaluating whether to defer income into pre-tax accounts - traditional 401(k) and HSA contributions reduce FICA taxable wages as well as income tax.',
+    whenToUse: 'Use FICA estimates when comparing job offers by true <a href="/glossary/net-pay">take-home value</a>, calculating the real employer cost of a hire (wages plus 7.65% FICA match), or planning self-employment income where you owe the full 15.3% self-employment tax. Also use it when evaluating whether to defer income into pre-tax accounts - traditional 401(k) and HSA contributions reduce FICA taxable wages as well as income tax.',
     examples: {
       headers: ['Gross wages', 'Social Security (6.2%)', 'Medicare (1.45%)', 'Total FICA', 'Employer match'],
       rows: [
@@ -6623,7 +6623,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Married Filing Jointly (MFJ) is a US federal income tax filing status available to legally married couples. Both spouses\' income, deductions, and credits are combined on a single tax return. MFJ uses wider tax brackets than single filers - in 2025, the 22% bracket for MFJ starts at $94,300 compared to $47,150 for single filers. The standard deduction is also double: $30,000 MFJ versus $15,000 single in 2025. For most couples where one spouse earns significantly more than the other, MFJ produces a lower combined tax bill than filing separately.',
       'The MFJ benefit is largest when income is unequal between spouses. If one partner earns $120,000 and the other earns $0, filing jointly keeps the higher income in lower brackets. When both spouses earn similar high incomes, the so-called "marriage penalty" can arise - their combined income pushes them into higher brackets than they would face as two single filers. The marriage penalty is most pronounced in the 32%, 35%, and 37% brackets where MFJ thresholds are less than double the single thresholds.',
-      'MFJ is one of four federal filing statuses: single, married filing jointly, married filing separately (MFS), and head of household (HoH). Most married couples choose MFJ because it provides broader brackets and a higher standard deduction than MFS. Filing separately is sometimes advantageous when one spouse has significant medical expenses (subject to a 7.5% AGI floor), student loan income-driven repayment plans, or legal liability concerns.',
+      'MFJ is one of four federal filing statuses: single, married filing jointly, <a href="/glossary/mfs">married filing separately (MFS)</a>, and <a href="/glossary/hoh">head of household (HoH)</a>. Most married couples choose MFJ because it provides broader brackets and a higher standard deduction than MFS. Filing separately is sometimes advantageous when one spouse has significant medical expenses (subject to a 7.5% AGI floor), student loan income-driven repayment plans, or legal liability concerns.',
     ],
     keyTakeaways: [
       'MFJ uses a $30,000 standard deduction in 2025 - double the $15,000 single amount. The 22% bracket for MFJ starts at $94,300 combined income (vs. $47,150 for single), which alone can save hundreds to thousands of dollars for couples with unequal incomes.',
@@ -6632,7 +6632,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Some tax benefits phase out at lower thresholds for MFJ than for single filers. Roth IRA contributions for MFJ phase out between $236,000 and $246,000 MAGI in 2025, partially offsetting the bracket advantage at high incomes.',
       'The Roth IRA marriage penalty is especially notable: the MFJ phase-out range is not double the single range. At $246,000 MAGI, MFJ filers are fully phased out, while single filers have the same limit at $165,000 - not proportional to the 2x bracket advantage.',
     ],
-    fastFact: 'Approximately 60% of US federal income tax returns are filed as Married Filing Jointly, making it the most common filing status by revenue contribution - jointly-filed returns generate over half of all individual federal income tax collected annually. (IRS Statistics of Income, 2022)',
+    fastFact: 'Approximately 60% of US federal income tax returns are filed as Married Filing Jointly, making it the most common filing status by revenue contribution - jointly-filed returns generate over half of all individual federal income tax collected annually. (<a href="https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-filing-status" target="_blank" rel="noopener noreferrer">IRS Statistics of Income, 2022</a>)',
     beginnerExplain: [
       'Filing jointly is like switching from two individual gym memberships to a couples plan - you pool everything on one account and often pay a lower combined rate. For couples with unequal incomes, the higher earner\'s income fills the lower brackets first, and MFJ brackets are wider so more of it sits at lower rates.',
       'The pooling works best when incomes are unequal. If one spouse earns $150,000 and the other earns nothing, MFJ is almost certainly the right choice. If both earn $100,000, run both scenarios - combined income can push into brackets where MFJ is less efficient, creating the marriage penalty.',
@@ -6691,7 +6691,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'mfs': {
     definition: [
-      'Married Filing Separately (MFS) is a US federal tax filing status that lets married couples file independent returns instead of a joint return. Each spouse reports only their own income, deductions, and credits. MFS uses the same bracket thresholds as single filers and the same $15,000 standard deduction. Because MFJ brackets are designed for two incomes and are roughly double the single thresholds, choosing MFS over MFJ almost always raises the combined tax bill for a couple.',
+      'Married Filing Separately (MFS) is a US federal tax filing status that lets married couples file independent returns instead of a <a href="/glossary/mfj">joint return</a>. Each spouse reports only their own income, deductions, and credits. MFS uses the same bracket thresholds as single filers and the same $15,000 standard deduction. Because MFJ brackets are designed for two incomes and are roughly double the single thresholds, choosing MFS over MFJ almost always raises the combined tax bill for a couple.',
       'MFS does, however, have specific strategic uses. For borrowers on income-driven student loan repayment plans (IBR, SAVE, PAYE), MFS excludes the other spouse\'s income from the repayment calculation, which can cut monthly loan payments significantly - sometimes enough to outweigh the higher tax cost. MFS can also reduce the AGI of the spouse with large medical expenses: since unreimbursed medical costs are only deductible above 7.5% of your own AGI, a lower individual AGI means a lower floor.',
       'Several tax benefits are completely unavailable under MFS: the Earned Income Credit, the child and dependent care credit, the American Opportunity Tax Credit, the Lifetime Learning Credit, and most education deductions. The Roth IRA contribution limit phases out between $0 and $10,000 MAGI for MFS filers (versus $150,000-$165,000 for single filers in 2025). One additional restriction: if one spouse itemizes deductions, the other must also itemize - they cannot mix strategies.',
     ],
@@ -6767,13 +6767,13 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Married filers can qualify for HOH if they are considered unmarried - meaning they lived apart from their spouse for all of the last six months of the tax year, paid more than half the home costs, and had a qualifying child. This rule helps separated spouses who have not yet completed a divorce but are effectively living as single parents. Legal marital status alone does not prevent HOH if the considered-unmarried test is met.',
     ],
     keyTakeaways: [
-      'HOH provides a $22,500 standard deduction in 2025 - $7,500 more than the $15,000 single deduction. At a 22% marginal rate, that extra $7,500 saves $1,650 in federal income tax before any bracket differences are even counted.',
+      'HOH provides a $22,500 standard deduction in 2025 - $7,500 more than the $15,000 single deduction. At a 22% <a href="/glossary/marginal-tax-rate">marginal rate</a>, that extra $7,500 saves $1,650 in federal income tax before any bracket differences are even counted.',
       'HOH brackets are wider than single: the 12% bracket for HOH runs to $64,850 (vs. $48,475 for single). For a $55,000 earner, HOH status typically saves $1,500-$2,500 per year in federal income tax compared to filing as single.',
       'Three tests must all be met: be unmarried (or considered unmarried) on December 31; pay more than half the home maintenance cost; and have a qualifying person who lived with you for more than half the year.',
       'Only the custodial parent - the one with whom the child lives for more nights per year - can claim HOH in a divorce. A noncustodial parent may receive dependency rights via Form 8332, but this does not transfer HOH filing status.',
       'Incorrectly claiming HOH triggers back taxes, a 20% accuracy penalty, and a two-year ban from claiming the status. The IRS audits HOH claims regularly and requires documentation of the qualifying person\'s residency and the home maintenance costs.',
     ],
-    fastFact: 'Approximately 13 million US tax filers claimed Head of Household status in tax year 2021, representing about 8-9% of all individual returns - primarily single parents and unmarried caregivers supporting a qualifying dependent. (IRS Statistics of Income, 2021)',
+    fastFact: 'Approximately 13 million US tax filers claimed Head of Household status in tax year 2021, representing about 8-9% of all individual returns - primarily single parents and unmarried caregivers supporting a qualifying dependent. (<a href="https://www.irs.gov/statistics/soi-tax-stats-individual-statistical-tables-by-filing-status" target="_blank" rel="noopener noreferrer">IRS Statistics of Income, 2021</a>)',
     beginnerExplain: [
       'HOH is the tax code\'s acknowledgment that running a household as a single parent is more expensive than being a single person with no dependents. In exchange for proving you really are maintaining a home and supporting someone, you get a bigger standard deduction and lower tax rates.',
       'Think of it as a middle option between single and married: better than single, not as good as married filing jointly. The extra $7,500 deduction and the wider brackets translate into real dollars saved - but you have to earn them by meeting three specific tests every year you claim the status.',
@@ -6869,7 +6869,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       { q: 'Does earning more money ever reduce my take-home pay?', a: 'No. In a standard progressive bracket system, earning one more dollar always increases net pay - only that marginal dollar is taxed at the higher rate, not your previous income. The "bracket trap" is a myth. The exception is income-tested benefits that phase out sharply (e.g. premium tax credits, child tax credits), where the effective marginal rate on specific income ranges can temporarily spike.' },
       { q: 'What is the highest US federal marginal income tax rate?', a: 'The top federal income tax rate for individuals is 37% in 2025, applying to single filers earning above $626,350 and married couples filing jointly earning above $751,600. This has remained at 37% since the Tax Cuts and Jobs Act of 2017 lowered it from 39.6%. Most states add their own income tax on top of the federal rate.' },
       { q: 'How does my marginal tax rate affect the value of a 401(k) contribution?', a: 'A traditional 401(k) contribution reduces your taxable income from the top, so each dollar contributed saves tax at your current marginal rate. At a 22% marginal rate, a $5,000 contribution saves $1,100 in federal income tax this year. At 32%, the same contribution saves $1,600. This is why high earners get more immediate tax benefit from pre-tax contributions than lower earners.' },
-      { q: 'Do state income taxes have marginal rates too?', a: 'Most states with income tax use a progressive bracket system with their own marginal rates, which stack on top of federal brackets. California\'s top marginal rate is 13.3%, giving a combined federal and state marginal rate of 50.3% for the highest earners. Nine states have no income tax at all. The US Income Tax Calculator covers all 50 states and shows combined effective and marginal rates.' },
+      { q: 'Do state income taxes have marginal rates too?', a: 'Most states with income tax use a progressive bracket system with their own marginal rates, which stack on top of federal brackets. California\'s top marginal rate is 13.3%, giving a combined federal and state marginal rate of 50.3% for the highest earners. Nine states have no income tax at all. The <a href="/tax/income-tax-calculator/us">US Income Tax Calculator</a> covers all 50 states and shows combined effective and marginal rates.' },
     ],
     quiz: {
       topic: 'marginal tax rate',
@@ -6910,7 +6910,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'regular-rate-of-pay': {
     definition: [
-      'The regular rate of pay is the baseline hourly rate used to calculate overtime compensation under the FLSA. For hourly workers it equals the standard hourly wage. For salaried workers it is calculated by dividing the weekly salary by the number of hours the salary is intended to cover.',
+      'The regular rate of pay is the baseline hourly rate used to calculate <a href="/glossary/overtime-pay">overtime</a> compensation under the FLSA. For hourly workers it equals the standard hourly wage. For salaried workers it is calculated by dividing the weekly salary by the number of hours the salary is intended to cover.',
       'The regular rate must include most forms of compensation - base wages, shift differentials, and non-discretionary bonuses - but excludes purely discretionary bonuses, overtime premiums already paid, and certain benefit payments.',
     ],
     keyTakeaways: [
@@ -6971,7 +6971,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'heffingskorting': {
     definition: [
       'A heffingskorting is a Dutch tax credit that reduces the income tax owed - not the taxable income. This makes it more valuable than a deduction: a €1,000 credit saves exactly €1,000 in tax regardless of your bracket, whereas a €1,000 deduction saves only €355-€495 depending on which bracket you are in.',
-      'The two main heffingskortingen for employees are the algemene heffingskorting (general tax credit) and the arbeidskorting (employment credit). Both are calculated as a function of income and phase out at higher incomes. They are applied after Box 1 income tax is computed.',
+      'The two main heffingskortingen for employees are the algemene heffingskorting (general tax credit) and the <a href="/glossary/arbeidskorting">arbeidskorting</a> (employment credit). Both are calculated as a function of income and phase out at higher incomes. They are applied after <a href="/glossary/box-1-income-tax">Box 1 income tax</a> is computed.',
     ],
     keyTakeaways: [
       'A heffingskorting is a direct tax credit, not a deduction. A €1,000 credit saves exactly €1,000 in tax, regardless of your bracket. A €1,000 deduction saves only €355-€495 because it merely reduces the income taxed, not the tax itself.',
@@ -6983,7 +6983,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'In most tax systems, a deduction reduces the income you are taxed on. A Dutch heffingskorting goes one step further - it directly reduces the tax bill itself. If your calculated Box 1 tax is €10,000 and you have €3,000 in combined credits, your final tax is €7,000.',
       'The employer estimates and applies the AHK through monthly payroll deductions. The full picture - including the arbeidskorting - is reconciled when you file your annual aangifte (Dutch tax return) with the Belastingdienst. This is why many Dutch employees receive a small annual refund: the credits were only partially applied through payroll.',
     ],
-    whenToUse: 'Use when calculating Dutch net salary from gross. Both credits reduce your final income tax bill. If the combined credits exceed your income tax, the excess is generally not refundable - you cannot pay negative tax. Use the Netherlands income tax calculator to compute your exact credits automatically.',
+    whenToUse: 'Use when calculating Dutch net salary from gross. Both credits reduce your final income tax bill. If the combined credits exceed your income tax, the excess is generally not refundable - you cannot pay negative tax. Use the <a href="/tax/income-tax-calculator/eu/netherlands">Netherlands income tax calculator</a> to compute your exact credits automatically.',
     examples: {
       headers: ['Gross income', 'Box 1 tax', 'AHK credit', 'AK credit', 'Net tax'],
       rows: [
@@ -7049,7 +7049,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The arbeidskorting is a reward from the Dutch government for having a job. The idea: working should pay more than not working. So the tax system gives employed people a credit that reduces their income tax bill directly - money they would otherwise owe goes back to them.',
       'The credit is not fixed. It builds as your income rises, peaks at around €45,000, then gradually shrinks above that point. At €133,000 it disappears entirely. The practical result is that middle earners in the Netherlands pay substantially less income tax than the headline Box 1 bracket rates suggest, once both the arbeidskorting and the AHK are applied.',
     ],
-    whenToUse: 'Apply the arbeidskorting whenever computing Dutch net salary for an employee. It is one of the two credits that directly reduce Box 1 income tax. It is not available to self-employed individuals using the zelfstandigenaftrek (entrepreneur deduction), benefit recipients, or pensioners - they have different credits.',
+    whenToUse: 'Apply the arbeidskorting whenever computing Dutch net salary for an employee. It is one of the two credits that directly reduce <a href="/glossary/box-1-income-tax">Box 1 income tax</a>. It is not available to self-employed individuals using the zelfstandigenaftrek (entrepreneur deduction), benefit recipients, or pensioners - they have different credits.',
     examples: {
       headers: ['Gross income', 'Arbeidskorting', 'Notes'],
       rows: [
@@ -7062,7 +7062,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     pitfalls: 'The arbeidskorting is often omitted in quick net salary estimates. Missing it results in significantly overstating the tax burden, especially at mid-range incomes where the credit is near its maximum. Also note: the credit has separate (lower) amounts for AOW recipients above state pension age.',
     faqs: [
       { q: 'At what income is the arbeidskorting at its maximum?', a: 'The arbeidskorting reaches its maximum of €5,685 at an employment income of €45,592 in 2026. Below that income it builds progressively. Above €45,592 the credit phases out at 6.51 cents per euro until it is fully gone at €132,920.' },
-      { q: 'Is the arbeidskorting the same as the algemene heffingskorting?', a: 'No. The algemene heffingskorting (AHK) is available to all Dutch taxpayers. The arbeidskorting is only for people with employment income. Both are applied to reduce Box 1 income tax. Together they can cut the effective tax rate substantially, especially for incomes in the €30,000-€60,000 range.' },
+      { q: 'Is the arbeidskorting the same as the algemene heffingskorting?', a: 'No. The algemene heffingskorting (AHK) is available to all Dutch taxpayers. The arbeidskorting is only for people with employment income. Both are applied to reduce <a href="/glossary/box-1-income-tax">Box 1 income tax</a>. Together they can cut the effective tax rate substantially, especially for incomes in the €30,000-€60,000 range.' },
     ],
     quiz: {
       topic: 'arbeidskorting',
@@ -7104,11 +7104,11 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Box 1 covers employment and business income. Most employees only have Box 1 income. Investment income goes in Box 3; substantial company stakes (5%+) go in Box 2.',
       'The 35.75% first-bracket rate is not pure income tax. It bundles income tax (8.10%) with three social insurance premiums: AOW state pension (17.90%), ANW survivor benefit (0.10%), and WLZ long-term care (9.65%).',
       'AOW recipients do not pay the 17.90% AOW premium, dropping their first-bracket rate from 35.75% to approximately 17.85%. Using the standard rate for pensioners overstates their tax burden by nearly 18 percentage points on income up to €38,883.',
-      'The top Box 1 rate is 49.50% (above €78,426) - one of the highest marginal rates in the developed world. After applying heffingskortingen, the effective rate is substantially lower at all income levels below the top bracket.',
+      'The top Box 1 rate is 49.50% (above €78,426) - one of the highest marginal rates in the developed world. After applying <a href="/glossary/heffingskorting">heffingskortingen</a>, the effective rate is substantially lower at all income levels below the top bracket.',
     ],
     beginnerExplain: [
       'Box 1 is where your employment income lives for Dutch tax purposes. Think of it as the main drawer - wages, self-employment income, and the notional rental value of your own home all go in here. Investment income has its own drawer (Box 3); business shareholding income has another (Box 2).',
-      'The first-bracket rate of 35.75% looks steep but is misleading - most of it is not income tax. It is a combined cost bundling three social insurance programs. After applying the arbeidskorting and the AHK, the effective net tax rate a typical employee actually pays is significantly lower than the headline brackets suggest.',
+      'The first-bracket rate of 35.75% looks steep but is misleading - most of it is not income tax. It is a combined cost bundling three social insurance programs. After applying the <a href="/glossary/arbeidskorting">arbeidskorting</a> and the <a href="/glossary/heffingskorting">AHK</a>, the effective net tax rate a typical employee actually pays is significantly lower than the headline brackets suggest.',
     ],
     whenToUse: 'Use Box 1 rates whenever computing the income tax and social insurance burden for a Dutch employee or self-employed person earning wages or business profits. For investment income use Box 3 (wealth tax). For substantial interest in a company (5%+) use Box 2.',
     examples: {
@@ -7157,14 +7157,14 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'irr': {
     definition: [
-      'The Internal Rate of Return (IRR) is the discount rate at which the net present value (NPV) of all cash flows from an investment equals exactly zero. Put simply: it is the implied annual return embedded in a project\'s cash flow schedule. If you invest $100,000 today and receive $40,000, $40,000, and $40,000 over the next three years, IRR is the single annual rate that makes those future receipts worth exactly $100,000 in present-value terms.',
+      'The Internal Rate of Return (IRR) is the discount rate at which the <a href="/glossary/npv">net present value (NPV)</a> of all cash flows from an investment equals exactly zero. Put simply: it is the implied annual return embedded in a project\'s cash flow schedule. If you invest $100,000 today and receive $40,000, $40,000, and $40,000 over the next three years, IRR is the single annual rate that makes those future receipts worth exactly $100,000 in present-value terms.',
       'IRR has no closed-form algebraic solution for most real-world cash flow schedules - it must be found by numerical iteration. Spreadsheets (Excel IRR function) and financial calculators do this automatically by guessing a rate, computing NPV, and adjusting until NPV reaches zero. This iterative nature is why IRR cannot easily be back-of-envelope calculated for complex projects.',
-      'The decision rule is straightforward: if IRR exceeds the project\'s hurdle rate (the minimum required return, often the company\'s weighted average cost of capital), the investment creates value and should be accepted. If IRR falls below the hurdle rate, the project destroys value. When ranking competing projects, higher IRR is generally preferable - but this breaks down when projects differ significantly in scale, duration, or have unusual cash flow patterns.',
+      'The decision rule is straightforward: if IRR exceeds the project\'s hurdle rate (the minimum required return, often the company\'s <a href="/glossary/wacc">weighted average cost of capital</a>), the investment creates value and should be accepted. If IRR falls below the hurdle rate, the project destroys value. When ranking competing projects, higher IRR is generally preferable - but this breaks down when projects differ significantly in scale, duration, or have unusual cash flow patterns.',
     ],
     keyTakeaways: [
       'IRR is the discount rate at which NPV = 0 - the implied annual return embedded in a set of cash flows. If IRR exceeds the hurdle rate (usually WACC), the project creates value and should be accepted.',
       'IRR has no algebraic solution for most real cash flow schedules. Spreadsheets find it iteratively by computing NPV at a trial rate and adjusting until NPV reaches zero. The Excel IRR() function does this automatically.',
-      'Always pair IRR with MOIC: IRR measures how fast money compounds; MOIC measures total value returned. A high IRR on a small deal can generate far less total value than a moderate IRR on a large deal.',
+      'Always pair IRR with <a href="/glossary/moic">MOIC</a>: IRR measures how fast money compounds; MOIC measures total value returned. A high IRR on a small deal can generate far less total value than a moderate IRR on a large deal.',
       'The reinvestment rate assumption is IRR\'s hidden flaw: it implicitly assumes all interim cash flows are reinvested at the IRR rate itself. For high-IRR projects this is unrealistic. MIRR or NPV is more reliable in these cases.',
       'Multiple IRRs occur when a project has alternating positive and negative cash flows - for example, a mine that generates cash for years then requires expensive remediation at closure. The polynomial has multiple roots, making IRR ambiguous. Use NPV instead.',
     ],
@@ -7242,7 +7242,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'If you have ever weighed yourself, bought meat at a grocery store, or shipped a parcel, you used the avoirdupois system. It is the default meaning of "pound" and "ounce" in everyday English. When a recipe calls for 8 oz of flour, that is avoirdupois.',
       'The one trap is the word "ounce" in a jewelry or precious metals context. A gold price quoted per ounce uses troy ounces (31.1 g), not avoirdupois ounces (28.35 g) - a difference of about 10%. Outside of precious metals and gemstones, any English-language "ounce" is almost certainly avoirdupois.',
     ],
-    whenToUse: 'Use avoirdupois for all everyday weight measurements: body weight, food, postal parcels, luggage, construction materials, and industrial goods. Switch to troy weight when dealing with precious metals, coins, or gemstones. Use metric (grams, kilograms) for scientific work, international trade documents, or any context where precision and unambiguity are required across borders.',
+    whenToUse: 'Use avoirdupois for all everyday weight measurements: body weight, food, postal parcels, luggage, construction materials, and industrial goods. Switch to troy weight when dealing with precious metals, coins, or gemstones. Use <a href="/glossary/metric-system">metric</a> (grams, kilograms) for scientific work, international trade documents, or any context where precision and unambiguity are required across borders.',
     examples: {
       headers: ['Unit', 'Avoirdupois equivalent', 'Grams (exact)'],
       rows: [
@@ -7303,7 +7303,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'imperial-system': {
     definition: [
       'The imperial system is the traditional British system of units, codified in the British Weights and Measures Act of 1824. It covers length (inches, feet, yards, miles), mass (ounces, pounds, stones, hundredweights, tons), volume (fluid ounces, pints, quarts, gallons), and area (acres, square feet, square miles). Each quantity has its own set of conversion ratios - 12 inches per foot, 16 ounces per pound, 8 pints per gallon - none of which share a common decimal base.',
-      'The British Empire spread these units across its colonies. After decolonisation, most countries adopted metric, leaving three notable holdouts: the United States (which uses a close variant called US customary units), Myanmar, and Liberia. The UK officially converted to metric for most purposes but still uses miles for road distances, pints for draught beer and milk, and stones for body weight.',
+      'The British Empire spread these units across its colonies. After decolonisation, most countries adopted <a href="/glossary/metric-system">metric</a>, leaving three notable holdouts: the United States (which uses a close variant called US customary units), Myanmar, and Liberia. The UK officially converted to metric for most purposes but still uses miles for road distances, pints for draught beer and milk, and stones for body weight.',
       'The US customary system is related to but not identical to imperial. The two systems share unit names for most quantities but differ for volume: a US gallon is 3.785 litres, while an imperial gallon is 4.546 litres. A US fluid pint is 473 mL; an imperial pint is 568 mL.',
     ],
     keyTakeaways: [
@@ -7387,7 +7387,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Net Present Value (NPV) is the sum of all cash flows from an investment - positive (inflows) and negative (outflows) - each discounted back to their present value using a chosen rate. A positive NPV means the investment generates more value in present-dollar terms than it costs, creating wealth. A negative NPV means it destroys value at the given discount rate.',
       'The discount rate used in NPV analysis represents the investor\'s required return or the company\'s opportunity cost of capital. This rate reflects the time value of money: a dollar received in the future is worth less than a dollar today because the dollar today could be invested to earn a return. Discounting converts all future cash flows into a common "present-day dollar" basis, making cash flows from different time periods directly comparable.',
-      'NPV and IRR are the two dominant discounted cash flow (DCF) methods and are mathematically linked: IRR is the specific discount rate at which NPV equals exactly zero. For a standard project (cash out first, cash in later), NPV is positive whenever the actual discount rate is below the IRR, and negative whenever it exceeds the IRR. NPV is preferred by financial academics because it measures absolute value creation in dollars, not just a percentage rate.',
+      'NPV and <a href="/glossary/irr">IRR</a> are the two dominant discounted cash flow (DCF) methods and are mathematically linked: IRR is the specific discount rate at which NPV equals exactly zero. For a standard project (cash out first, cash in later), NPV is positive whenever the actual discount rate is below the IRR, and negative whenever it exceeds the IRR. NPV is preferred by financial academics because it measures absolute value creation in dollars, not just a percentage rate.',
     ],
     keyTakeaways: [
       'NPV discounts every future cash flow to present value at a chosen rate; a positive result confirms the investment earns more than the required return in today\'s dollar terms.',
@@ -7396,7 +7396,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'NPV is expressed in absolute dollars and is additive across a portfolio; IRR is a percentage rate that cannot be averaged across investments, which is why NPV is academically preferred.',
       'A 1% change in discount rate can shift NPV by 5-10% on a 10-year project - always run a sensitivity analysis varying the rate by at least 1-2 percentage points.',
     ],
-    fastFact: 'Terminal value accounts for 60-80% of total NPV in a typical discounted cash flow model, meaning the assumed long-run growth rate dominates the entire valuation output (NYU Stern School of Business, 2023).',
+    fastFact: 'Terminal value accounts for 60-80% of total NPV in a typical discounted cash flow model, meaning the assumed long-run growth rate dominates the entire valuation output (<a href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener noreferrer">NYU Stern School of Business, 2023</a>).',
     beginnerExplain: [
       'Imagine you have a choice: $100 today, or $110 a year from now. If you can earn 8% on your money, $100 today grows to $108. The $110 offer is worth $110 / 1.08 = $101.85 in today\'s dollars. The NPV of taking the offer is $101.85 - $100 = $1.85. A positive NPV means accept the deal.',
       'For a business investment, you do the same calculation for every future cash flow. Convert each to today\'s dollars, add them all up, and subtract the initial cost. If the total is positive, the investment earns more than your required rate - the positive number is the NPV, the extra dollar value created above the minimum return you demanded.',
@@ -7414,7 +7414,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     pitfalls: 'NPV is only as reliable as its two inputs: the discount rate and the cash flow forecasts. Small changes in the discount rate can flip NPV from positive to negative on long-duration projects. Cash flow forecasts beyond 3-5 years are often highly speculative. Most critically, terminal value - the assumed value at the end of the explicit forecast period - typically accounts for 60-80% of total NPV in DCF models, making it the single most important and most uncertain input. Always stress-test terminal value assumptions separately.',
     faqs: [
       { q: 'What is the difference between NPV and IRR?', a: 'NPV is an absolute dollar figure showing how much value a project creates at a chosen discount rate. IRR is the specific discount rate at which NPV = 0 - a percentage. Both are DCF methods and generally agree on accept/reject decisions. They can diverge when ranking competing projects of different scale or duration: NPV is academically preferred because it measures real dollar value added and is additive across a portfolio.' },
-      { q: 'What discount rate should I use for NPV?', a: 'For corporate projects, the standard choice is the company\'s Weighted Average Cost of Capital (WACC) - the blended required return across debt and equity. For personal investments, use your required return or opportunity cost (e.g., the return you could earn in an index fund at similar risk). For public sector projects, governments often use a social discount rate of 3-8%. The discount rate is the single most debated input in NPV analysis.' },
+      { q: 'What discount rate should I use for NPV?', a: 'For corporate projects, the standard choice is the company\'s <a href="/glossary/wacc">Weighted Average Cost of Capital (WACC)</a> - the blended required return across debt and equity. For personal investments, use your required return or opportunity cost (e.g., the return you could earn in an index fund at similar risk). For public sector projects, governments often use a social discount rate of 3-8%. The discount rate is the single most debated input in NPV analysis.' },
       { q: 'Can NPV be negative and the investment still be worthwhile?', a: 'At a given discount rate, a negative NPV means the investment earns less than required and should be rejected. However, changing the discount rate can change the sign of NPV. If your actual cost of capital is lower than your initial assumption, the project may actually be positive-NPV. This is why IRR is useful alongside NPV: IRR tells you exactly what return the project earns, which you then compare to your actual cost of capital.' },
     ],
     quiz: {
@@ -7457,7 +7457,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'moic': {
     definition: [
       'Multiple on Invested Capital (MOIC) - also called Money-on-Money Multiple (MoM) or investment multiple - measures the total value returned by an investment relative to the total capital invested, expressed as a simple multiple. A 3.0x MOIC means every dollar invested returned three dollars in total (the original dollar plus two dollars of gain). MOIC is the primary return metric in private equity, venture capital, and real estate private markets.',
-      'MOIC is deliberately simple: it ignores time. A 3.0x MOIC realised in three years and the same 3.0x realised over ten years are reported identically as "3.0x" - despite representing dramatically different annualised returns (roughly 44% vs 12% IRR respectively). This is why MOIC and IRR are always presented together in private markets: MOIC shows how much capital was returned; IRR shows how quickly. Neither metric alone tells the full story.',
+      'MOIC is deliberately simple: it ignores time. A 3.0x MOIC realised in three years and the same 3.0x realised over ten years are reported identically as "3.0x" - despite representing dramatically different annualised returns (roughly 44% vs 12% <a href="/glossary/irr">IRR</a> respectively). This is why MOIC and IRR are always presented together in private markets: MOIC shows how much capital was returned; IRR shows how quickly. Neither metric alone tells the full story.',
       'MOIC is calculated as Total Value Received divided by Total Capital Invested. Total value includes all distributions (dividends, proceeds from partial sales, loan repayments) plus any residual unrealised value (the current estimated value of unsold assets). Capital invested is the sum of all capital drawdowns - the actual cash committed to the investment. On a fund level, MOIC is calculated across the entire portfolio.',
     ],
     keyTakeaways: [
@@ -7528,8 +7528,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'interest-expense': {
     definition: [
-      'Interest expense is the cost a company pays to lenders and bondholders for the use of borrowed capital. It accrues based on outstanding debt balances and the applicable interest rate. On the income statement it sits between EBIT (Earnings Before Interest and Tax) and EBT (Earnings Before Tax) - the only line that separates the two metrics.',
-      'Interest expense is the mechanism by which financial leverage affects reported earnings. A business with $2M EBIT will report very different EBT depending on whether it is debt-free ($2M EBT) or carrying $20M of debt at 8% ($400K interest expense, $1.6M EBT). Higher debt loads compress EBT and amplify the volatility of Net Income across the business cycle.',
+      'Interest expense is the cost a company pays to lenders and bondholders for the use of borrowed capital. It accrues based on outstanding debt balances and the applicable interest rate. On the income statement it sits between <a href="/glossary/ebit">EBIT</a> (Earnings Before Interest and Tax) and <a href="/glossary/ebt">EBT</a> (Earnings Before Tax) - the only line that separates the two metrics.',
+      'Interest expense is the mechanism by which financial leverage affects reported earnings. A business with $2M EBIT will report very different EBT depending on whether it is debt-free ($2M EBT) or carrying $20M of debt at 8% ($400K interest expense, $1.6M EBT). Higher debt loads compress EBT and amplify the volatility of <a href="/glossary/net-income">Net Income</a> across the business cycle.',
       'Interest expense should not be confused with interest paid. Under accrual accounting, interest expense is recognised as it accrues - regardless of when cash changes hands. A semi-annual coupon bond records monthly interest accruals even though the cash payment occurs twice a year. This timing difference between interest expense and cash interest paid can matter in cash flow analysis.',
     ],
     keyTakeaways: [
@@ -7539,7 +7539,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Interest expense differs from interest paid when accrual timing and cash payment timing do not align - relevant in bond analysis and cash flow reconciliation.',
       'Capitalised interest on construction projects is excluded from the income statement and folded into asset cost - this flatters EBIT and requires a check of the notes for a complete picture.',
     ],
-    fastFact: 'S&P 500 companies paid a combined $330 billion in net interest expense in 2023, up from $188 billion in 2021, reflecting the impact of rising rates on corporate borrowing costs (S&P Global, 2024).',
+    fastFact: 'S&P 500 companies paid a combined $330 billion in net interest expense in 2023, up from $188 billion in 2021, reflecting the impact of rising rates on corporate borrowing costs (<a href="https://www.spglobal.com/" target="_blank" rel="noopener noreferrer">S&P Global, 2024</a>).',
     beginnerExplain: ['Imagine you borrow $10,000 from a bank to buy a car at a 6% annual interest rate. You owe $600 in interest for the year - that\'s your interest expense. For a company it works the same way: every loan, bond, or credit line has an interest rate, and the annual cost of those borrowings shows up on the income statement as interest expense. It comes out of profits before the tax bill is calculated.'],
     whenToUse: 'Focus on interest expense when comparing two companies that look similar at the EBIT level but diverge at EBT or Net Income. The difference is often debt. Track the interest coverage ratio (EBIT / Interest Expense) as the key stress indicator: above 3.0x is comfortable, below 2.0x is a warning, below 1.0x means the company cannot cover interest from operating profit alone.',
     examples: {
@@ -7607,7 +7607,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Extra principal payments made in Years 1-5 save far more total interest than the same payment in Year 20, because they reduce the balance on which interest compounds for the entire remaining term.',
       'For a fixed-rate loan, extra payments shorten the term without changing the monthly payment amount - the loan simply ends earlier.',
     ],
-    fastFact: 'A borrower with a $400,000, 30-year fixed-rate mortgage at 7% will pay approximately $558,000 in total interest over the life of the loan - 1.4 times the original principal (Federal Reserve Bank of St. Louis, 2024).',
+    fastFact: 'A borrower with a $400,000, 30-year fixed-rate mortgage at 7% will pay approximately $558,000 in total interest over the life of the loan - 1.4 times the original principal (<a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer">Federal Reserve Bank of St. Louis, 2024</a>).',
     beginnerExplain: ['Think of P&I like a restaurant tab that charges a daily fee for staying open. The tab itself is the principal - what you originally owe. The daily fee is interest - the cost of leaving the balance unpaid. Each payment covers that period\'s fee first, then whatever is left chips away at the tab. In Month 1 the tab is at its maximum, so the fee is at its maximum and very little of your payment actually reduces the debt. As months pass and the tab shrinks, the fee shrinks too, and more of each payment goes toward clearing the balance. The payment amount never changes - only the fee-to-balance split shifts, slowly at first, then faster as the balance falls.'],
     whenToUse: 'Analyse the P&I split when evaluating whether to choose a shorter loan term, make extra principal payments, or refinance. The amortisation schedule reveals how much equity is actually building in the early years - often far less than the total payment suggests. Use a 15-year vs 30-year comparison to quantify the interest saving against the higher monthly payment. Extra payments made in Years 1-5 reduce total interest significantly more than the same payment made in Year 20, because they lower the balance on which interest will compound for the remaining term.',
     examples: {
@@ -7665,7 +7665,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'flsa-duties-test': {
     definition: [
-      'The FLSA Duties Test is the second of two requirements a salaried employee must meet before an employer can legally withhold overtime pay. The first requirement is the salary test: the employee must earn at least $684 per week ($35,568 per year) on a guaranteed salary or fee basis, meaning their pay cannot be docked for variations in the quality or quantity of work. The second requirement - the duties test - examines whether the employee\'s actual job responsibilities fall within one of five recognized white-collar exemption categories. Both tests must be satisfied. An employee earning $2,000 per week who fails the duties test remains entitled to FLSA overtime.',
+      'The FLSA Duties Test is the second of two requirements a salaried employee must meet before an employer can legally withhold <a href="/glossary/overtime-pay">overtime pay</a>. The first requirement is the salary test: the employee must earn at least $684 per week ($35,568 per year) on a guaranteed salary or fee basis, meaning their pay cannot be docked for variations in the quality or quantity of work. The second requirement - the duties test - examines whether the employee\'s actual job responsibilities fall within one of five recognized white-collar exemption categories. Both tests must be satisfied. An employee earning $2,000 per week who fails the duties test remains entitled to FLSA overtime.',
       'The five white-collar exemptions cover: Executive (managing the enterprise or a recognized department, directing at least two full-time equivalent subordinates, and holding real authority to hire or fire); Administrative (primary duty of non-manual work directly related to management or general business operations, combined with the exercise of discretion and independent judgment on matters of significance); Learned or Creative Professional (work requiring advanced knowledge customarily acquired through prolonged specialized study, such as medicine, law, accounting, or engineering - or work requiring invention and originality in a recognized artistic field); Outside Sales (making sales or obtaining orders while customarily and regularly working away from the employer\'s place of business - this exemption has no salary threshold); and Computer Employee (high-level systems analysis, software design, programming, or testing work, qualifying either on a salary basis at $684/week or at an hourly rate of at least $27.63).',
       'The "primary duty" standard governs which tasks count toward exemption. Under 29 CFR 541.700, primary duty means the principal, main, major, or most important duty the employee performs - not necessarily the one that consumes the most hours. A store manager who spends 70% of their shift stocking shelves alongside staff can still have a primary duty of management if that management function is what drives the department\'s operation. This is the "concurrent duties" doctrine, and it is why a time-and-motion study alone does not determine exempt status.',
       'The Highly Compensated Employee (HCE) shortcut applies to employees earning at least $107,432 per year in total annual compensation (with at least $684/week paid on salary or fee basis). HCE employees only need to "customarily and regularly" perform at least one executive, administrative, or professional duty - a significantly lighter standard than the full duties test. The HCE threshold is indexed and reviewed periodically by the Department of Labor.',
@@ -7677,7 +7677,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Employees earning at least $107,432 annually qualify for the Highly Compensated Employee shortcut, requiring only one qualifying duty rather than the full duties test.',
       'Misclassification exposes employers to up to 2 years of back overtime (3 years if willful) plus liquidated damages - often equal to the unpaid overtime amount.',
     ],
-    fastFact: 'The US Department of Labor recovered $274 million in back wages for 163,000 workers through wage and hour investigations in fiscal year 2023, with exempt status misclassification among the leading violations (US DOL Wage and Hour Division, 2023).',
+    fastFact: 'The US Department of Labor recovered $274 million in back wages for 163,000 workers through wage and hour investigations in fiscal year 2023, with exempt status misclassification among the leading violations (<a href="https://www.dol.gov/agencies/whd" target="_blank" rel="noopener noreferrer">US DOL Wage and Hour Division, 2023</a>).',
     beginnerExplain: ['Think of the duties test as a two-lock system. Your employer claims you do not need overtime pay because you are a salaried employee. To legally make that claim, they must open two locks: first, your salary must be at least $684 per week on a guaranteed basis (the salary lock). Second, your actual day-to-day work - not your job title, but what you genuinely do - must match one of five government-defined categories (the duties lock). An employee titled "Manager" who never manages anyone fails the duties lock. An employee titled "Associate" who genuinely runs a team, approves hires, and sets department priorities may pass it. If either lock fails, overtime applies regardless of what the business card says.'],
     whenToUse: 'Use the duties test framework whenever a salaried employee regularly works more than 40 hours per week without receiving overtime pay. If you are an employee, check your own classification: does your current salary clear $684/week on a guaranteed basis, and do your actual responsibilities genuinely match one of the five exemption categories? Employers use the test when structuring new roles, reclassifying existing ones, or responding to a DOL audit. HR professionals and employment attorneys use it when reviewing misclassification risk across a workforce - particularly in industries such as retail, banking, insurance, and professional services where the administrative exemption is frequently over-applied.',
     examples: {
@@ -7752,8 +7752,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'valuation-multiple': {
     definition: [
-      'A valuation multiple is a ratio that expresses the price of a business as a multiple of a financial metric - most commonly EBITDA, revenue, earnings, or cash flow. The metric chosen depends on the nature of the business: EBITDA multiples suit profitable, mature companies where D&A is large; revenue multiples are used for high-growth, pre-profit businesses where no earnings yet exist to divide by.',
-      'Multiples fall into two families based on their numerator. Enterprise Value multiples (EV/EBITDA, EV/Revenue, EV/EBIT, EV/FCF) use total business value including debt and cash. Equity multiples (P/E, Price/Book, Price/FCF-to-equity) use only market capitalisation. The cardinal rule: always match numerator to denominator. EV against EBITDA (which belongs to all capital providers), market cap against net income (which belongs only to shareholders). Mixing the two - for example, dividing EV by Net Income - produces a meaningless ratio and is one of the most common errors in valuation practice.',
+      'A valuation multiple is a ratio that expresses the price of a business as a multiple of a financial metric - most commonly <a href="/glossary/ebitda">EBITDA</a>, revenue, earnings, or cash flow. The metric chosen depends on the nature of the business: EBITDA multiples suit profitable, mature companies where D&A is large; revenue multiples are used for high-growth, pre-profit businesses where no earnings yet exist to divide by.',
+      'Multiples fall into two families based on their numerator. Enterprise Value multiples (<a href="/glossary/ev-ebitda">EV/EBITDA</a>, EV/Revenue, EV/EBIT, EV/FCF) use total business value including debt and cash. Equity multiples (<a href="/glossary/pe-ratio">P/E</a>, Price/Book, Price/FCF-to-equity) use only market capitalisation. The cardinal rule: always match numerator to denominator. EV against EBITDA (which belongs to all capital providers), market cap against net income (which belongs only to shareholders). Mixing the two - for example, dividing EV by Net Income - produces a meaningless ratio and is one of the most common errors in valuation practice.',
       'Because multiples compress a complex business into a single number, they are most useful for relative valuation: screening whether one company appears cheap or expensive compared with peers. A 10x EV/EBITDA tells you nothing in isolation; it only becomes meaningful when you know the industry median is 8x (implying a premium) or 14x (implying a discount). Multiples are also highly sensitive to the interest rate environment - low rates inflate multiples, high rates compress them - so always anchor comparisons to a consistent time period.',
     ],
     keyTakeaways: [
@@ -7763,7 +7763,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Cross-sector multiple comparisons are meaningless - a software company at 20x EBITDA and a retailer at 6x are not one overvalued and one cheap; they are structurally different businesses with different growth and margin profiles.',
       'Private company valuations typically apply a 15-30% discount to public peer multiples to account for illiquidity and investor concentration risk.',
     ],
-    fastFact: 'The median S&P 500 forward P/E multiple compressed from approximately 22x in early 2021 to 16x in mid-2022 as the Federal Reserve raised rates from near zero to above 4%, illustrating the direct inverse relationship between rates and multiples (S&P Global, 2023).',
+    fastFact: 'The median S&P 500 forward P/E multiple compressed from approximately 22x in early 2021 to 16x in mid-2022 as the Federal Reserve raised rates from near zero to above 4%, illustrating the direct inverse relationship between rates and multiples (<a href="https://www.spglobal.com/" target="_blank" rel="noopener noreferrer">S&P Global, 2023</a>).',
     beginnerExplain: ['Imagine your local bakery earns $50,000 profit a year. If a buyer offers $500,000 to purchase it, they\'re paying 10 times the annual profit - a "10x multiple." If a similar bakery sold last year for $700,000, that one went at 14x. Investors use multiples exactly like this: they level the playing field so you can compare whether one business is priced higher or lower than another relative to what it earns, regardless of the absolute size.'],
     whenToUse: 'Use multiples for quick comparable screening - to flag whether a company looks expensive or cheap versus peers - before doing deeper discounted cash flow analysis. Always compare companies in the same industry and at a similar stage of growth. Use EV multiples (EV/EBITDA, EV/Revenue) when the companies you are comparing have different capital structures; use equity multiples (P/E, P/Book) when you are specifically analysing returns to shareholders.',
     examples: {
@@ -7837,7 +7837,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of metric as "counting in tens at every level." If you know that 1 meter = 100 centimeters and 1 kilogram = 1,000 grams, you can rescale any measurement by moving a decimal point - no memorizing that 5,280 feet make a mile or 16 ounces make a pound.',
       'The same prefix works identically for every base unit: kilo always means 1,000 (kilometer, kilogram, kilojoule), centi always means 1/100 (centimeter, centiliter), milli always means 1/1,000 (millimeter, milligram, millisecond). Learn the prefixes once and they apply everywhere.',
     ],
-    whenToUse: 'Use metric when communicating across borders, performing scientific calculations, or working in medicine, engineering, or manufacturing. If you receive measurements in imperial and need to do arithmetic or compare values, convert to metric first. The only reason to stay in imperial is when your specific audience expects those units.',
+    whenToUse: 'Use metric when communicating across borders, performing scientific calculations, or working in medicine, engineering, or manufacturing. If you receive measurements in <a href="/glossary/imperial-system">imperial</a> and need to do arithmetic or compare values, convert to metric first. The only reason to stay in imperial is when your specific audience expects those units.',
     examples: {
       headers: ['Prefix', 'Symbol', 'Factor', 'Example'],
       rows: [
@@ -8137,7 +8137,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Simple average gives equal influence to every value regardless of group size; when group sizes differ, this always produces a biased result that over-weights smaller groups.',
       'Weights must all use the same unit - mixing people with hours, or marks with credit hours, produces a meaningless result.',
       'When all groups have equal size, simple average and weighted average give identical results - equal weights cancel out in the formula.',
-      'In WACC, the cost of each capital source is weighted by its share of total capital structure; the resulting blended rate is a weighted average of debt and equity costs.',
+      'In <a href="/glossary/wacc">WACC</a>, the cost of each capital source is weighted by its share of total capital structure; the resulting blended rate is a weighted average of debt and equity costs.',
     ],
     beginnerExplain: [
       'Think of two test scores: you scored 90% on a 10-question quiz and 70% on a 100-question exam. Simple average: (90 + 70) / 2 = 80%. But the exam had ten times as many questions, so your overall performance is much closer to 70%.',
@@ -8211,9 +8211,9 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The cost of equity must be estimated - typically via CAPM - and is always higher than the cost of debt because equity holders bear more risk with a junior claim in liquidation.',
       'A 200-300 basis point error in WACC, from a flawed equity risk premium or beta assumption, can shift a DCF valuation by 20-40% on a 10-year model.',
       'Weights must use current market values, not book values - using book values understates the equity weight when equity trades above book, producing a misleadingly low WACC.',
-      'ROCE exceeding WACC means the business creates economic value; ROCE below WACC means it destroys value even with positive accounting profits.',
+      '<a href="/glossary/roce">ROCE</a> exceeding WACC means the business creates economic value; ROCE below WACC means it destroys value even with positive accounting profits.',
     ],
-    fastFact: 'The average WACC for S&P 500 companies rose from approximately 7.5% in early 2021 to above 10% by late 2022 as the Federal Reserve raised the fed funds rate from near zero to 4.25-4.5% (Aswath Damodaran, NYU Stern, 2023).',
+    fastFact: 'The average WACC for S&P 500 companies rose from approximately 7.5% in early 2021 to above 10% by late 2022 as the Federal Reserve raised the fed funds rate from near zero to 4.25-4.5% (<a href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener noreferrer">Aswath Damodaran, NYU Stern, 2023</a>).',
     beginnerExplain: [
       'Imagine you borrow $6,000 from a bank at 6% interest and take $4,000 from an investor who wants 10% returns, to fund a $10,000 food stall. The bank\'s effective cost is 4.5% after tax savings (6% x 75% if you\'re in a 25% tax bracket). Your blended funding cost is: (60% x 4.5%) + (40% x 10%) = 2.7% + 4.0% = 6.7%. That 6.7% is your WACC - the minimum your food stall must earn on its $10,000 to keep both the bank and the investor satisfied. Earn more than 6.7% and you create value; earn less and you are destroying it.',
     ],
@@ -8273,7 +8273,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'The GCD (Greatest Common Divisor) of two positive integers is the largest integer that divides both numbers exactly, leaving no remainder. It is also called the Greatest Common Factor (GCF) or Highest Common Factor (HCF). GCD(12, 8) = 4 because 4 divides both 12 and 8 perfectly, and no integer larger than 4 does the same.',
       'The most efficient method for finding the GCD is the Euclidean algorithm: divide the larger number by the smaller, take the remainder, and repeat until the remainder is zero. The last non-zero remainder is the GCD. Example: GCD(18, 24) - divide 24 by 18, remainder 6. Divide 18 by 6, remainder 0. GCD = 6.',
-      'In fraction arithmetic, the GCD is used to simplify (reduce) a fraction to its lowest terms. Dividing both numerator and denominator by their GCD produces an equivalent fraction where the two parts share no common factor other than 1.',
+      'In <a href="/glossary/fraction">fraction</a> arithmetic, the GCD is used to simplify (reduce) a fraction to its lowest terms. Dividing both <a href="/glossary/numerator">numerator</a> and <a href="/glossary/denominator">denominator</a> by their GCD produces an equivalent fraction where the two parts share no common factor other than 1.',
     ],
     keyTakeaways: [
       'The GCD is the largest integer that divides both numbers exactly with no remainder - also called the GCF or HCF.',
@@ -8337,7 +8337,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'The LCD (Lowest Common Denominator) is the smallest positive integer that is evenly divisible by both denominators in a pair of fractions. It equals the LCM of the two denominators. For the fractions 3/4 and 1/6, LCD(4, 6) = LCM(4, 6) = 12.',
       'The LCD is the essential step in adding or subtracting fractions with different denominators. Converting both fractions to the LCD makes their denominators identical, meaning each fraction counts the same-sized parts - so numerators can be added or subtracted directly.',
-      'Computing the LCD: LCD(b, d) = (b × d) ÷ GCD(b, d). For denominators 4 and 6: GCD(4, 6) = 2, so LCD = (4 × 6) ÷ 2 = 12. When denominators are coprime (GCD = 1), the LCD equals their product.',
+      'Computing the LCD: LCD(b, d) = (b × d) ÷ <a href="/glossary/gcd">GCD</a>(b, d). For denominators 4 and 6: GCD(4, 6) = 2, so LCD = (4 × 6) ÷ 2 = 12. When denominators are coprime (GCD = 1), the LCD equals their product.',
     ],
     keyTakeaways: [
       'The LCD equals the LCM of the two denominators and is the smallest shared denominator that allows fraction addition or subtraction without oversizing.',
@@ -8467,7 +8467,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'A 400-year Gregorian cycle contains exactly 97 leap years and 146,097 days; the remaining error is about 26 seconds per year.',
       'Any date range spanning February 29 is exactly 1 day longer in a leap year; ranges entirely before March 1 or after February are unaffected.',
     ],
-    fastFact: 'People born on February 29 - about 1 in 1,461 births - celebrate their actual calendar birthday only once every 4 years, with an estimated 5 million "leaplings" alive worldwide (The Honor Society of Leap Year Day Babies, 2024).',
+    fastFact: 'People born on February 29 - about 1 in 1,461 births - celebrate their actual calendar birthday only once every 4 years, with an estimated 5 million "leaplings" alive worldwide (<a href="https://www.leapyearday.com/" target="_blank" rel="noopener noreferrer">The Honor Society of Leap Year Day Babies, 2024</a>).',
     beginnerExplain: [
       'Think of it like this: Earth takes about 365 and a quarter days to orbit the Sun, but the calendar only has whole days. So we count 365 days per year and bank the leftover quarter-day. After four years, we\'ve saved up four quarters - one full day. We spend that saved day on February 29.',
       'Without this correction, the calendar would drift. Midsummer holidays would slowly slide into autumn over centuries, and the seasons would no longer line up with the months people expect. The three-part Gregorian rule (divisible by 4, except centuries, except centuries divisible by 400) fine-tunes the correction so the drift is down to 26 seconds per year instead of 11 minutes.',
@@ -8531,7 +8531,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'geriatric-bmi': {
     definition: [
-      'Geriatric BMI refers to the interpretation of Body Mass Index using age-specific thresholds for adults aged 65 and over. The standard WHO BMI cutoffs (Underweight below 18.5, Normal 18.5-24.9, Overweight 25-29.9) were developed from population studies that include all adults and do not reflect how the relationship between BMI and health risk shifts with age. Applying standard thresholds to older adults can give a misleading picture in both directions.',
+      'Geriatric BMI refers to the interpretation of <a href="/glossary/bmi">Body Mass Index</a> using age-specific thresholds for adults aged 65 and over. The standard WHO BMI cutoffs (Underweight below 18.5, Normal 18.5-24.9, Overweight 25-29.9) were developed from population studies that include all adults and do not reflect how the relationship between BMI and health risk shifts with age. Applying standard thresholds to older adults can give a misleading picture in both directions.',
       'Most geriatric and clinical nutrition guidelines - including those from ESPEN (European Society for Clinical Nutrition and Metabolism) - recommend an optimal BMI range of 23-27.5 for adults 65 and over. Below 23, and especially below 22, is associated with frailty risk, malnutrition, immune suppression, falls, and higher all-cause mortality. The lower bound is higher than in younger adults because low body weight in older age almost always signals muscle loss, poor nutrition, or chronic disease - not metabolic health.',
       'The upper bound of 27.5 reflects a finding sometimes called the "obesity paradox": large meta-analyses consistently show that older adults with BMI 25-30 have equal or lower all-cause mortality compared to those in the standard normal range. The most widely accepted explanation is that a moderate weight reserve provides energy and protein buffers during acute illness, hospitalization, or periods of reduced appetite - events that are far more common in older adults than in younger populations.',
     ],
@@ -8539,10 +8539,10 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Most geriatric guidelines recommend a BMI of 23-27.5 as the optimal range for adults 65 and over - higher than the standard adult normal range of 18.5-24.9.',
       'ESPEN defines a BMI below 22 as a malnutrition risk factor specifically for adults over 70; the standard underweight cutoff of 18.5 dramatically understates this risk in older patients.',
       'The "obesity paradox" in older adults shows BMI 25-30 carries equal or lower all-cause mortality compared to the standard normal range, likely due to energy and protein reserves during illness.',
-      'Sarcopenia can produce a normal-appearing BMI while body composition deteriorates - muscle is replaced by fat without changing total weight.',
-      'Waist circumference above 88 cm (women) or 102 cm (men) is a complementary risk marker that BMI alone cannot detect.',
+      '<a href="/glossary/sarcopenia">Sarcopenia</a> can produce a normal-appearing BMI while body composition deteriorates - muscle is replaced by fat without changing total weight.',
+      '<a href="/glossary/waist-circumference">Waist circumference</a> above 88 cm (women) or 102 cm (men) is a complementary risk marker that BMI alone cannot detect.',
     ],
-    fastFact: 'A meta-analysis of 1.3 million older adults found BMI 27.5 was associated with the lowest all-cause mortality risk in adults aged 65 and over, compared to BMI 24-25 in younger adults (Winter et al., British Journal of Nutrition, 2014).',
+    fastFact: 'A meta-analysis of 1.3 million older adults found BMI 27.5 was associated with the lowest all-cause mortality risk in adults aged 65 and over, compared to BMI 24-25 in younger adults (<a href="https://pubmed.ncbi.nlm.nih.gov/24552752/" target="_blank" rel="noopener noreferrer">Winter et al., British Journal of Nutrition, 2014</a>).',
     beginnerExplain: [
       'Imagine two people with exactly the same BMI of 19 - one is 28 years old, the other is 76. For the 28-year-old, BMI 19 is lean but healthy. For the 76-year-old, it is a warning sign: too little body reserve to recover well from surgery, a serious infection, or a few weeks of reduced appetite.',
       'Standard BMI thresholds were designed with younger adults in mind. Geriatric BMI guidelines shift the safe minimum upward to 23 because the danger zone at age 70+ is being too lean, not too heavy. A 71-year-old at BMI 26 is not overweight by geriatric standards - they are sitting in the optimal range with a reasonable reserve for the unexpected.',
@@ -8609,7 +8609,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   },
   'fetal-age': {
     definition: [
-      'Fetal age - also called embryonic age, fertilization age, or conceptional age - is the age of an embryo or fetus counted from the date of fertilization. It is approximately two weeks less than gestational age, because gestational counting starts at the last menstrual period, roughly two weeks before ovulation and conception occur.',
+      'Fetal age - also called embryonic age, fertilization age, or conceptional age - is the age of an embryo or fetus counted from the date of fertilization. It is approximately two weeks less than <a href="/glossary/gestational-age">gestational age</a>, because gestational counting starts at the last menstrual period, roughly two weeks before ovulation and conception occur.',
       'At term (week 40 gestational age), a baby is approximately 38 weeks fetal age. Fetal age is the measure used in embryology and developmental biology - when a textbook says "the heart begins beating at week 4," it typically means week 4 of fetal age (week 6 of gestational age). Understanding which system a source uses prevents misinterpreting developmental milestones by two full weeks.',
     ],
     keyTakeaways: [
@@ -8678,7 +8678,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     beginnerExplain: [
       'Imagine a race where the clock starts two minutes before the runners leave the starting line. The runners are not actually moving for those first two minutes, but the official race time includes them anyway. Gestational age works the same way - the pregnancy "clock" starts at your last period, not when conception happened. So when your doctor says you are 10 weeks pregnant, the baby has only existed for about 8 weeks.',
     ],
-    whenToUse: 'Gestational age is the number your obstetrician, midwife, and every pregnancy app uses for scheduling screenings and interpreting growth measurements. Use it when reading ultrasound reports, scheduling the anatomy scan (weeks 18-22), understanding test windows, and tracking fetal size milestones. The pregnancy calculator on this page calculates gestational age from whichever input you provide.',
+    whenToUse: 'Gestational age is the number your obstetrician, midwife, and every pregnancy app uses for scheduling screenings and interpreting growth measurements. Use it when reading ultrasound reports, scheduling the anatomy scan (weeks 18-22), understanding test windows, and tracking fetal size milestones. The <a href="/health/pregnancy-calculator">pregnancy calculator</a> on this page calculates gestational age from whichever input you provide.',
     examples: {
       headers: ['Gestational age', 'Approximate fetal age', 'Clinical milestone'],
       rows: [
@@ -8690,7 +8690,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
         ['40 weeks', '38 weeks', 'Estimated due date'],
       ],
     },
-    pitfalls: 'Do not confuse gestational age with fetal age (also called embryonic age or fertilization age). Gestational age is always about 2 weeks more than fetal age. When a pregnancy website says "your baby at week 8," check whether it means gestational week 8 (fetal age ~6 weeks, embryo about the size of a raspberry) or fetal week 8 (gestational age ~10 weeks, about the size of a kumquat). The difference is a full trimester of development on some consumer apps.',
+    pitfalls: 'Do not confuse gestational age with <a href="/glossary/fetal-age">fetal age</a> (also called embryonic age or fertilization age). Gestational age is always about 2 weeks more than fetal age. When a pregnancy website says "your baby at week 8," check whether it means gestational week 8 (fetal age ~6 weeks, embryo about the size of a raspberry) or fetal week 8 (gestational age ~10 weeks, about the size of a kumquat). The difference is a full trimester of development on some consumer apps.',
     faqs: [
       { q: 'Why does gestational age start at the last period and not conception?', a: 'Most people know when their last period started, but few know the exact date of conception. The LMP date is a reliable, observable event that can be recorded consistently. Counting from the LMP also means all providers use the same starting point, keeping screening timelines and viability thresholds standardized across all pregnancies worldwide.' },
       { q: 'Can gestational age be wrong if my cycles are irregular?', a: 'Yes. LMP-based gestational age assumes ovulation on day 14 of a 28-day cycle. If you have longer cycles (e.g., 35 days), ovulation happens around day 21, so LMP dating overestimates gestational age by about a week. A first-trimester ultrasound corrects for this by measuring the embryo directly, and ACOG recommends adjusting the due date if ultrasound differs by more than 7 days.' },
@@ -8723,7 +8723,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'gestational-weight-gain': {
     definition: [
       'Gestational weight gain (GWG) is the total weight gained between conception and delivery. It is not simply fat - it includes the weight of the fetus (~3.3 kg at term), placenta (~0.7 kg), amniotic fluid (~0.8 kg), expanded blood volume (~1.5 kg), uterine and breast tissue growth (~1.4 kg combined), extracellular fluid (~1.5 kg), and maternal fat stores (~3-4 kg built as an energy buffer for breastfeeding.',
-      'The Institute of Medicine (IOM) published evidence-based GWG guidelines in 2009, updated from the 1990 version to reflect modern obesity prevalence. These guidelines set total gain targets and per-week rates by pre-pregnancy BMI category, and are endorsed by ACOG, the CDC, and most obstetric bodies worldwide.',
+      'The Institute of Medicine (IOM) published evidence-based GWG guidelines in 2009, updated from the 1990 version to reflect modern obesity prevalence. These guidelines set total gain targets and per-week rates by pre-pregnancy <a href="/glossary/bmi">BMI</a> category, and are endorsed by ACOG, the CDC, and most obstetric bodies worldwide.',
       'GWG outside the recommended range - either too much or too little - is associated with distinct adverse outcomes. Excessive GWG (which affects approximately 47% of US pregnant women per CDC data) is the more common problem and is linked to macrosomia, C-section delivery, and long-term postpartum weight retention. Insufficient GWG is linked to preterm birth and small-for-gestational-age infants.',
     ],
     keyTakeaways: [
@@ -8733,12 +8733,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The per-week rate applies from the second trimester; first-trimester gain of just 0.5-2 kg total is normal and does not need to be compensated in later trimesters.',
       'Excessive GWG is linked to macrosomia (birth weight above 4 kg), C-section delivery, and long-term postpartum weight retention.',
     ],
-    fastFact: 'CDC data show approximately 47% of US pregnant women gain more weight than the IOM recommends, with rates highest among women who began pregnancy with overweight or obesity (Centers for Disease Control and Prevention, 2022).',
+    fastFact: 'CDC data show approximately 47% of US pregnant women gain more weight than the IOM recommends, with rates highest among women who began pregnancy with overweight or obesity (<a href="https://www.cdc.gov/pregnancy/index.html" target="_blank" rel="noopener noreferrer">Centers for Disease Control and Prevention, 2022</a>).',
     beginnerExplain: [
       'Think of GWG targets like a recipe that accounts for your starting pantry. The baby needs roughly the same "ingredients" (nutrients, energy, space to grow) regardless of the mother\'s starting weight. If your pantry is already well-stocked - meaning you have more stored energy from a higher pre-pregnancy BMI - the recipe calls for fewer new ingredients from the store.',
       'A woman with obesity (BMI 32) has a GWG target of 5-9 kg, not because she should restrict food, but because her body can supply more from existing reserves. A woman who is underweight (BMI 17) has a target of 12.5-18 kg because she needs to build those reserves from scratch. The baby\'s needs are nearly identical in both cases - only the starting balance differs.',
     ],
-    whenToUse: 'Calculate your pre-pregnancy BMI first using the BMI Calculator for Pregnant Women, then match your BMI category to the IOM table to find your total gain range. The per-week rate applies from the second trimester onward - first trimester gain is typically 0.5-2 kg total and does not follow a fixed weekly rate. Use GWG tracking at prenatal appointments to check whether cumulative gain is on pace, above, or below range.',
+    whenToUse: 'Calculate your pre-pregnancy BMI first using the <a href="/health/bmi-calculator/pregnancy">BMI Calculator for Pregnant Women</a>, then match your BMI category to the IOM table to find your total gain range. The per-week rate applies from the second trimester onward - first trimester gain is typically 0.5-2 kg total and does not follow a fixed weekly rate. Use GWG tracking at prenatal appointments to check whether cumulative gain is on pace, above, or below range.',
     examples: {
       headers: ['Pre-pregnancy BMI', 'Category', 'Total gain', 'Per week (2nd + 3rd trimester)'],
       rows: [
@@ -8802,8 +8802,8 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'inflation': {
     definition: [
-      'Inflation is the rate at which the general level of prices for goods and services rises over time, reducing the purchasing power of money. It is measured using a price index - most commonly the Consumer Price Index (CPI) - which tracks the cost of a fixed basket of typical household purchases month by month.',
-      'Central banks in most developed economies target roughly 2% annual inflation. Mild inflation is considered healthy because it encourages spending (items cost more later, so buy now) and allows businesses to adjust wages and prices gradually. Deflation - falling prices - is generally considered more dangerous because it triggers delayed purchases and debt deflation spirals.',
+      'Inflation is the rate at which the general level of prices for goods and services rises over time, reducing the <a href="/glossary/purchasing-power">purchasing power</a> of money. It is measured using a price index - most commonly the <a href="/glossary/consumer-price-index">Consumer Price Index (CPI)</a> - which tracks the cost of a fixed basket of typical household purchases month by month.',
+      'Central banks in most developed economies target roughly 2% annual inflation. Mild inflation is considered healthy because it encourages spending (items cost more later, so buy now) and allows businesses to adjust wages and prices gradually. <a href="/glossary/deflation">Deflation</a> - falling prices - is generally considered more dangerous because it triggers delayed purchases and debt deflation spirals.',
     ],
     keyTakeaways: [
       'Inflation is measured by tracking price changes in a fixed basket of typical household goods and services (CPI); a 3% annual rate halves purchasing power in roughly 24 years.',
@@ -8812,7 +8812,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Core inflation excludes food and energy to filter out volatile supply-shock effects; central banks focus on core inflation for policy decisions.',
       'A $100 bill from 1980 had the equivalent purchasing power of approximately $389 in 2025, reflecting the cumulative rise in the US CPI-U over that period.',
     ],
-    fastFact: 'US CPI-U inflation peaked at 9.1% in June 2022 - the highest reading since November 1981 - before declining to approximately 2.4% by the end of 2024 (US Bureau of Labor Statistics, 2024).',
+    fastFact: 'US CPI-U inflation peaked at 9.1% in June 2022 - the highest reading since November 1981 - before declining to approximately 2.4% by the end of 2024 (<a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics, 2024</a>).',
     beginnerExplain: ['Imagine a coffee costs $2 today. If inflation runs at 3% per year, that same coffee costs $2.06 next year, $2.25 in five years, and $4.85 in thirty years. Your dollar has not disappeared - but it buys less each year.', 'A 3% annual inflation rate halves the purchasing power of your money in about 24 years. This is why savings accounts that pay below the inflation rate are quietly losing real value.'],
     whenToUse: 'Use the inflation rate when comparing prices, wages, or values from different time periods. A salary of $50,000 in 1990 was worth far more in real terms than $50,000 in 2025 - adjusting for CPI gives the true comparison. Inflation data is also central to interest rate policy, bond pricing, pension planning, and any real vs. nominal return analysis.',
     examples: {
@@ -8862,7 +8862,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'consumer-price-index': {
     definition: [
       'The Consumer Price Index (CPI) is a statistical measure that tracks the average change over time in the prices paid by urban consumers for a representative basket of goods and services. The basket typically includes food, housing, clothing, transportation, healthcare, education, and recreation. National statistics agencies update prices monthly by surveying thousands of retail outlets and service providers.',
-      'CPI is expressed as an index number relative to a base period set at 100. The US BLS uses a 1982-84 average as the base for CPI-U; the UK ONS uses 2015=100 for CPIH; Eurostat uses 2015=100 for HICP. The choice of base year affects the magnitude of the numbers but not the inflation rate calculated between any two years.',
+      'CPI is expressed as an index number relative to a base period set at 100. The US BLS uses a 1982-84 average as the base for CPI-U; the UK ONS uses 2015=100 for CPIH; Eurostat uses 2015=100 for HICP. The choice of base year affects the magnitude of the numbers but not the <a href="/glossary/inflation">inflation</a> rate calculated between any two years.',
     ],
     keyTakeaways: [
       'CPI tracks the average price change in a fixed representative basket of goods and services; it is expressed as an index relative to a base period set at 100.',
@@ -8871,7 +8871,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The Federal Reserve targets PCE inflation (not CPI) at 2%; PCE typically runs 0.3-0.5 percentage points below CPI because it accounts for consumer substitution.',
       'CPI overestimates true inflation slightly because a fixed basket cannot capture substitution - when prices rise, consumers switch to cheaper alternatives.',
     ],
-    fastFact: 'The US CPI-U index reached 320.6 in August 2024 versus a base of 100 in 1982-84, meaning the same basket of consumer goods and services costs more than three times as much as it did 40 years ago (US Bureau of Labor Statistics, 2024).',
+    fastFact: 'The US CPI-U index reached 320.6 in August 2024 versus a base of 100 in 1982-84, meaning the same basket of consumer goods and services costs more than three times as much as it did 40 years ago (<a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics, 2024</a>).',
     beginnerExplain: ['Think of CPI as the price tag on a very specific shopping cart. Statisticians fill this cart with the same items every month - a loaf of bread, a gallon of petrol, one month of rent, a doctor visit, a pair of jeans. They track exactly how much that fixed cart costs.', 'When the cart costs 3% more than last year, CPI rose 3% and inflation was 3%. The cart does not change - only its price.'],
     whenToUse: 'Use CPI when converting a historical amount to present-day money (or vice versa). The formula is: Adjusted Value = Original x (CPI later / CPI earlier). CPI is also used to index tax brackets, Social Security benefits, rental contracts, wage agreements, and inflation-protected securities (TIPS). When comparing salaries or prices from different decades, always convert to real (CPI-adjusted) terms first.',
     examples: {
@@ -8918,7 +8918,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'purchasing-power': {
     definition: [
-      'Purchasing power is the quantity of goods and services that a unit of currency can buy at a given time. As prices rise through inflation, each unit of currency purchases less - its purchasing power falls. As prices fall through deflation, purchasing power rises. Central banks target stable, mild inflation specifically to maintain predictable purchasing power over time.',
+      'Purchasing power is the quantity of goods and services that a unit of currency can buy at a given time. As prices rise through <a href="/glossary/inflation">inflation</a>, each unit of currency purchases less - its purchasing power falls. As prices fall through <a href="/glossary/deflation">deflation</a>, purchasing power rises. Central banks target stable, mild inflation specifically to maintain predictable purchasing power over time.',
       'Purchasing power parity (PPP) extends this concept internationally: it compares the purchasing power of different currencies by measuring what the same basket of goods costs in each country. PPP exchange rates are used by the World Bank and IMF to compare living standards across countries more accurately than market exchange rates.',
     ],
     keyTakeaways: [
@@ -8928,7 +8928,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Purchasing power parity (PPP) adjusts international comparisons by measuring what the same basket of goods costs across countries rather than using market exchange rates.',
       'A real return = nominal return minus inflation rate; a 5% investment return with 3% inflation yields only 2% real purchasing power gain.',
     ],
-    fastFact: 'The US dollar lost approximately 97% of its purchasing power between 1913 and 2024, with $1 in 1913 equivalent to roughly $32 in purchasing power today (US Bureau of Labor Statistics CPI data, 2024).',
+    fastFact: 'The US dollar lost approximately 97% of its purchasing power between 1913 and 2024, with $1 in 1913 equivalent to roughly $32 in purchasing power today (<a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener noreferrer">US Bureau of Labor Statistics CPI data, 2024</a>).',
     beginnerExplain: ['Imagine $100 in 1990 and $100 today. Both are $100. But in 1990, $100 filled a grocery cart that would cost over $240 today. The $100 bill looks the same, but it has lost more than half its purchasing power over 35 years.', 'The inflation calculator on this site measures exactly this: it tells you that your 1990 $100 has only 42% of its original purchasing power left - or equivalently, that it takes $240 today to buy what $100 bought then.'],
     whenToUse: 'Use purchasing power analysis when comparing values across time (salary history, historical prices, pension adequacy) or across countries (international cost comparisons, PPP-adjusted GDP per capita). Purchasing power is the key concept behind real vs. nominal returns: a 5% investment return with 3% inflation yields only 2% real purchasing power gain. Any long-term financial plan must account for purchasing power erosion.',
     examples: {
@@ -8983,7 +8983,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     ],
     keyTakeaways: [
       'TCO includes acquisition, implementation, maintenance, training, integration, upgrades, and disposal - not just the purchase price.',
-      'Software maintenance alone typically accounts for 50-80% of total software TCO over a product\'s lifetime (Gartner, 2023).',
+      'Software maintenance alone typically accounts for 50-80% of total software TCO over a product\'s lifetime (<a href="https://www.gartner.com/" target="_blank" rel="noopener noreferrer">Gartner, 2023</a>).',
       'TCO is the correct comparison unit for build vs. buy decisions - comparing only initial build cost against first-year subscription cost is a common and costly mistake.',
       'A lower TCO does not automatically mean the right choice - strategic value, vendor lock-in risk, and speed-to-value all factor into the full decision.',
       'TCO calculations should use the same time horizon for all options being compared - typically 3-10 years for software.',
@@ -9008,7 +9008,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     pitfalls: 'The most common TCO mistake is using different time horizons for the options being compared. Comparing a 1-year subscription cost against a full build cost makes build look expensive; comparing a 10-year subscription against a 3-year build depreciation makes buy look expensive. Always use the same analysis window and include all cost categories for both options.',
     faqs: [
       { q: 'What is included in TCO for software?', a: 'Software TCO includes: initial development or license cost, implementation and onboarding, annual maintenance (bug fixes, security patches, upgrades), infrastructure and hosting, training, integration with other systems, and eventual migration or replacement cost. Missing any of these categories, especially ongoing maintenance, leads to significantly underestimated TCO.' },
-      { q: 'How do I calculate TCO for a build vs. buy decision?', a: 'List all costs for each option over your chosen analysis period (typically 5 years). For build: initial development + (annual maintenance x years) + (hosting x years). For buy: setup fee + (subscription x years). Factor in annual growth rates for maintenance and subscription price increases. The option with lower total is cheaper on a TCO basis - but check the year-by-year table to find the break-even month.' },
+      { q: 'How do I calculate TCO for a build vs. buy decision?', a: 'List all costs for each option over your chosen analysis period (typically 5 years). For build: initial development + (annual maintenance x years) + (hosting x years). For buy: setup fee + (subscription x years). Factor in annual growth rates for maintenance and subscription price increases. The option with lower total is cheaper on a TCO basis - but check the year-by-year table to find the <a href="/glossary/break-even-point">break-even</a> month.' },
       { q: 'Is TCO the same as lifecycle cost?', a: 'They are very similar and often used interchangeably. TCO focuses on the costs incurred by the owner or operator. Lifecycle cost analysis (LCA) is more common in engineering and manufacturing contexts and may also include environmental costs, end-of-life disposal, and broader social costs. For software and business decisions, TCO is the standard term.' },
     ],
     quiz: {
@@ -9034,7 +9034,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
             'Under 10%',
           ] as [string, string, string, string],
           correct: 2 as const,
-          explanation: 'Maintenance typically represents 50-80% of total software TCO over a product\'s lifetime (Gartner, 2023). This is why TCO analyses that only count initial acquisition cost lead to significantly wrong conclusions.',
+          explanation: 'Maintenance typically represents 50-80% of total software TCO over a product\'s lifetime (<a href="https://www.gartner.com/" target="_blank" rel="noopener noreferrer">Gartner, 2023</a>). This is why TCO analyses that only count initial acquisition cost lead to significantly wrong conclusions.',
         },
         {
           q: 'In the worked example in this glossary entry, which option has the lower TCO at year 5?',
@@ -9065,7 +9065,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'opportunity-cost': {
     definition: [
       'Opportunity cost is the value of the best alternative forgone when you make a choice. Every decision to do X implicitly means not doing Y - and the opportunity cost is the value of Y, the best thing you gave up.',
-      'In finance, opportunity cost is used to evaluate investment decisions, capital allocation, and resource prioritization. If you invest $100,000 in a business project that returns 5% annually, your opportunity cost is what you could have earned with that $100,000 elsewhere - say, 8% in an index fund. The true "cost" of the project is not just what you spent, but the 3% annual gap versus the alternative.',
+      'In finance, opportunity cost is used to evaluate investment decisions, capital allocation, and resource prioritization. If you invest $100,000 in a business project that returns 5% annually, your opportunity cost is what you could have earned with that $100,000 elsewhere - say, 8% in an index fund. The true "cost" of the project is not just what you spent, but the 3% annual gap versus the alternative. This gap is what <a href="/glossary/roi">ROI</a> comparisons must account for.',
       'In build vs. buy decisions, the opportunity cost of building in-house is the value of what the development team could have shipped on revenue-generating product features instead. This is frequently the largest single cost in a build analysis and the most commonly omitted one.',
     ],
     keyTakeaways: [
@@ -9149,16 +9149,16 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'discrete-trial-training': {
     definition: [
-      'Discrete Trial Training (DTT) is a structured teaching method within Applied Behavior Analysis. Each "trial" follows a three-part sequence: an antecedent (the discriminative stimulus, or SD) presented by the therapist, the learner\'s response, and a consequence (reinforcement for correct responses or a correction procedure for errors). Trials are presented one at a time, with a clear inter-trial interval between them.',
-      'Data is recorded on every trial using four response categories: correct (independent), prompted, incorrect, and no response. This trial-by-trial recording allows BCBAs to calculate percent correct, monitor prompt fading, and determine when a learner meets the program\'s mastery criterion - typically 80% independent correct across 3 consecutive sessions.',
-      'DTT is used in over 90% of early intensive ABA programs for autism spectrum disorder (National Autism Center, 2015). It is particularly effective for teaching foundational skills - imitation, language, academic concepts, and self-care tasks - where the skill can be broken into discrete, teachable steps that benefit from structured repetition.',
+      'Discrete Trial Training (DTT) is a structured teaching method within <a href="/glossary/applied-behavior-analysis">Applied Behavior Analysis</a>. Each "trial" follows a three-part sequence: an antecedent (the discriminative stimulus, or SD) presented by the therapist, the learner\'s response, and a consequence (reinforcement for correct responses or a correction procedure for errors). Trials are presented one at a time, with a clear inter-trial interval between them.',
+      'Data is recorded on every trial using four response categories: correct (independent), prompted, incorrect, and no response. This trial-by-trial recording allows <a href="/glossary/bcba">BCBAs</a> to calculate percent correct, monitor prompt fading, and determine when a learner meets the program\'s <a href="/glossary/mastery-criterion">mastery criterion</a> - typically 80% independent correct across 3 consecutive sessions.',
+      'DTT is used in over 90% of early intensive ABA programs for autism spectrum disorder (<a href="https://www.nationalautismcenter.org/national-standards-project/" target="_blank" rel="noopener noreferrer">National Autism Center, 2015</a>). It is particularly effective for teaching foundational skills - imitation, language, academic concepts, and self-care tasks - where the skill can be broken into discrete, teachable steps that benefit from structured repetition.',
     ],
     keyTakeaways: [
       'DTT follows a three-part sequence: antecedent (SD) → response → consequence. This "three-term contingency" is the structural foundation of all ABA instruction.',
       '% independent correct = correct trials / total trials × 100. Prompted trials never count toward mastery.',
       'The standard mastery criterion is 80% independent correct across 3 consecutive sessions; some programs use 90% across 2 for high-stakes skills.',
       'Prompt dependency - when a learner waits for a prompt instead of responding to the SD alone - is the most common complication and shows up as high prompted % with low independent % across sessions.',
-      'DTT is used in over 90% of early intensive ABA programs for autism, making it the most widely used structured teaching format in the field (National Autism Center, 2015).',
+      'DTT is used in over 90% of early intensive ABA programs for autism, making it the most widely used structured teaching format in the field (<a href="https://www.nationalautismcenter.org/national-standards-project/" target="_blank" rel="noopener noreferrer">National Autism Center, 2015</a>).',
     ],
     fastFact: 'DTT was formalized as a clinical procedure by Ivar Lovaas at UCLA in the 1970s. His 1987 study reported that 47% of children with autism who received 40+ hours per week of intensive DTT-based intervention achieved normal intellectual and educational functioning by first grade - a finding that established DTT as the gold standard for early autism intervention.',
     beginnerExplain: [
@@ -9241,12 +9241,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'adhd': {
     definition: [
-      'ADHD (Attention Deficit Hyperactivity Disorder) is a neurodevelopmental condition characterized by persistent and impairing patterns of inattention, hyperactivity, and impulsivity. It is one of the most studied psychiatric conditions, affecting approximately 5-7% of children worldwide, with symptoms persisting into adulthood in around 60-70% of cases (American Psychiatric Association, DSM-5-TR, 2022). It is caused by differences in brain development and function, not by poor parenting, laziness, or lack of effort.',
+      'ADHD (Attention Deficit Hyperactivity Disorder) is a neurodevelopmental condition characterized by persistent and impairing patterns of inattention, hyperactivity, and impulsivity. It is one of the most studied psychiatric conditions, affecting approximately 5-7% of children worldwide, with symptoms persisting into adulthood in around 60-70% of cases (<a href="https://www.psychiatry.org/psychiatrists/practice/dsm" target="_blank" rel="noopener noreferrer">American Psychiatric Association, DSM-5-TR, 2022</a>). It is caused by differences in brain development and function, not by poor parenting, laziness, or lack of effort.',
       'The DSM-5 defines three presentations: predominantly inattentive (difficulty sustaining attention, following through, and organizing), predominantly hyperactive-impulsive (difficulty staying still, interrupting, acting without thinking), and combined (both sets of symptoms). Combined is the most common presentation in clinical settings. The inattentive type is more frequently missed, particularly in girls and adults whose hyperactivity is less visible.',
-      'The core deficit is not an inability to pay attention in general - it is difficulty regulating attention voluntarily. People with ADHD can often focus intensely on high-interest activities for hours, a state called hyperfocus. The challenge is directing and sustaining attention on tasks that are not inherently interesting or immediately rewarding. This is why the same person who cannot focus on paperwork for 10 minutes may code or draw for 4 hours without a break.',
+      'The core deficit is not an inability to pay attention in general - it is difficulty regulating attention voluntarily. People with ADHD can often focus intensely on high-interest activities for hours, a state called <a href="/glossary/hyperfocus">hyperfocus</a>. The challenge is directing and sustaining attention on tasks that are not inherently interesting or immediately rewarding. This is why the same person who cannot focus on paperwork for 10 minutes may code or draw for 4 hours without a break.',
     ],
     keyTakeaways: [
-      'ADHD affects 5-7% of children and 2-5% of adults globally; it is one of the most well-validated psychiatric diagnoses with decades of research support (APA, 2022).',
+      'ADHD affects 5-7% of children and 2-5% of adults globally; it is one of the most well-validated psychiatric diagnoses with decades of research support (<a href="https://www.psychiatry.org/psychiatrists/practice/dsm" target="_blank" rel="noopener noreferrer">APA, 2022</a>).',
       'Three DSM-5 presentations: predominantly inattentive, predominantly hyperactive-impulsive, and combined. Combined is the most common.',
       'The core deficit is in regulating attention - directing it voluntarily to match task demands - not in the raw capacity to focus.',
       'Stimulant medications (methylphenidate, amphetamines) are the most evidence-based pharmacological treatment, increasing dopamine and norepinephrine availability in the prefrontal cortex.',
@@ -9257,7 +9257,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of ADHD as a steering problem, not an engine problem. The engine - the ability to focus - works fine, often extremely well. The steering - the ability to point that focus at whatever you decide to focus on - is what does not work reliably. When a task is genuinely interesting or urgent, the steering works perfectly. When a task is boring or low-stakes, the steering drifts despite the best intentions.',
       'This is why people with ADHD often seem fine on video games or creative work but struggle with homework or admin tasks. It is not laziness - the same brain that hyperfocuses for 4 hours on the right activity genuinely cannot hold attention on a low-interest task for 10 minutes without external support like timers, body doubling, or structured breaks.',
     ],
-    whenToUse: 'ADHD is relevant when designing work schedules, planning study sessions, timing medication, sequencing tasks, or structuring any environment for sustainable focus. Tools like the ADHD break calculator use attention span data specific to ADHD to generate adjusted work-rest intervals rather than applying neurotypical defaults like the standard 25-minute Pomodoro.',
+    whenToUse: 'ADHD is relevant when designing work schedules, planning study sessions, timing medication, sequencing tasks, or structuring any environment for sustainable focus. Tools like the <a href="/health/adhd-break-calculator">ADHD break calculator</a> use attention span data specific to ADHD to generate adjusted work-rest intervals rather than applying neurotypical defaults like the standard 25-minute Pomodoro.',
     examples: {
       headers: ['Feature', 'Inattentive', 'Hyperactive-impulsive', 'Combined'],
       rows: [
@@ -9355,7 +9355,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of ABA as "if-then" science for behavior. It maps out: what happens before a behavior (the trigger), what the behavior looks like (observable and measurable), and what happens after (the consequence that makes it more or less likely to happen again). By changing those "before" and "after" conditions, behavior therapists can reliably increase behaviors people want more of and reduce behaviors that cause harm or limit learning.',
       'A simple example: a child cries when asked to put away a toy. The "before" is the instruction, the behavior is crying, and the "after" is that the instruction is removed (the child gets to keep playing). ABA would identify that the crying is being reinforced by escaping the task, then design a plan to teach a more appropriate way to request a break.',
     ],
-    whenToUse: 'ABA is the right framework when you need to change behavior in a measurable, evidence-based way. Practically: designing intervention programs for children with autism or developmental disabilities, writing behavior support plans in school settings, supervising behavior technicians (RBTs), or analyzing why a problem behavior is occurring using a functional behavior assessment (FBA). The ABA behavior rate calculator is the starting point - measuring how often or how long a behavior occurs is the first step before any intervention decision.',
+    whenToUse: 'ABA is the right framework when you need to change behavior in a measurable, evidence-based way. Practically: designing intervention programs for children with autism or developmental disabilities, writing behavior support plans in school settings, supervising behavior technicians (RBTs), or analyzing why a problem behavior is occurring using a functional behavior assessment (FBA). The <a href="/health/aba-behavior-rate-calculator">ABA behavior rate calculator</a> is the starting point - measuring how often or how long a behavior occurs is the first step before any intervention decision.',
     examples: {
       headers: ['ABA technique', 'What it does', 'Common use case'],
       rows: [
@@ -9436,7 +9436,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'hyperfocus': {
     definition: [
-      'Hyperfocus is a state of intense, sustained concentration on a single activity where a person becomes so absorbed that they lose awareness of time, surroundings, and other obligations. It is most commonly associated with ADHD, though it also occurs in autism spectrum disorder and certain mood states. During hyperfocus, an individual may work for hours without eating, drinking, or noticing that multiple hours have passed.',
+      'Hyperfocus is a state of intense, sustained concentration on a single activity where a person becomes so absorbed that they lose awareness of time, surroundings, and other obligations. It is most commonly associated with <a href="/glossary/adhd">ADHD</a>, though it also occurs in autism spectrum disorder and certain mood states. During hyperfocus, an individual may work for hours without eating, drinking, or noticing that multiple hours have passed.',
       'Hyperfocus seems to contradict ADHD\'s hallmark inattentiveness, but both traits reflect the same underlying pattern: an inconsistent, interest-driven attention system. ADHD attention is not simply short - it is variable. The same person who cannot sustain 20 minutes of focus on a routine task can lock onto a video game, creative project, or coding problem for 4 to 6 hours without voluntary disengagement. This is not willpower or choice; it is the ADHD attention system responding differently to interest and novelty than to obligation.',
     ],
     keyTakeaways: [
@@ -9531,7 +9531,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'iep': {
     definition: [
       'An Individualized Education Program (IEP) is a legally binding document required by the Individuals with Disabilities Education Act (IDEA) for every US public school student aged 3 to 21 who qualifies for special education services. It is developed by a team that includes the student\'s parents, general and special education teachers, a school administrator, and any relevant specialists. The IEP must be reviewed and updated at least annually.',
-      'Every IEP contains several required components under federal law: a description of the student\'s present levels of academic achievement and functional performance, measurable annual goals, a description of special education services and related supports, an explanation of how progress will be measured and reported to parents, and transition planning for students aged 16 and older. The measurability requirement is what drives IEP goal data collection - goals must include a mastery criterion that allows the team to objectively determine whether the goal was met.',
+      'Every IEP contains several required components under federal law: a description of the student\'s present levels of academic achievement and functional performance, measurable annual goals, a description of special education services and related supports, an explanation of how progress will be measured and reported to parents, and transition planning for students aged 16 and older. The measurability requirement is what drives IEP goal data collection - goals must include a <a href="/glossary/mastery-criterion">mastery criterion</a> that allows the team to objectively determine whether the goal was met.',
     ],
     keyTakeaways: [
       'IDEA (2004) requires an IEP for every student with a qualifying disability in a US public school - 13 disability categories are covered.',
@@ -9600,7 +9600,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   },
   'mastery-criterion': {
     definition: [
-      'A mastery criterion is the specific, measurable performance standard written into an IEP goal that defines when a student has achieved the goal. Under IDEA, all IEP goals must be measurable - which means every goal needs a mastery criterion that answers how well, how often, and over how many trials the student must perform to meet the standard. Without a mastery criterion, teams cannot objectively determine whether a goal has been met.',
+      'A mastery criterion is the specific, measurable performance standard written into an <a href="/glossary/iep">IEP</a> goal that defines when a student has achieved the goal. Under IDEA, all IEP goals must be measurable - which means every goal needs a mastery criterion that answers how well, how often, and over how many trials the student must perform to meet the standard. Without a mastery criterion, teams cannot objectively determine whether a goal has been met.',
       'Most mastery criteria combine an accuracy percentage (e.g., 80% correct) with a consistency requirement expressed as a number of consecutive sessions (e.g., across 3 consecutive sessions). The accuracy component sets the performance bar; the consecutive component confirms the skill is stable and not a single-session outlier. Some criteria also specify conditions (e.g., independently, without prompts) and a session format (e.g., 10 trials per session).',
     ],
     keyTakeaways: [
@@ -9610,7 +9610,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The consecutive sessions requirement prevents a single lucky performance from triggering a false mastery call.',
       'Mastery criterion components: accuracy threshold + consistency requirement + response type (independent vs. prompted) + session format.',
     ],
-    fastFact: 'Research in applied behavior analysis supports using at least 3 consecutive sessions at criterion before calling mastery, because single-session performance has high variability due to fatigue, attention, and environmental factors.',
+    fastFact: 'Research in <a href="/glossary/applied-behavior-analysis">applied behavior analysis</a> supports using at least 3 consecutive sessions at criterion before calling mastery, because single-session performance has high variability due to fatigue, attention, and environmental factors.',
     beginnerExplain: [
       'Imagine a student is learning to read sight words. The IEP goal says they need to correctly read 8 out of 10 words (80%) on 3 tests in a row before the goal is considered met. That standard - 80% correct, 3 tests in a row - is the mastery criterion.',
       'The "3 in a row" part is what most people miss. Without it, a student who scores 90% on Monday and 50% on Wednesday would still technically have "met" the 80% threshold once. The consecutive requirement says they need to clear 80% three times without a miss - proving the skill is reliable, not just lucky.',
@@ -9678,14 +9678,14 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'The CDC 2022 revision moved milestone ages to the 75th percentile, reducing false alarms while still flagging genuine delays.',
       'A delay of 25% or more of chronological age in one domain is typically the threshold for early intervention eligibility in US states.',
       'Regression (losing previously achieved milestones) is a red flag at any age and always warrants immediate evaluation.',
-      'Premature babies should be compared to corrected age milestones, not chronological age milestones, until at least 24 months.',
+      'Premature babies should be compared to <a href="/glossary/corrected-age">corrected age</a> milestones, not chronological age milestones, until at least 24 months.',
     ],
-    fastFact: 'About 1 in 6 US children has a developmental disability - most are identified through routine milestone screening at well-child visits, with early intervention improving outcomes significantly (CDC, 2022).',
+    fastFact: 'About 1 in 6 US children has a developmental disability - most are identified through routine milestone screening at well-child visits, with early intervention improving outcomes significantly (<a href="https://www.cdc.gov/ncbddd/developmentaldisabilities/index.html" target="_blank" rel="noopener noreferrer">CDC, 2022</a>).',
     beginnerExplain: [
       'Think of developmental milestones like a roadmap of childhood. The map shows most kids learning to walk around 15 months, say their first words around 12 months, and use two-word phrases by 24 months. If a child is behind on the map in one area - say, language - that\'s a signal to check whether they need extra support.',
       'Being behind on the map doesn\'t mean something is wrong - some kids take detours. But the earlier a detour is spotted and addressed, the more help the child can get before the gaps widen. That\'s why milestone checks happen at every well-child visit.',
     ],
-    whenToUse: 'Use developmental milestones to screen for delays at routine well-child visits, assess whether a child qualifies for early intervention services, set baseline expectations for IEP goals, and monitor progress in therapy programs. Always compare premature babies to corrected age milestones, not chronological age.',
+    whenToUse: 'Use developmental milestones to screen for delays at routine well-child visits, assess whether a child qualifies for early intervention services, set baseline expectations for <a href="/glossary/iep">IEP</a> goals, and monitor progress in therapy programs. Always compare premature babies to corrected age milestones, not chronological age.',
     examples: {
       headers: ['Domain', 'Age', 'Milestone'],
       rows: [
@@ -9743,7 +9743,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'corrected-age': {
     definition: [
       'Corrected age (also called adjusted age or corrected gestational age) is the age of a premature baby calculated from their expected due date rather than their actual birth date. It equals chronological age minus the number of weeks the baby was born early. Full-term pregnancy is defined as 40 weeks, so a baby born at 32 weeks is 8 weeks premature - and their corrected age lags their chronological age by 8 weeks throughout the first 2 years of life.',
-      'Corrected age is used when evaluating whether a premature baby is reaching developmental milestones on schedule. Without it, a 4-month-old born 8 weeks early would be compared to 4-month milestones when their brain and nervous system are developmentally closer to 2 months. The American Academy of Pediatrics recommends using corrected age for developmental milestone tracking during the first 2 years (24 months corrected age). Vaccines, however, are given on the standard chronological schedule - this is a critical exception.',
+      'Corrected age is used when evaluating whether a premature baby is reaching <a href="/glossary/developmental-milestone">developmental milestones</a> on schedule. Without it, a 4-month-old born 8 weeks early would be compared to 4-month milestones when their brain and nervous system are developmentally closer to 2 months. The American Academy of Pediatrics recommends using corrected age for developmental milestone tracking during the first 2 years (24 months corrected age). Vaccines, however, are given on the standard chronological schedule - this is a critical exception.',
     ],
     keyTakeaways: [
       'Corrected age = chronological age minus weeks premature (40 minus gestational age at birth).',
@@ -9752,12 +9752,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Late preterm babies (34-36 weeks) need age correction just as much as very or extremely preterm infants.',
       'Corrected age and chronological age always differ by the same number of weeks - the gap never narrows or grows, it just becomes less clinically relevant after 2 years.',
     ],
-    fastFact: 'More than 1 in 10 babies worldwide is born preterm - before 37 completed weeks of gestation. In 2020, an estimated 13.4 million preterm births occurred globally (World Health Organization, 2023). Corrected age is the standard adjustment used in pediatric and developmental assessments for all of these babies during the first 2 years of life.',
+    fastFact: 'More than 1 in 10 babies worldwide is born preterm - before 37 completed weeks of gestation. In 2020, an estimated 13.4 million preterm births occurred globally (<a href="https://www.who.int/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer">World Health Organization, 2023</a>). Corrected age is the standard adjustment used in pediatric and developmental assessments for all of these babies during the first 2 years of life.',
     beginnerExplain: [
       'Think of it like a due date reset. If your baby was due October 1st but arrived August 6th (8 weeks early), their internal developmental clock started at birth - but their brain was wired for an October 1st start. By November 1st, they\'re 3 months old by the calendar, but their brain is expecting to do 1-month-old things. Corrected age is the age counted from that October 1st due date instead of the actual birthday.',
       'So on November 1st, their corrected age is 1 month. That\'s the age to compare on milestone charts. The gap between calendar age (3 months) and corrected age (1 month) equals exactly how many weeks premature they were - and it stays constant until they\'re about 2 years old.',
     ],
-    whenToUse: 'Use corrected age whenever you\'re comparing a premature baby\'s development to typical milestone charts - rolling, sitting, reaching, babbling, first words. The rule applies until 24 months corrected age for most preterm babies, and up to 36 months for extremely preterm infants (born before 28 weeks). Do not use corrected age for vaccine scheduling, which always follows chronological age.',
+    whenToUse: 'Use corrected age whenever you\'re comparing a premature baby\'s development to typical <a href="/glossary/developmental-milestone">milestone</a> charts - rolling, sitting, reaching, babbling, first words. The rule applies until 24 months corrected age for most preterm babies, and up to 36 months for extremely preterm infants (born before 28 weeks). Do not use corrected age for vaccine scheduling, which always follows chronological age. Use the <a href="/health/corrected-age-calculator">corrected age calculator</a> to get the adjusted age for any gestational age and birth date.',
     examples: {
       headers: ['Scenario', 'Chronological age', 'Gestational age at birth', 'Corrected age'],
       rows: [
@@ -9822,7 +9822,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'bcba': {
     definition: [
-      'A Board Certified Behavior Analyst (BCBA) is a master\'s-level professional credential awarded by the Behavior Analyst Certification Board (BACB). BCBAs are trained to design, implement, and supervise Applied Behavior Analysis programs for individuals across the lifespan - most commonly children and adults with autism spectrum disorder, ADHD, and other developmental disabilities.',
+      'A Board Certified Behavior Analyst (BCBA) is a master\'s-level professional credential awarded by the Behavior Analyst Certification Board (BACB). BCBAs are trained to design, implement, and supervise <a href="/glossary/applied-behavior-analysis">Applied Behavior Analysis</a> programs for individuals across the lifespan - most commonly children and adults with autism spectrum disorder, <a href="/glossary/adhd">ADHD</a>, and other developmental disabilities.',
       'The credential requires a master\'s degree in behavior analysis, education, or psychology; completion of a BACB-approved course sequence covering ABA principles, measurement, and ethics; a minimum of 2,000 supervised fieldwork hours; and passing the BCBA examination. As of 2022, the exam is based on the 5th Edition Task List, a 95-item competency framework covering seven content areas.',
       'BCBAs are legally authorized in most US states to independently provide and bill for ABA services. In clinical settings, BCBAs supervise Registered Behavior Technicians (RBTs) who deliver direct therapy hours. BCBAs are responsible for assessment, program design, data review, and clinical decisions.',
     ],
@@ -9833,7 +9833,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'As of 2024, ABA therapy is mandated insurance coverage in all 50 US states, making BCBA one of the fastest-growing allied health credentials in the US.',
       'BCBA credential numbers are publicly verifiable via the BACB certificant registry - credentials follow the format 1-YY-NNNNN (year of certification plus sequential number).',
     ],
-    fastFact: 'As of 2024, there are over 60,000 active BCBAs worldwide, with the US accounting for approximately 90% of them. The number of certified BCBAs has grown more than tenfold since 2010, driven by insurance mandate laws and increased autism diagnoses. (Behavior Analyst Certification Board, Annual Data Report, 2023)',
+    fastFact: 'As of 2024, there are over 60,000 active BCBAs worldwide, with the US accounting for approximately 90% of them. The number of certified BCBAs has grown more than tenfold since 2010, driven by insurance mandate laws and increased autism diagnoses. (<a href="https://www.bacb.com/" target="_blank" rel="noopener noreferrer">Behavior Analyst Certification Board, Annual Data Report, 2023</a>)',
     beginnerExplain: [
       'Think of a BCBA like a physical therapist for behavior. The physical therapist designs the exercise program, decides which muscles to target, and adjusts the plan based on progress - but a PT aide might carry out the actual daily exercises. A BCBA plays the same design-and-supervise role for behavior programs: they assess the learner, write the protocol, review the data, and make clinical decisions. The behavior technician (RBT) is the aide who works directly with the learner every session.',
       'The difference matters because BCBAs must pass a rigorous national exam and meet ongoing continuing education requirements. When you see "ABA therapy" listed as a service, a BCBA should be the credentialed professional responsible for the program design.',
@@ -9927,7 +9927,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'On streaming platforms, master royalties account for roughly 80% of the total royalty pool distributed to rights holders.',
       'Independent artists distributing through services like DistroKid or TuneCore retain 100% of their master royalties (minus the distributor\'s flat fee).',
       'Label deals typically give the artist 15-25% of master royalties on a standard deal, with higher percentages possible on more artist-friendly or distribution-only deals.',
-      'Master royalties are separate from publishing royalties - a song generates both, and they flow to different recipients.',
+      'Master royalties are separate from <a href="/glossary/publishing-royalties">publishing royalties</a> - a song generates both, and they flow to different recipients.',
     ],
     fastFact: 'Taylor Swift\'s re-recording of her first six albums was driven by a master royalties dispute - she did not own the masters to those recordings after her label was sold. By re-recording the songs ("Taylor\'s Version"), she created new masters she owns outright, allowing her to earn master royalties on those recordings going forward.',
     beginnerExplain: [
@@ -9989,7 +9989,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'publishing-royalties': {
     definition: [
-      'Publishing royalties are payments made to the creator of a musical composition - the songwriter - and their publisher, each time the song is performed, streamed, broadcast, or reproduced. Unlike master royalties (which relate to the sound recording), publishing royalties relate to the underlying written composition: the melody and lyrics.',
+      'Publishing royalties are payments made to the creator of a musical composition - the songwriter - and their publisher, each time the song is performed, streamed, broadcast, or reproduced. Unlike <a href="/glossary/master-royalties">master royalties</a> (which relate to the sound recording), publishing royalties relate to the underlying written composition: the melody and lyrics.',
       'On streaming platforms, publishing royalties represent roughly 20% of the total royalty pool. They flow through two channels: performance royalties collected by Performing Rights Organizations (PROs) like ASCAP, BMI, or SESAC, and mechanical royalties collected by services like the Mechanical Licensing Collective (MLC) in the US. Artists who write their own songs are entitled to both.',
       'A music publisher administers these rights on behalf of songwriters - pitching songs for sync licenses, monitoring usage, and collecting royalties globally. Independent songwriters without a publisher can self-administer by registering directly with a PRO and a publishing administrator like Songtrust, which covers international collection.',
     ],
@@ -10060,7 +10060,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
 
   'customer-lifetime-value': {
     definition: [
-      'Customer lifetime value (LTV) is the total revenue - or, more usefully, the total gross profit - a business expects to earn from a single customer across their entire relationship with the brand. It is the foundational metric for understanding whether the cost of acquiring a new customer is justified by the future income that customer will generate.',
+      'Customer lifetime value (LTV) is the total revenue - or, more usefully, the total <a href="/glossary/gross-profit">gross profit</a> - a business expects to earn from a single customer across their entire relationship with the brand. It is the foundational metric for understanding whether the cost of acquiring a new customer is justified by the future income that customer will generate.',
       'The simplest revenue-based formula is: LTV = Average Order Value × Purchase Frequency × Customer Lifespan. A profit-based version multiplies that result by gross margin percentage, giving you the economic value rather than the raw revenue figure. For subscription businesses, LTV is often calculated as Average Revenue Per User (ARPU) divided by the monthly churn rate.',
       'LTV is used in combination with Customer Acquisition Cost (CAC) to assess marketing efficiency. The LTV:CAC ratio should typically be at least 3:1 for a sustainable business - meaning each customer generates three times what it cost to acquire them. During BFCM campaigns, the LTV of new customers acquired via discount is often drastically lower than normal because those customers are more price-driven and less likely to repurchase.',
     ],
@@ -10224,7 +10224,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'CPM (cost per mille, from the Latin for thousand) is the price an advertiser pays for 1,000 ad impressions delivered on a platform such as Meta, Google, TikTok, or programmatic display networks. It is the standard pricing model for brand awareness and reach-based advertising campaigns, and also the benchmark unit used to compare ad inventory efficiency across platforms and time periods.',
       'CPM is calculated as: CPM = (Ad Spend / Impressions) × 1,000. A campaign that spends $500 to deliver 100,000 impressions has a CPM of $5. Conversely, if a platform quotes a $20 CPM, every 1,000 impressions costs $20, so reaching 1,000,000 people costs $20,000.',
-      'In performance marketing, CPM is an input metric rather than a success metric. What matters is the cost per click (CPC), cost per acquisition (CPA), or return on ad spend (ROAS) - all of which are downstream of CPM and conversion rates. During high-demand advertising periods like BFCM, CPMs spike because all advertisers are competing for the same audience simultaneously, compressing both margin and reach efficiency.',
+      'In performance marketing, CPM is an input metric rather than a success metric. What matters is the <a href="/glossary/cpc">cost per click (CPC)</a>, cost per acquisition (CPA), or <a href="/glossary/roas">return on ad spend (ROAS)</a> - all of which are downstream of CPM and conversion rates. During high-demand advertising periods like BFCM, CPMs spike because all advertisers are competing for the same audience simultaneously, compressing both margin and reach efficiency.',
     ],
     keyTakeaways: [
       'CPM = (Ad Spend / Impressions) × 1,000. A $20 CPM means 1,000 impressions cost $20.',
@@ -10299,7 +10299,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     definition: [
       'Reverse logistics covers all the processes involved in moving goods from the customer back toward the seller or manufacturer - primarily handling returns, refunds, exchanges, repairs, and end-of-life recycling. In ecommerce, it is the operational and financial cost of a customer sending a product back after purchase.',
       'Unlike forward logistics (seller to customer), reverse logistics generates no revenue. Each return event involves: the customer initiating a return request; the seller issuing a prepaid label or authorizing a return; transit from customer back to a warehouse or fulfillment center; inspection and sorting (resaleable vs. damaged); and either restocking, liquidating, or disposing of the item. Each step carries a direct cost, typically $5-20 per return depending on category, parcel weight, and geography.',
-      'In ecommerce profitability analysis, reverse logistics cost is modeled as a per-order charge applied to the return rate. If 15% of orders are returned and the reverse logistics cost is $10 per return, the per-order expected return cost is $1.50. This must be subtracted from gross profit alongside fulfillment, payment fees, and cost of goods to arrive at contribution margin.',
+      'In ecommerce profitability analysis, reverse logistics cost is modeled as a per-order charge applied to the return rate. If 15% of orders are returned and the reverse logistics cost is $10 per return, the per-order expected return cost is $1.50. This must be subtracted from <a href="/glossary/gross-profit">gross profit</a> alongside fulfillment, payment fees, and cost of goods to arrive at <a href="/glossary/contribution-margin">contribution margin</a>.',
     ],
     keyTakeaways: [
       'Reverse logistics cost per return is typically $5-20 for parcel ecommerce, $20-50 for large or heavy items, and can exceed $100 for high-value electronics.',
@@ -10375,12 +10375,12 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
   'roas': {
     definition: [
       'ROAS (return on ad spend) is the ratio of revenue generated to advertising dollars spent. It is calculated as ROAS = Revenue / Ad Spend. A campaign generating $10,000 in revenue from $2,000 in ad spend has a ROAS of 5x (or 500%). It is the most widely reported metric in performance marketing and the standard output of Meta Ads Manager, Google Ads, and most attribution platforms.',
-      'Despite its prevalence, ROAS measures revenue efficiency, not profitability. A 4x ROAS campaign that sells a product at 20% gross margin generates $0.80 of gross profit for every $1 of ad spend - before fulfillment, payment fees, returns, and overhead. The same 4x ROAS on a 70% gross margin product generates $2.80 of gross profit per dollar. The same number, vastly different business outcomes.',
+      'Despite its prevalence, ROAS measures revenue efficiency, not profitability. A 4x ROAS campaign that sells a product at 20% <a href="/glossary/gross-profit">gross margin</a> generates $0.80 of gross profit for every $1 of ad spend - before fulfillment, payment fees, returns, and overhead. The same 4x ROAS on a 70% gross margin product generates $2.80 of gross profit per dollar. The same number, vastly different business outcomes.',
       'The minimum viable ROAS needed to break even on ad spend alone (excluding all other costs) is 1 / gross margin percentage. At 40% gross margin, you need at least 2.5x ROAS to cover the cost of goods sold. Any ROAS below that threshold means advertising is producing revenue but not profit. This threshold rises significantly when COGS is combined with fulfillment, returns, and payment fees.',
     ],
     keyTakeaways: [
       'ROAS = Revenue / Ad Spend. A 4x ROAS means $4 of revenue per $1 of ad spend.',
-      'ROAS measures revenue efficiency, not profitability - a "good" ROAS at a low gross margin can still produce a loss.',
+      'ROAS measures revenue efficiency, not profitability - a "good" ROAS at a low <a href="/glossary/gross-profit">gross margin</a> can still produce a loss.',
       'Break-even ROAS = 1 / Gross Margin %. At 40% gross margin, you need at least 2.5x ROAS just to cover COGS from ad spend.',
       'During BFCM, ROAS metrics often look attractive because volume is high - but compressed margins from the discount mean each unit of revenue is worth less profit than off-peak.',
       'Triple Whale 2025 BFCM data: average Meta ROAS was 2.26x across all brands - profitable at 60%+ margin, loss-making at 30% margin at the same ROAS.',
@@ -10405,7 +10405,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
     pitfalls: 'The biggest ROAS pitfall is using it as the primary success metric without anchoring it to gross margin. A "good" ROAS benchmark (commonly 4x) is meaningless without knowing the margin - 4x is excellent at 60% margin and loss-making at 20% margin. A second pitfall is platform ROAS inflation during BFCM: attribution windows are often set to 7-day click, 1-day view, which can credit the ad campaign with organic purchases that would have happened anyway. The apparent ROAS spike during Black Friday is partly real (high intent) and partly attributional noise.',
     faqs: [
       { q: 'What is a good ROAS?', a: 'It entirely depends on gross margin. The minimum break-even ROAS is 1 / gross margin%. At 40% margin, break-even is 2.5x; at 60% margin, it is 1.67x. A "good" ROAS for a 70% margin SaaS product is 2x. A "good" ROAS for a 25% margin consumer goods brand needs to be 6x or more to cover all variable costs. Never compare ROAS across categories with different margin profiles.' },
-      { q: 'What is the difference between ROAS and ROI?', a: 'ROAS measures revenue relative to ad spend only: ROAS = Revenue / Ad Spend. ROI measures profit relative to total investment: ROI = (Net Profit / Total Investment) × 100%. ROI accounts for all costs (COGS, fulfillment, overhead) while ROAS accounts only for the ad spend. A campaign can have a high ROAS and a negative ROI if the gross margin is thin and non-ad costs are high.' },
+      { q: 'What is the difference between ROAS and ROI?', a: 'ROAS measures revenue relative to ad spend only: ROAS = Revenue / Ad Spend. <a href="/glossary/roi">ROI</a> measures profit relative to total investment: ROI = (Net Profit / Total Investment) × 100%. ROI accounts for all costs (COGS, fulfillment, overhead) while ROAS accounts only for the ad spend. A campaign can have a high ROAS and a negative ROI if the gross margin is thin and non-ad costs are high.' },
       { q: 'Why does ROAS look good during BFCM but campaigns can still be unprofitable?', a: 'Three reasons compound during BFCM: (1) the discount reduces gross margin per order, so each unit of revenue is worth less profit; (2) CPMs are 35-60% above baseline, increasing the ad cost per customer acquired; (3) return rates spike in December, reducing net revenue after the fact. ROAS captures the revenue surge but not the margin compression, the CPM increase, or the return wave - which is why a full P&L model is needed alongside ROAS during peak campaigns.' },
     ],
     quiz: {
@@ -10448,9 +10448,80 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
     },
   },
+  'adhd-tax': {
+    definition: [
+      'The ADHD tax is the cumulative financial cost of living with ADHD\'s executive function deficits. It is not an actual tax but a widely-used informal term for the extra money spent each year due to working memory failures, impulse control challenges, difficulty planning ahead, and <a href="/glossary/time-blindness">time blindness</a>. ADD.org estimates the most common personal range at roughly $1,350 to $6,800 per year across the seven main cost categories.',
+      'Each cost category maps directly to a specific ADHD executive function deficit. Late fees come from working memory failures that allow bill deadlines to pass unnoticed. Unused subscriptions accumulate because cancellation requires both remembering the charge and initiating the cancellation task. Impulse purchases follow the dopamine-driven interest spikes that ADHD brains are more prone to, before the executive system can evaluate long-term value.',
+    ],
+    keyTakeaways: [
+      'Around 60% of UK adults with ADHD report losing roughly £1,600 per year to ADHD-related costs (<a href="https://monzo.com/help/your-needs/adhd-support" target="_blank" rel="noopener noreferrer">Monzo/YouGov survey</a> via <a href="https://add.org/adhd-tax/" target="_blank" rel="noopener noreferrer">ADD.org, 2024</a>).',
+      'More than half of adults with ADHD report losing over $1,000 per year (<a href="https://add.org/adhd-tax/" target="_blank" rel="noopener noreferrer">Take Control ADHD reader poll, via ADD.org, 2024</a>).',
+      'Adults with ADHD are about three times more likely to carry debt than adults without ADHD - 31% vs 11%.',
+      'The seven cost categories each have a different ADHD deficit driving them and require a different system-level fix.',
+      'Automation (automatic payments, subscription audits) is more effective than effort because it removes the working memory demand rather than trying to manage it.',
+    ],
+    fastFact: 'The late fees category is the only ADHD tax category that can be reduced to zero through a single one-time action: setting up automatic payments for all fixed bills. Every other category requires ongoing management. This makes automatic payments the highest-ROI intervention for the ADHD tax.',
+    beginnerExplain: [
+      'Think of the ADHD tax like paying a leaky faucet. Each drip is small - a $35 late fee, a $12 forgotten subscription, $60 for replacement headphones - but they add up all year without being noticed until someone finally adds the total.',
+      'The difference from normal financial mistakes is that these costs are caused by specific brain differences, not carelessness. Fixing them requires removing the working memory demand (through automation) rather than trying harder to remember. The calculator on this site helps you see your personal total so you can fix the biggest categories first.',
+    ],
+    whenToUse: 'The ADHD tax concept is relevant when reviewing personal finances, understanding why money feels tight despite reasonable income, explaining ADHD\'s real-world financial impact, or making the case for ADHD management investments (medication, coaching, tools). The ADHD Tax Calculator on this site lets you enter your own amounts and see the 5-year and 10-year cumulative cost.',
+    examples: {
+      headers: ['Category', 'ADHD deficit driving it', 'Typical annual range', 'Best fix'],
+      rows: [
+        ['Late fees', 'Working memory, time blindness', '$150-$1,200+', 'Automatic payments'],
+        ['Unused subscriptions', 'Working memory, task completion', '$100-$600', 'Monthly audit app'],
+        ['Replacing lost items', 'Spatial working memory', '$100-$500', 'Item trackers (Tile/AirTag)'],
+        ['Impulse purchases', 'Impulse control, dopamine-seeking', '$300-$1,500+', '24-48 hour wait rule'],
+        ['Spoiled groceries', 'Planning, task initiation', '$700-$1,500', 'Meal kit or fixed rotation'],
+        ['Missed appointments', 'Time blindness, working memory', 'Variable', 'Double-alarm system'],
+        ['Expedited shipping', 'Planning, task initiation', 'Variable', 'Weekly consolidated orders'],
+      ],
+    },
+    pitfalls: 'The most common mistake is treating the ADHD tax as a character flaw and trying to fix it with more effort or more careful attention. Because each cost category is caused by a specific executive function deficit, effort-based solutions (trying harder to remember, being more careful) don\'t work reliably. System-level fixes that remove the working memory demand - automation, trackers, structured routines - consistently outperform willpower strategies.',
+    faqs: [
+      { q: 'Who coined the term "ADHD tax"?', a: 'The term emerged organically in the ADHD community and became widely used on social media around 2022-2023. It is not attributed to a single researcher or clinician. ADD.org, Understood.org, and ADDitude magazine have all published documented breakdowns of the costs it covers.' },
+      { q: 'Does the ADHD tax include medical and diagnosis costs?', a: 'Some definitions include private diagnosis costs, therapy, and ADHD coaching - especially in countries where these are not covered by public health insurance. <a href="/health/adhd-tax-calculator">This calculator</a> focuses on the behavioral cost categories that most definitions include. Medical costs can be added to any input field if relevant to your situation.' },
+      { q: 'How is the ADHD tax different from general financial mismanagement?', a: 'The ADHD tax is caused by specific neurological deficits in working memory, impulse control, planning, and time perception - not poor financial education or lack of effort. The pattern is consistent across people with ADHD regardless of income, education level, or financial knowledge, which distinguishes it from general financial mismanagement.' },
+    ],
+    quiz: {
+      topic: 'the ADHD tax',
+      questions: [
+        {
+          q: 'What percentage of UK adults with ADHD report losing roughly £1,600 per year to ADHD-related costs, according to the Monzo/YouGov survey?',
+          options: ['About 20%', 'About 40%', 'About 60%', 'About 80%'] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'The Monzo/YouGov survey found that about 60% of UK adults with ADHD report losing roughly £1,600 (around $2,000) per year to ADHD-related costs across categories like late fees, unused subscriptions, and impulse purchases.',
+        },
+        {
+          q: 'Which ADHD tax category is the only one that can be reduced to zero through a single one-time action?',
+          options: ['Impulse purchases', 'Unused subscriptions', 'Late fees and missed payments', 'Spoiled groceries'] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'Late fees can be eliminated entirely by setting up automatic payments for all fixed bills - a one-time setup that removes the working memory demand permanently. All other categories require ongoing behavioral management.',
+        },
+        {
+          q: 'According to Monzo/YouGov data, how much more likely are adults with ADHD to struggle with debt compared to adults without ADHD?',
+          options: ['About the same rate', 'Twice as likely (22% vs 11%)', 'About three times as likely (31% vs 11%)', 'Five times as likely (55% vs 11%)'] as [string, string, string, string],
+          correct: 2 as const,
+          explanation: 'The Monzo/YouGov survey found 31% of adults with ADHD struggle with debt compared to 11% of adults without ADHD - roughly three times the rate. Late fees, credit card penalties, and compound interest from missed payments are primary contributors.',
+        },
+        {
+          q: 'Why do ADHD individuals experience higher food waste costs than average?',
+          options: [
+            'Lower income means buying cheaper food that spoils faster',
+            'Task initiation difficulty means food is bought with good intentions but cooking is never started',
+            'Hyperfocus on meals leads to over-ordering',
+            'Poor spatial memory causes forgotten food in the back of the refrigerator',
+          ] as [string, string, string, string],
+          correct: 1 as const,
+          explanation: 'Spoiled groceries ($700-$1,500/year) result from task initiation difficulty. Buying food requires a planning step (what to cook?) and so does actually cooking (gather ingredients, start at the right time). Both steps are effortful for ADHD, so food gets bought with good intentions and the cooking pipeline never starts.',
+        },
+      ] satisfies { q: string; options: [string, string, string, string]; correct: 0 | 1 | 2 | 3; explanation: string }[],
+    },
+  },
   'time-blindness': {
     definition: [
-      'Time blindness is the difficulty sensing how much time has passed or accurately predicting how long a task will take. It is a core symptom of ADHD described by Dr. Russell Barkley, who coined the term and also called it "temporal myopia" - an inability to perceive time the way neurotypical people do.',
+      'Time blindness is the difficulty sensing how much time has passed or accurately predicting how long a task will take. It is a core symptom of <a href="/glossary/adhd">ADHD</a> described by Dr. Russell Barkley, who coined the term and also called it "temporal myopia" - an inability to perceive time the way neurotypical people do.',
       'Unlike poor time management (a skill that can be trained), time blindness is a neurological difference in how the ADHD brain processes temporal information. The brain\'s executive function system, which is responsible for planning, working memory, and self-monitoring, fails to maintain an accurate internal clock during tasks.',
     ],
     keyTakeaways: [
@@ -10465,7 +10536,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       'Think of time estimation like a GPS. Most people get a live map showing how far they\'ve traveled and how long remains. Time blindness is like driving with a broken GPS - you can still drive, but you have no idea how long you\'ve been going or when you\'ll arrive.',
       'When someone with ADHD says "this will take 20 minutes," they\'re not lying. They genuinely have no internal signal telling them it took 90 minutes last time. External tools like the ADHD Task Time Estimator act as a GPS replacement - using task type and distraction level to estimate the journey length from the outside, since the internal signal isn\'t reliable.',
     ],
-    whenToUse: 'Understanding time blindness is relevant whenever you are planning tasks, scheduling appointments, or trying to understand why estimates are consistently off. The ADHD Task Time Estimator on this site applies task-type and distraction-risk multipliers to adjust initial estimates for time blindness. The ADHD Break Calculator helps structure work sessions so time blindness doesn\'t derail a full workday.',
+    whenToUse: 'Understanding time blindness is relevant whenever you are planning tasks, scheduling appointments, or trying to understand why estimates are consistently off. The <a href="/health/adhd-task-time-estimator">ADHD Task Time Estimator</a> on this site applies task-type and distraction-risk multipliers to adjust initial estimates for time blindness. The <a href="/health/adhd-break-calculator">ADHD Break Calculator</a> helps structure work sessions so time blindness doesn\'t derail a full workday.',
     examples: {
       headers: ['Situation', 'What time blindness does', 'What to do instead'],
       rows: [
@@ -10480,7 +10551,7 @@ export const GLOSSARY_CONTENT: Record<string, GlossaryContent> = {
       { q: 'Is time blindness the same as poor time management?', a: 'No. Poor time management is a skill deficit that improves with practice and organisation strategies. Time blindness is a neurological difference in temporal processing caused by ADHD\'s executive function deficits. You can teach someone to use a calendar, but that doesn\'t fix the underlying inability to feel how time is passing.' },
       { q: 'Can time blindness be treated?', a: 'It can be managed but not fully corrected. Stimulant ADHD medications improve executive function broadly and reduce the severity of time blindness for many people. External scaffolding - visible clocks, countdown timers, structured schedules, and task estimators - compensates for the impaired internal time sense. Behavioral coaching on time-awareness habits also helps.' },
       { q: 'Does everyone with ADHD experience time blindness?', a: 'Time blindness is widely reported as one of the most consistent ADHD experiences, but severity varies considerably. Some adults with ADHD develop strong compensatory systems over decades that mask the underlying deficit. Others find it one of the most impairing features of their ADHD. It is not unique to any ADHD subtype.' },
-      { q: 'How is time blindness different from hyperfocus?', a: 'They are related but different. Time blindness is the inability to sense time passing, which makes estimates inaccurate. Hyperfocus is a state of intense absorption where time passes without awareness. During hyperfocus, time blindness is at its most extreme - hours can disappear. Outside of hyperfocus, time blindness still affects planning even when focus is not elevated.' },
+      { q: 'How is time blindness different from hyperfocus?', a: 'They are related but different. Time blindness is the inability to sense time passing, which makes estimates inaccurate. <a href="/glossary/hyperfocus">Hyperfocus</a> is a state of intense absorption where time passes without awareness. During hyperfocus, time blindness is at its most extreme - hours can disappear. Outside of hyperfocus, time blindness still affects planning even when focus is not elevated.' },
     ],
     quiz: {
       topic: 'time blindness',
