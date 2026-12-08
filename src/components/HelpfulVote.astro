@@ -85,15 +85,25 @@ const enabled = supabaseUrl && supabaseKey;
     return (await res.json() as number) ?? 0;
   }
 
-  (async () => {
-    const alreadyVoted = localStorage.getItem(storageKey) === '1';
+  const alreadyVoted = localStorage.getItem(storageKey) === '1';
+  renderCount(0, alreadyVoted);
+
+  const loadCount = async () => {
     try {
       const count = await fetchCount();
       renderCount(count, alreadyVoted);
     } catch {
-      renderCount(0, alreadyVoted);
+      /* silent */
     }
-  })();
+  };
+
+  if (document.readyState === 'complete') {
+    requestIdleCallback ? requestIdleCallback(loadCount) : setTimeout(loadCount, 0);
+  } else {
+    window.addEventListener('load', () => {
+      requestIdleCallback ? requestIdleCallback(loadCount) : setTimeout(loadCount, 0);
+    }, { once: true });
+  }
 
   upBtn.addEventListener('click', async () => {
     if (localStorage.getItem(storageKey) === '1') return;
