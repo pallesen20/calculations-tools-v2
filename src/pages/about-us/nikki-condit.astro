@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getReviewerTools } from '../../utils/getPages';
 
 const personSchema = {
   "@context": "https://schema.org",
@@ -95,9 +96,12 @@ const personSchema = {
   }
 };
 
-const tools = [
-  { href: '/baking/sourdough-calculator', icon: '🍞', title: 'Sourdough Calculator', desc: "Baker's percentages, hydration, and desired dough temperature in one tool." },
-];
+const tools = getReviewerTools('nikki').map(t => ({
+  href: t.path,
+  icon: t.icon,
+  title: t.title,
+  desc: t.short,
+}));
 ---
 
 <BaseLayout

@@ -44,7 +44,7 @@ export interface HealthToolMeta {
 
 const registry: Omit<PageMeta, 'url'>[] = []; // populated below
 
-type Entry = Omit<PageMeta, 'url'> & { path: string; icon?: string; short?: string; units?: string; featured?: boolean };
+type Entry = Omit<PageMeta, 'url'> & { path: string; icon?: string; short?: string; units?: string; featured?: boolean; reviewer?: string };
 
 export const TOP_CURRENCIES = ['USD','EUR','GBP','DKK','NOK','SEK','CHF','JPY','AUD','CAD','NZD','CNY','INR','HKD','SGD','BRL','MXN','KRW','MYR','THB','IDR','ZAR','TRY','PLN','CZK','HUF','ILS','PHP','RON','ISK'];
 
@@ -813,6 +813,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-19',
     icon: '🌱',
     short: 'Dev age by domain - gross, fine, language, social, cognitive',
+    reviewer: 'nikki',
   },
   {
     path: '/health/iep-goal-calculator',
@@ -823,6 +824,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-19',
     icon: '📋',
     short: 'Accuracy %, mastery streak & projected goal date',
+    reviewer: 'nikki',
   },
   {
     path: '/health/adhd-break-calculator',
@@ -833,6 +835,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-19',
     icon: '🧠',
     short: 'Focus blocks & breaks personalised for ADHD',
+    reviewer: 'nikki',
   },
   {
     path: '/health/adhd-task-time-estimator',
@@ -843,6 +846,7 @@ const entries: Entry[] = [
     lastmod: '2026-12-06',
     icon: '⏱️',
     short: 'Realistic task durations adjusted for time blindness',
+    reviewer: 'nikki',
   },
   {
     path: '/health/adhd-tax-calculator',
@@ -853,6 +857,7 @@ const entries: Entry[] = [
     lastmod: '2026-12-07',
     icon: '💸',
     short: 'Annual financial cost of ADHD symptoms',
+    reviewer: 'nikki',
   },
   {
     path: '/health/corrected-age-calculator',
@@ -863,6 +868,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-19',
     icon: '👶',
     short: 'Adjusted age, prematurity category & milestone guidance',
+    reviewer: 'nikki',
   },
   {
     path: '/health/dtt-data-calculator',
@@ -873,6 +879,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-19',
     icon: '🧩',
     short: 'Percent correct, mastery & prompt tracking for DTT',
+    reviewer: 'nikki',
   },
   {
     path: '/health/aba-behavior-rate-calculator',
@@ -883,6 +890,7 @@ const entries: Entry[] = [
     lastmod: '2026-11-18',
     icon: '📊',
     short: 'Frequency rate, duration % & latency recording',
+    reviewer: 'nikki',
   },
   {
     path: '/health/pregnancy-calculator',
@@ -2348,6 +2356,7 @@ entries.push(
     lastmod: '2026-11-17',
     icon: '🍞',
     short: "Baker's %, DDT, metric/imperial, recipe scale",
+    reviewer: 'nikki',
   },
 );
 
@@ -2652,6 +2661,19 @@ export function getCategoryCards(): CategoryCard[] {
     hubPath:   def.hubPath,
     toolCount: def.prefix ? entries.filter(e => e.path.startsWith(def.prefix!)).length : def.paths!.length,
   }));
+}
+
+export function getReviewerTools(reviewer: string): HealthToolMeta[] {
+  return entries
+    .filter(e => e.reviewer === reviewer)
+    .map(e => ({
+      path:        e.path,
+      title:       e.title.split(' - ')[0],
+      short:       e.short ?? '',
+      description: e.description,
+      icon:        e.icon ?? '',
+      group:       '',
+    }));
 }
 
 export function getFeaturedTools(): HealthToolMeta[] {
