@@ -141,8 +141,8 @@ const schema = {
                 ? <a href={crumb.url} class="breadcrumb-link">{crumb.name}</a>
                 : <span class="breadcrumb-current">{crumb.name}</span>
               }
+              {i < crumbs.length - 1 && <span class="breadcrumb-separator" aria-hidden="true">›</span>}
             </li>
-            {i < crumbs.length - 1 && <span class="breadcrumb-separator">›</span>}
           </>
         ))}
       </ol>

@@ -178,7 +178,7 @@ const iframeSnippet = embedUrl
               </div>
             </aside>
             <span class="author-credential">{_credential} - <a href="/editorial-standards" class="credential-link">Editorial standards</a></span>
-            <div class="author-tooltip" id="author-tooltip" role="tooltip" aria-hidden="true">
+            <div class="author-tooltip" id="author-tooltip" role="tooltip" aria-hidden="true" inert>
               <div class="at-header">
                 <img src={_displayPerson.image} width="52" height="52" alt={_displayPerson.name} class="at-photo" />
                 <div class="at-name-block">
@@ -272,12 +272,14 @@ const iframeSnippet = embedUrl
       (authorTooltip as HTMLElement).style.top = (r.bottom + 8) + 'px';
       (authorTooltip as HTMLElement).style.left = r.left + 'px';
       authorTooltip.classList.add('visible');
+      authorTooltip.removeAttribute('inert');
       authorTooltip.setAttribute('aria-hidden', 'false');
       clearTimeout(hideTimer);
     }
     function hideTooltip() {
       hideTimer = setTimeout(() => {
         authorTooltip.classList.remove('visible');
+        authorTooltip.setAttribute('inert', '');
         authorTooltip.setAttribute('aria-hidden', 'true');
       }, 150);
     }
