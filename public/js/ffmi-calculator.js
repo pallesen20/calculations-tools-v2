@@ -4,7 +4,7 @@ const FFMI_NORMS = {
     { max: 20,       label: 'Average',            cls: 'lbm-ffmi-average' },
     { max: 22,       label: 'Above average',      cls: 'lbm-ffmi-above'   },
     { max: 24,       label: 'Excellent',          cls: 'lbm-ffmi-excel'   },
-    { max: 26,       label: 'Superior',           cls: 'lbm-ffmi-super'   },
+    { max: 25,       label: 'Superior',           cls: 'lbm-ffmi-super'   },
     { max: Infinity, label: 'Near natural limit', cls: 'lbm-ffmi-super'   },
   ],
   female: [
@@ -93,8 +93,8 @@ document.addEventListener('DOMContentLoaded', () => {
     badge.className   = `lbm-card-badge ${cat.cls}`;
 
     const limitEl = document.getElementById('ffmi-limit-note');
-    if (sex === 'male' && ffmiN >= 25) {
-      limitEl.textContent = ffmiN >= 26
+    if (sex === 'male' && ffmiN >= 24) {
+      limitEl.textContent = ffmiN > 25
         ? `FFMI\u00a0${ffmiN.toFixed(1)} exceeds the Kouri\u00a01995 natural limit of\u00a025. All drug-free athletes in that study scored \u226425.`
         : `FFMI\u00a0${ffmiN.toFixed(1)} is approaching the Kouri\u00a01995 natural limit of\u00a025 for men.`;
       limitEl.classList.remove('hidden');

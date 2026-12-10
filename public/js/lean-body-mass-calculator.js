@@ -21,7 +21,7 @@ const FFMI_NORMS = {
     { max: 20, label: 'Average',             cls: 'lbm-ffmi-average' },
     { max: 22, label: 'Above average',       cls: 'lbm-ffmi-above'   },
     { max: 24, label: 'Excellent',           cls: 'lbm-ffmi-excel'   },
-    { max: 26, label: 'Superior',            cls: 'lbm-ffmi-super'   },
+    { max: 25, label: 'Superior',            cls: 'lbm-ffmi-super'   },
     { max: Infinity, label: 'Near natural limit', cls: 'lbm-ffmi-super' },
   ],
   female: [
