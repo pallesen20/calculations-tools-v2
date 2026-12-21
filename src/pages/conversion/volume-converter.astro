@@ -75,7 +75,7 @@ const schema = [
     "@type": "WebApplication",
     "name": "Volume Converter",
     "url": "https://calculations.tools/conversion/volume-converter",
-    "description": "Convert between metric and US customary volume units instantly. Supports milliliters, liters, fluid ounces, cups, tablespoons, teaspoons, pints, and gallons.",
+    "description": "Convert between metric and US customary volume units instantly. Supports milliliters, deciliters, liters, fluid ounces, cups, tablespoons, teaspoons, pints, and gallons.",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript",
@@ -110,15 +110,15 @@ const schema = [
 ---
 <CalculatorLayout
   title="Volume Converter"
-  metaTitle="Volume Converter | Convert ml, L, fl oz, Cups, Gallons"
-  description="Convert between milliliters, liters, fluid ounces, cups, tablespoons, teaspoons, pints, and gallons instantly. Free volume converter with quick-select conversions."
+  metaTitle="Volume Converter | ml, L, dl, fl oz, Cups, Gallons"
+  description="Convert between milliliters, deciliters (dl), liters, fluid ounces, cups, tablespoons, teaspoons, pints, and gallons instantly. Free volume converter with quick-select conversions."
   canonical="https://calculations.tools/conversion/volume-converter"
   tocItems={tocItems}
   embedSlug="volume-converter"
   schema={schema}
   sources={sources}
-  ogFormula="1 L = 1,000 ml = 33.814 fl oz = 4.227 cups = 0.264 gallons"
-  ogExample="500 ml = 0.5 L = 16.91 fl oz = 2.11 cups"
+  ogFormula="1 L = 10 dl = 1,000 ml = 33.814 fl oz = 4.227 cups = 0.264 gallons"
+  ogExample="1 cup = 2.37 dl = 236.6 ml = 8 fl oz"
 >
   <div slot="calculator">
     <section class="calculator-interface" id="vc-calculator">
@@ -167,20 +167,21 @@ const schema = [
     <div class="seo-container">
       <div class="answer-box">
         <div class="answer-box-label">Quick answer</div>
-        <p>This converter handles all common metric and US customary volume units: milliliters, liters, US fluid ounces, US cups, tablespoons, teaspoons, US pints, and US gallons. Enter a value, pick your units, and the result appears immediately. All conversions use the exact US customary definitions from NIST.</p>
+        <p>This converter handles all common metric and US customary volume units: milliliters, deciliters (dl), liters, US fluid ounces, US cups, tablespoons, teaspoons, US pints, and US gallons. Enter a value, pick your units, and the result appears immediately. All conversions use the exact US customary definitions from NIST.</p>
       </div>
       <div class="answer-box">
         <div class="answer-box-label">Key takeaways</div>
         <ul>
           <li>1 US fl oz = 29.5735 ml exactly (US definition; UK fl oz is 28.4131 ml).</li>
-          <li>1 US cup = 236.588 ml = 8 fl oz. 1 US gallon = 3,785.41 ml = 128 fl oz = 16 cups.</li>
+          <li>1 US cup = 236.588 ml = 2.366 dl = 8 fl oz. 1 US gallon = 3,785.41 ml = 128 fl oz = 16 cups.</li>
+          <li>1 dl = 100 ml exactly. 1 cup = 2.37 dl — the standard unit in Scandinavian recipes.</li>
           <li>1 tbsp = 3 tsp = 14.787 ml. 1 tsp = 4.929 ml.</li>
           <li>Quick mental check: 1 liter is about 33.8 fl oz or just over 2 US pints (32 fl oz).</li>
         </ul>
       </div>
       <SubPageCards parentPath="/conversion/volume-converter" heading="Specific volume converters" />
       <h2 id="how-to-use">How to use our volume converter</h2>
-      <p>Type a value in the input field, select the unit you are converting from, then select the unit you want. The result updates as you type. The swap button reverses the direction without retyping. Quick conversion buttons at the top jump straight to the most common pairs: <a href="/conversion/volume-converter/ml-to-fl-oz">ml to fl oz</a>, <a href="/conversion/volume-converter/fl-oz-to-ml">fl oz to ml</a>, <a href="/conversion/volume-converter/cup-to-ml">cups to ml</a>, and <a href="/conversion/volume-converter/l-to-gal">liters to gallons</a>.</p>
+      <p>Type a value in the input field, select the unit you are converting from, then select the unit you want. The result updates as you type. The swap button reverses the direction without retyping. Quick conversion buttons at the top jump straight to the most common pairs: <a href="/conversion/volume-converter/cup-to-dl">cups to dl</a>, <a href="/conversion/volume-converter/fl-oz-to-ml">fl oz to ml</a>, <a href="/conversion/volume-converter/cup-to-ml">cups to ml</a>, and <a href="/conversion/volume-converter/l-to-gal">liters to gallons</a>.</p>
       <p>All calculations run locally in your browser. No data is sent anywhere. Results use exact conversion factors from NIST and BIPM definitions.</p>
       <h2 id="metric">Metric volume units</h2>
       <p>The <a href="/glossary/metric-system">metric system</a> measures volume in liters, with the milliliter (one-thousandth of a liter) as the practical everyday unit. The liter is not an SI base unit - the SI base unit of volume is the cubic meter (1 m³ = 1,000 L) - but the liter is accepted by BIPM for use with SI. It is used in almost every country for beverages, medicine, cooking, and fuel.</p>
@@ -262,6 +263,8 @@ const schema = [
             <tr><td><a href="/conversion/volume-converter/gal-to-pint">Gallons to Pints</a></td><td>pints = gal × 8</td></tr>
             <tr><td><a href="/conversion/volume-converter/cup-to-fl-oz">Cups to Fluid Ounces</a></td><td>fl oz = cups × 8</td></tr>
             <tr><td><a href="/conversion/volume-converter/fl-oz-to-cup">Fluid Ounces to Cups</a></td><td>cups = fl oz ÷ 8</td></tr>
+            <tr><td><a href="/conversion/volume-converter/cup-to-dl">Cups to Deciliters</a></td><td>dl = cups × 2.36588</td></tr>
+            <tr><td><a href="/conversion/volume-converter/dl-to-cup">Deciliters to Cups</a></td><td>cups = dl × 0.422675</td></tr>
           </tbody>
         </table>
       </div>
@@ -293,6 +296,16 @@ const schema = [
         <li>4 cups to ml: 946.4 ml (nearly 1 liter)</li>
       </ul>
       <p class="also-see"><strong>Also see:</strong> <a href="/conversion/volume-converter/cup-to-ml">cups to ml</a> and <a href="/conversion/volume-converter/ml-to-cup">ml to cups</a>.</p>
+      <h3>Cups and deciliters</h3>
+      <p>1 US cup = 2.36588 dl. The deciliter is the standard recipe unit across Scandinavia — Danish, Swedish, Norwegian, and Finnish cookbooks almost always list quantities in dl. If you're adapting a Nordic recipe for US measuring cups, multiply dl by 0.422675 (or divide by 2.366).</p>
+      <ul>
+        <li>1/2 cup to dl: 1.183 dl</li>
+        <li>1 cup to dl: 2.366 dl (often rounded to 2.4 dl)</li>
+        <li>2 cups to dl: 4.732 dl</li>
+        <li>1 dl to cups: 0.4227 cups (just under 1/2 cup)</li>
+        <li>5 dl to cups: 2.113 cups (just over 2 cups)</li>
+      </ul>
+      <p class="also-see"><strong>Also see:</strong> <a href="/conversion/volume-converter/cup-to-dl">cups to dl</a> and <a href="/conversion/volume-converter/dl-to-cup">dl to cups</a>.</p>
       <h2 id="reference">Quick reference table for volume conversions</h2>
       <p>The table below covers the most common volume conversions. Each row gives the exact multiplication factor and a worked numeric example.</p>
       <div class="responsive-table">
@@ -308,6 +321,8 @@ const schema = [
             <tr><td>L</td><td>fl oz</td><td>33.814</td><td>1 L × 33.814 = 33.8 fl oz</td></tr>
             <tr><td>L</td><td>gal</td><td>0.264172</td><td>3.785 L × 0.264 = 1 gal</td></tr>
             <tr><td>gal</td><td>L</td><td>3.78541</td><td>1 gal × 3.785 = 3.785 L</td></tr>
+            <tr><td>cup</td><td>dl</td><td>2.36588</td><td>1 cup × 2.366 = 2.366 dl</td></tr>
+            <tr><td>dl</td><td>cup</td><td>0.422675</td><td>5 dl × 0.4227 = 2.113 cups</td></tr>
             <tr><td>cup</td><td>ml</td><td>236.588</td><td>2 cups × 236.6 = 473.2 ml</td></tr>
             <tr><td>tbsp</td><td>ml</td><td>14.7868</td><td>4 tbsp × 14.79 = 59.1 ml</td></tr>
             <tr><td>tsp</td><td>ml</td><td>4.92892</td><td>1 tsp × 4.93 = 4.93 ml</td></tr>
@@ -337,6 +352,8 @@ const schema = [
       <p>There are 16 US cups in 1 US gallon. The full US customary liquid hierarchy is: 1 gallon = 4 quarts = 8 pints = 16 cups = 32 gills = 128 fluid ounces = 3,785.41 ml.</p>
       <h3>What is the difference between a US fluid ounce and a UK fluid ounce?</h3>
       <p>A US fluid ounce is 29.5735 ml. A UK (imperial) fluid ounce is 28.4131 ml. The difference is about 4%. This matters when comparing UK and US product labels or following recipes from different countries. The UK has largely moved to metric for most purposes, so "fl oz" on a UK label is relatively rare today.</p>
+      <h3>What is a deciliter and where is it used?</h3>
+      <p>A deciliter (dl) is 100 ml, or one-tenth of a liter. It's the standard volume unit in Scandinavian recipes — cookbooks from Denmark, Sweden, Norway, and Finland list ingredients in dl rather than cups or ml. If a Nordic recipe calls for 2 dl of milk, that's 200 ml or just under 1 US cup (0.845 cups). This converter includes dl so you can adapt those recipes without manual calculation.</p>
       <QuizBlock
         topic="volume conversion"
         questions={quizQuestions}

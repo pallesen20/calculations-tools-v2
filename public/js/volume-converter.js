@@ -1,5 +1,6 @@
 const UNITS = {
   ml:     { label: 'Milliliter',    abbr: 'ml',      factor: 1 },
+  dl:     { label: 'Deciliter',     abbr: 'dl',       factor: 0.01 },
   L:      { label: 'Liter',         abbr: 'L',        factor: 0.001 },
   fl_oz:  { label: 'Fluid Ounce',   abbr: 'fl oz',    factor: 0.033814 },
   cup:    { label: 'Cup',           abbr: 'cups',     factor: 0.00422675 },
@@ -10,10 +11,10 @@ const UNITS = {
 };
 
 const QUICK = [
-  { from: 'ml',    to: 'L',      label: 'ML → L' },
-  { from: 'fl_oz', to: 'ml',     label: 'FL OZ → ML' },
-  { from: 'cup',   to: 'ml',     label: 'CUPS → ML' },
-  { from: 'L',     to: 'gallon', label: 'L → GAL' },
+  { from: 'cup',   to: 'dl',     label: 'cups → dl' },
+  { from: 'fl_oz', to: 'ml',     label: 'fl oz → ml' },
+  { from: 'cup',   to: 'ml',     label: 'cups → ml' },
+  { from: 'L',     to: 'gallon', label: 'L → gallon' },
 ];
 
 function convert(value, from, to) {
@@ -45,7 +46,7 @@ function renderCommon(fromKey) {
   const value = parseFloat(document.getElementById('vc-value').value.replace(',', '.')) || 1;
   const rows = Object.entries(UNITS)
     .filter(([k]) => k !== fromKey)
-    .slice(0, 7)
+    .slice(0, 8)
     .map(([k, u]) => {
       const result = convert(value, fromKey, k);
       return `
