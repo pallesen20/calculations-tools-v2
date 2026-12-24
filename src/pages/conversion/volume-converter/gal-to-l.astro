@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert gallons to liters' },
   { id: 'reverse',         label: 'How to convert liters to gallons' },
   { id: 'reference-table', label: 'Gallons to liters reference table' },
+  { id: 'when-to-use',     label: 'When to convert gallons to liters' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert gallons to liters?</h2>
       <p>Multiply the number of US gallons by 3.78541. The US liquid gallon is defined exactly as 231 cubic inches, which equals 3.785411784 liters (rounded to 3.78541 for practical use).</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 gal = 3.785 L. 2 gal = 7.571 L. 5 gal = 18.927 L. 10 gal = 37.854 L. 20 gal = 75.708 L. 50 gal = 189.271 L. 100 gal = 378.541 L.</p>
+      <p>Here's a quick example: 1 gal = 3.785 L. 2 gal = 7.571 L. 5 gal = 18.927 L. 10 gal = 37.854 L. 20 gal = 75.708 L. 50 gal = 189.271 L. 100 gal = 378.541 L.</p>
       <h2 id="reverse">How do you convert liters to gallons?</h2>
       <p class="also-see">Multiply liters by 0.264172. See the dedicated <a href="/conversion/volume-converter/l-to-gal">liters to gallons converter</a> for a liters-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 10 L = 2.642 gal. 20 L = 5.283 gal. 40 L = 10.567 gal. 100 L = 26.417 gal.</p>
+      <p>Here's a quick example: 10 L = 2.642 gal. 20 L = 5.283 gal. 40 L = 10.567 gal. 100 L = 26.417 gal.</p>
       <h2 id="reference-table">Gallons to liters reference table</h2>
       <p>Standard US gallon values converted to liters, with practical reference contexts:</p>
       <div class="responsive-table">
@@ -131,6 +132,12 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <p>Fuel economy comparisons between US mpg and European L/100km specs require knowing the gallon-to-liter relationship first. Without this conversion, the two fuel economy numbers simply cannot be compared.</p>
+      <h2 id="when-to-use">When do you convert gallons to liters?</h2>
+      <p>Gallons to liters is the most common fuel and large-volume conversion between US and metric systems. US gas prices and fuel economy figures are always per gallon; international equivalents use liters. Converting is unavoidable when comparing vehicles or fuel costs across markets.</p>
+      <p>Pool and tank maintenance uses this direction constantly. Pool chemical dosing charts often specify liters regardless of pool volume, so knowing your 10,000-gallon pool is about 37,854 liters is a prerequisite for correct chemical dosing.</p>
+      <p>When I look at fuel efficiency numbers from European car specs or international auto reviews, every figure is in liters per 100 km. Converting the US mpg equivalent requires gallons to liters as the first step, and I do it every time I compare vehicles across markets.</p>
       <h2 id="faq">FAQs about US gallons to liters conversion</h2>
       <h3>How many liters is 1 gallon?</h3>
       <p>1 US gallon equals 3.78541 liters. The UK imperial gallon is larger at 4.546 liters. This converter uses US liquid gallons - the standard in North America.</p>

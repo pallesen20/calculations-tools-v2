@@ -136,11 +136,11 @@ const schema = [
       <p>Multiply knots by 1.852. This factor is exact, not approximate: one nautical mile equals exactly 1,852 meters by international definition (BIPM, 1929), so the conversion is 1,852 meters ÷ 1,000 meters per kilometer = 1.852 km per nautical mile, giving 1.852 kph per knot.</p>
       <p>Kph, kmh, and km/h are all the same unit - use whichever abbreviation your chart or app uses.</p>
       <Formula expr={f.knotsToKmh} />
-      <p>Worked examples: 10 knots = 18.52 km/h. 30 knots = 55.56 km/h. 490 knots = 907.5 km/h (typical commercial airliner cruise).</p>
+      <p>Here's a quick example: 10 knots = 18.52 km/h. 30 knots = 55.56 km/h. 490 knots = 907.5 km/h (typical commercial airliner cruise).</p>
       <h2 id="reverse">How do you convert km/h to knots?</h2>
       <p>Divide kph by 1.852. The reciprocal factor is 0.539957 - multiply kph by this to get knots. European weather forecasts often give wind speeds in km/h (kph), while aviation and marine instruments read in knots. This conversion is needed whenever you cross between the two systems.</p>
       <Formula expr={f.kmhToKnots} />
-      <p>Worked examples: 100 km/h = 54.00 knots. 200 km/h = 107.99 knots. 900 km/h = 485.96 knots.</p>
+      <p>Here's a quick example: 100 km/h = 54.00 knots. 200 km/h = 107.99 knots. 900 km/h = 485.96 knots.</p>
       <h2 id="beaufort">Beaufort wind scale in knots and km/h</h2>
       <p>The Beaufort scale is the universal standard for describing wind force at sea and in weather reports, defined by the World Meteorological Organization (WMO). Each force number maps to a knots range, with a km/h equivalent. European weather services routinely publish Beaufort force alongside km/h readings.</p>
       <div class="responsive-table">
@@ -177,6 +177,9 @@ const schema = [
         <li><strong>Wind energy assessments</strong> - Offshore wind resource data from meteorological buoys comes in knots; turbine manufacturers specify cut-in and rated wind speeds in km/h.</li>
         <li><strong>Aviation training</strong> - Student pilots from metric-system countries often need to relate knots to the km/h wind speeds they grew up with.</li>
       </ul>
+      
+      <p>Marine and aviation charting uses nautical miles and knots. Road-speed context always uses km/h. When explaining vessel or aircraft speed to non-sailors or non-pilots, knots-to-km/h is the first conversion I do.</p>
+      <p>Offshore sailing weather forecasts and marine weather reports give wind speeds in knots. When I try to visualize what a 20-knot forecast wind actually feels like, converting to km/h helps: 20 knots is about 37 km/h, which is a noticeable breeze anyone on land can relate to.</p>
       <h2 id="faq">FAQs about converting between knots and km/h</h2>
       <h3>How many km/h is 1 knot?</h3>
       <p>1 knot = 1.852 km/h exactly. A nautical mile is defined as exactly 1,852 meters by the International Bureau of Weights and Measures, so dividing by 1,000 meters per kilometer gives 1.852 - no rounding involved.</p>

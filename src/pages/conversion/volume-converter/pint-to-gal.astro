@@ -11,6 +11,7 @@ const tocItems = [
   { id: 'how-to-use',      label: 'How to use this converter' },
   { id: 'formula',         label: 'How to convert pints to gallons' },
   { id: 'reference-table', label: 'Pints to gallons reference table' },
+  { id: 'when-to-use',     label: 'When to convert pints to gallons' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -105,7 +106,7 @@ const schema = [
       <h2 id="formula">How do you convert pints to gallons?</h2>
       <p>Divide the number of pints by 8. The US customary system defines this exactly: 1 gallon = 4 quarts = 8 pints = 16 cups = 128 fluid ounces. All these are whole-number relationships.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 pt = 0.125 gal. 2 pt = 0.25 gal. 4 pt = 0.5 gal. 8 pt = 1 gal. 16 pt = 2 gal. 24 pt = 3 gal. 40 pt = 5 gal.</p>
+      <p>Example calculation: 1 pt = 0.125 gal. 2 pt = 0.25 gal. 4 pt = 0.5 gal. 8 pt = 1 gal. 16 pt = 2 gal. 24 pt = 3 gal. 40 pt = 5 gal.</p>
       <h2 id="reference-table">Pints to gallons reference table</h2>
       <div class="responsive-table">
         <table>
@@ -125,6 +126,12 @@ const schema = [
         </table>
       </div>
       <p class="also-see"><strong>US vs UK pints and gallons:</strong> A UK pint = 568.3 ml; a US pint = 473.2 ml. A UK gallon = 8 UK pints = 4.546 L; a US gallon = 8 US pints = 3.785 L. If a UK source says "8 pints to a gallon," that is still true - but both values are larger than US equivalents. This converter uses US measurements throughout.</p>
+      
+      <p>When a recipe scales to serve a large group and each serving is 1 pint, converting to gallons tells me how big a container to buy or borrow. 20 servings at 1 pint each is 2.5 gallons.</p>
+      <h2 id="when-to-use">When do you convert pints to gallons?</h2>
+      <p>Pints-to-gallons comes up when you're aggregating or tracking consumption rather than dispensing. A brewery tracking keg output in pints needs the gallon equivalent for wholesale pricing and ingredient ordering.</p>
+      <p>Recipe scaling from single-batch to catering quantities moves in this direction too. A recipe yielding 2 pints per batch needs a quick gallon equivalent when you're planning how many batches cover a 10-gallon need.</p>
+      <p>When I plan large-format batch drinks - lemonade for a party, say - I count how many pint servings I need and convert up to gallons. That gallon number tells me how big a vessel to buy or borrow before I start cooking.</p>
       <h2 id="faq">FAQs about pints to gallons</h2>
       <h3>How many pints is 1 gallon?</h3>
       <p>1 US gallon equals exactly 8 US pints. This is part of the US customary system: 1 gal = 4 qts = 8 pts = 16 cups = 128 fl oz.</p>

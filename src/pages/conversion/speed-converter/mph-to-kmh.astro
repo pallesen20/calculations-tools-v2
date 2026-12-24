@@ -134,12 +134,12 @@ const schema = [
       <h2 id="formula">How do you convert mph to km/h?</h2>
       <p>Multiply miles per hour by 1.609344. This factor is exact: one international mile is defined as exactly 1,609.344 meters, agreed upon in the International Yard and Pound Agreement of 1959 (signed by the US, UK, Canada, Australia, New Zealand, and South Africa). There is no rounding - the conversion is perfectly precise.</p>
       <Formula expr={f.mphToKph} />
-      <p>Worked examples: 30 mph = 48.28 km/h. 70 mph = 112.65 km/h. 100 mph = 160.93 km/h.</p>
+      <p>Here's a quick example: 30 mph = 48.28 km/h. 70 mph = 112.65 km/h. 100 mph = 160.93 km/h.</p>
       <p>Mental shortcut: multiply by 8 and divide by 5 (since 1.609344 ≈ 8/5). For 50 mph: 50 × 8 = 400, ÷ 5 = 80 km/h. Exact answer: 80.47 km/h - the 8/5 shortcut is within 0.03%.</p>
       <h2 id="reverse">How do you convert km/h to mph?</h2>
       <p>Divide km/h by 1.609344, or multiply by 0.621371. The <a href="/conversion/speed-converter">speed converter hub</a> handles all units simultaneously if you need more than just this pair. The reverse factor 0.621371 is the reciprocal of 1.609344 and is equally exact.</p>
       <Formula expr={f.kphToMph} />
-      <p>Worked examples: 50 km/h = 31.07 mph. 100 km/h = 62.14 mph. 130 km/h = 80.78 mph.</p>
+      <p>Here's a quick example: 50 km/h = 31.07 mph. 100 km/h = 62.14 mph. 130 km/h = 80.78 mph.</p>
       <p>Mental shortcut: multiply km/h by 0.6 for a rough estimate (2.5% low). For 100 km/h: 100 × 0.6 = 60 mph (actual 62.14 mph). Better: halve the km/h and add 12%.</p>
       <h2 id="reference-table">mph to km/h reference table</h2>
       <p>Common speed values converted using the exact factor 1.609344, rounded to two decimal places.</p>
@@ -175,6 +175,9 @@ const schema = [
         <li><strong>Cycling and fitness</strong> - GPS devices often switch units by region; converting pace between mph and km/h is routine for athletes who travel.</li>
         <li><strong>Importing vehicles</strong> - speedometers may show mph on a km/h road network, requiring a mental offset on every reading.</li>
       </ul>
+      
+      <p>US vehicle speedometers are in mph; European speed limits are in km/h. When renting a car in Europe or reading a road sign, I do this conversion to stay within the limit without guessing.</p>
+      <p>US road speed limits are always in mph, but when I'm planning an international drive or reviewing European road safety data, km/h is the standard unit. A 65 mph highway converts to roughly 105 km/h - within the common European limit range, which helps calibrate expectations before the trip.</p>
       <h2 id="faq">FAQs about converting mph to km/h</h2>
       <h3>What is the difference between mph and km/h?</h3>
       <p>mph (miles per hour) and km/h (kilometers per hour) measure the same thing - speed - but in different units. One mile = 1.609344 km, so 1 mph = 1.609344 km/h. A speed expressed in km/h is always a larger number than the same speed in mph. The 70 mph UK motorway limit is 112.65 km/h; the 130 km/h French motorway limit is 80.78 mph.</p>

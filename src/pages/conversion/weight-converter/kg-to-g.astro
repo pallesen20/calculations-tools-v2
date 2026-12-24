@@ -107,12 +107,12 @@ const schema = [
       <h2 id="formula">How do you convert kilograms to grams?</h2>
       <p>Multiply kilograms by 1000. The prefix "kilo" in the SI system means exactly 1000, so 1 kilogram = 1000 grams by definition. There is no rounding involved.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0.1 kg = 100 g. 0.25 kg = 250 g. 0.5 kg = 500 g. 1 kg = 1000 g. 1.5 kg = 1500 g. 2 kg = 2000 g. 5 kg = 5000 g.</p>
+      <p>Example calculation: 0.1 kg = 100 g. 0.25 kg = 250 g. 0.5 kg = 500 g. 1 kg = 1000 g. 1.5 kg = 1500 g. 2 kg = 2000 g. 5 kg = 5000 g.</p>
       <p>Shortcut: to convert kg to g, just move the decimal point three places to the right. For 1.75 kg: move decimal → 1750 g.</p>
       <h2 id="reverse">How do you convert grams to kilograms?</h2>
       <p class="also-see">Divide grams by 1000 (move the decimal point three places to the left). See the dedicated <a href="/conversion/weight-converter/g-to-kg">grams to kilograms converter</a> for a grams-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 250 g = 0.25 kg. 500 g = 0.5 kg. 750 g = 0.75 kg. 1500 g = 1.5 kg.</p>
+      <p>Example calculation: 250 g = 0.25 kg. 500 g = 0.5 kg. 750 g = 0.75 kg. 1500 g = 1.5 kg.</p>
       <h2 id="reference-table">Kilograms to grams reference table</h2>
       <p>Common weight values converted using the exact factor of 1000 g/kg:</p>
       <div class="responsive-table">
@@ -135,14 +135,16 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <h2 id="when-to-use">When do you need to convert kg to grams?</h2>
-      <p>This conversion is common when working with scales or recipes that use grams but quantities are specified in kilograms, or when entering data into systems that require a single unit:</p>
+      <h2 id="when-to-use">When do you need to convert kilograms to grams?</h2>
+      <p>Kg to grams is the portioning direction - you have a bulk or packaged quantity in kg and need to know the gram equivalent to measure, divide, or calculate a per-gram amount:</p>
       <ul>
-        <li><strong>Cooking and baking</strong> - precision recipes specify flour, sugar, and butter in grams; bulk quantities are purchased in kg.</li>
-        <li><strong>Chemistry and lab</strong> - reagent amounts listed in kg need to be converted to g for analytical balances.</li>
-        <li><strong>Nutritional data</strong> - daily intake values are in grams; food quantities may be listed in kg.</li>
-        <li><strong>Shipping</strong> - parcel weight systems often require a single unit; converting kg to g is needed when the API or form expects grams.</li>
+        <li><strong>Precision baking and cooking</strong> - a 1.5 kg bag of flour is the standard package; recipes call for ingredients in grams, so you convert the bag weight to 1500 g to know how many batches it covers.</li>
+        <li><strong>Lab reagent dispensing</strong> - chemicals are ordered in 2.5 kg bulk containers; experiments require precise gram-level amounts on an analytical balance, so you work in grams throughout.</li>
+        <li><strong>Nutritional labeling</strong> - a food product is sold by the kg; caloric content and macronutrient data is published per 100 g, so you calculate your serving weight in grams first.</li>
+        <li><strong>Pharmaceutical and supplement dosing</strong> - an active ingredient is supplied in a 1 kg bulk pack; individual doses are in mg or g, requiring you to understand the full batch in gram terms before dividing.</li>
+        <li><strong>Pet feeding and livestock</strong> - a 10 kg bag of feed is the standard; daily allowance is listed in grams per body weight kg, so you calculate total daily grams and understand how many days the bag lasts.</li>
       </ul>
+      <p>I find kg-to-g is the conversion I reach for when precision matters more than convenience. A recipe might list 0.75 kg of bread flour, but once I'm scaling a recipe down or up, thinking in grams makes the arithmetic straightforward and the measurement accurate.</p>
       <h2 id="faq">FAQs about converting kilos to grams</h2>
       <h3>How many grams is 1 kg?</h3>
       <p>Exactly 1000 grams. The SI prefix "kilo" means 1000, so this is a definition - not an approximation. 1 kilogram = 1000 grams = 1,000,000 milligrams.</p>

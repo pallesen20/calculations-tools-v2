@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert tablespoons to ml' },
   { id: 'reverse',         label: 'How to convert ml to tablespoons' },
   { id: 'reference-table', label: 'Tablespoons to ml reference table' },
+  { id: 'when-to-use',     label: 'When to convert tablespoons to ml' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert tablespoons to ml?</h2>
       <p>Multiply the number of tablespoons by 14.7868. The US tablespoon is defined as exactly 1/2 US fluid ounce = 29.5735/2 = 14.7868 ml. For practical cooking, rounding to 15 ml per tablespoon is widely accepted and introduces less than 2% error.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 tbsp = 14.79 ml. 2 tbsp = 29.57 ml. 3 tbsp = 44.36 ml. 4 tbsp = 59.15 ml. 8 tbsp = 118.3 ml (1/2 cup). 16 tbsp = 236.6 ml (1 cup).</p>
+      <p>Here's a quick example: 1 tbsp = 14.79 ml. 2 tbsp = 29.57 ml. 3 tbsp = 44.36 ml. 4 tbsp = 59.15 ml. 8 tbsp = 118.3 ml (1/2 cup). 16 tbsp = 236.6 ml (1 cup).</p>
       <h2 id="reverse">How do you convert ml to tablespoons?</h2>
       <p class="also-see">Divide milliliters by 14.7868. See the dedicated <a href="/conversion/volume-converter/ml-to-tbsp">ml to tablespoons converter</a> for a ml-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 15 ml = 1.01 tbsp. 30 ml = 2.03 tbsp. 45 ml = 3.04 tbsp. 60 ml = 4.06 tbsp.</p>
+      <p>Here's a quick example: 15 ml = 1.01 tbsp. 30 ml = 2.03 tbsp. 45 ml = 3.04 tbsp. 60 ml = 4.06 tbsp.</p>
       <h2 id="reference-table">Tablespoons to ml reference table</h2>
       <p>Tablespoon values converted to ml, with cup fraction equivalents for recipe scaling:</p>
       <div class="responsive-table">
@@ -132,6 +133,12 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <p>Home cooking measures use tablespoons for small liquid volumes. When a recipe asks for a tablespoon of a syrup that only shows ml on its label, converting tbsp to ml tells me exactly how much to pour.</p>
+      <h2 id="when-to-use">When do you convert tablespoons to milliliters?</h2>
+      <p>Tablespoons to milliliters is the most common cooking unit bridge between US and metric recipes. International recipes - especially from Europe and Asia - specify liquids in ml, while US measuring sets use tablespoons and teaspoons.</p>
+      <p>Liquid medication administration is another key context. Children's OTC doses are often specified in ml on the packaging, but household measuring tools are tablespoons. A tablespoon is approximately 15 ml - close enough for most recipes, exact enough for most OTC medications.</p>
+      <p>When I follow UK baking blogs or Japanese cooking videos, nearly every liquid is in ml. Converting 30 ml of soy sauce to 2 tablespoons makes the recipe practical for a US kitchen without needing a separate ml-calibrated measuring cup.</p>
       <h2 id="faq">FAQs about converting tbsp to ml</h2>
       <h3>How many ml is 1 tablespoon?</h3>
       <p>1 US tablespoon equals 14.787 ml. Most cookbooks round this to 15 ml for simplicity. For baking and medicine, use the exact value. For everyday cooking, 15 ml works fine.</p>

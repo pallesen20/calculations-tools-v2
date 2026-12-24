@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert oz to ml' },
   { id: 'reverse',         label: 'How to convert ml to oz' },
   { id: 'reference-table', label: 'oz to ml reference table' },
+  { id: 'when-to-use',     label: 'When to convert fluid ounces to ml' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert oz to ml?</h2>
       <p>Multiply the number of fluid ounces by 29.5735. This is the exact US customary definition: 1 US fl oz = 29.5735 ml. When you see "oz" in a beverage or liquid recipe, it always means fluid ounce, not the weight unit.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 oz = 29.57 ml. 2 oz = 59.15 ml. 4 oz = 118.3 ml. 8 oz = 236.6 ml. 12 oz = 354.9 ml. 16 oz = 473.2 ml. 32 oz = 946.4 ml.</p>
+      <p>Example calculation: 1 oz = 29.57 ml. 2 oz = 59.15 ml. 4 oz = 118.3 ml. 8 oz = 236.6 ml. 12 oz = 354.9 ml. 16 oz = 473.2 ml. 32 oz = 946.4 ml.</p>
       <h2 id="reverse">How do you convert ml to oz?</h2>
       <p class="also-see">Multiply milliliters by 0.033814. See the dedicated <a href="/conversion/volume-converter/ml-to-oz">ml to oz converter</a> for a ml-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 100 ml = 3.38 oz. 250 ml = 8.45 oz. 500 ml = 16.91 oz. 1,000 ml = 33.81 oz.</p>
+      <p>Example calculation: 100 ml = 3.38 oz. 250 ml = 8.45 oz. 500 ml = 16.91 oz. 1,000 ml = 33.81 oz.</p>
       <h2 id="reference-table">Ounces to milliliters reference table</h2>
       <p>Standard oz values converted to ml, covering common beverage sizes and recipe measurements:</p>
       <div class="responsive-table">
@@ -133,6 +134,12 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <p>US food products list fluid content in fl oz. When comparing to international nutrition data or following a European recipe, oz to ml is the first step to get onto a common scale.</p>
+      <h2 id="when-to-use">When do you convert fluid ounces to milliliters?</h2>
+      <p>Fluid ounces to milliliters is the conversion you need when a US-sized recipe or product needs to work in a metric context. Cocktail recipes written in fl oz need ml equivalents for bartenders in metric countries or for precise measuring with a graduated cylinder.</p>
+      <p>Product formulation and cosmetics also move in this direction. Fragrances and serums formulated in fl oz need ml values for EU labeling, metric ingredient sourcing, and production scaling.</p>
+      <p>When I follow American cocktail recipes, the fl oz measurements need to become ml if I'm using a metric jigger set. 1.5 fl oz is 44.4 ml - close enough to 45 ml that I use 45 ml every time, and the difference in a mixed drink is undetectable.</p>
       <h2 id="faq">FAQs about converting oz to ml</h2>
       <h3>How many ml is 1 oz?</h3>
       <p>1 US fluid ounce equals 29.5735 ml. Quick reference: 1 oz is about 30 ml. For the TSA travel limit: 3.4 oz = 100 ml.</p>

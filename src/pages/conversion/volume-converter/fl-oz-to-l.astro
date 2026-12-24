@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert fl oz to liters' },
   { id: 'reverse',         label: 'How to convert liters to fl oz' },
   { id: 'reference-table', label: 'fl oz to liters reference table' },
+  { id: 'when-to-use',     label: 'When to convert fl oz to liters' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert fl oz to liters?</h2>
       <p>Multiply the number of US fluid ounces by 0.0295735. This is 1 fl oz expressed as a fraction of a liter: 1 fl oz = 29.5735 ml = 0.0295735 L exactly.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 8 fl oz = 0.237 L. 12 fl oz = 0.355 L. 16 fl oz = 0.473 L. 24 fl oz = 0.710 L. 32 fl oz = 0.946 L. 64 fl oz = 1.893 L. 128 fl oz = 3.785 L (1 gallon).</p>
+      <p>Example calculation: 8 fl oz = 0.237 L. 12 fl oz = 0.355 L. 16 fl oz = 0.473 L. 24 fl oz = 0.710 L. 32 fl oz = 0.946 L. 64 fl oz = 1.893 L. 128 fl oz = 3.785 L (1 gallon).</p>
       <h2 id="reverse">How do you convert liters to fl oz?</h2>
       <p class="also-see">Multiply liters by 33.814. See the dedicated <a href="/conversion/volume-converter/l-to-fl-oz">liters to fl oz converter</a> for a liters-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 0.5 L = 16.91 fl oz. 1 L = 33.81 fl oz. 1.5 L = 50.72 fl oz. 2 L = 67.63 fl oz.</p>
+      <p>Example calculation: 0.5 L = 16.91 fl oz. 1 L = 33.81 fl oz. 1.5 L = 50.72 fl oz. 2 L = 67.63 fl oz.</p>
       <h2 id="reference-table">Fluid ounces to liters reference table</h2>
       <p>Standard fl oz values converted to liters - from shot glass to gallon:</p>
       <div class="responsive-table">
@@ -131,6 +132,12 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <p>Large beverage containers like jugs and dispensers are sold in fl oz in the US but liters internationally. When comparing prices or specs across markets, converting fl oz to liters puts both on the same scale.</p>
+      <h2 id="when-to-use">When do you convert fluid ounces to liters?</h2>
+      <p>Fluid ounces to liters is the bridge when you're comparing US product sizes to metric equivalents. A 32 fl oz bottle at a US store is about 0.95 liters - nearly a liter, but not quite. That gap matters when matching a purchase to a metric recipe quantity.</p>
+      <p>Health and nutrition contexts also drive this conversion. Daily fluid intake recommendations from international health bodies use liters; US measurements from food labels and restaurant portions use fl oz. Converting aligns the two systems.</p>
+      <p>I do this when comparing prices on beverages and cleaning products. A 64 fl oz jug at one price versus a 2-liter at another - converting both to liters makes the cost-per-liter comparison fair and fast.</p>
       <h2 id="faq">FAQs about fl oz to liters conversion</h2>
       <h3>How many liters is 16 fl oz?</h3>
       <p>16 US fl oz equals 0.473 liters. 16 × 0.0295735 = 0.473 L. This is 1 US pint and a common large cup size in cafes.</p>

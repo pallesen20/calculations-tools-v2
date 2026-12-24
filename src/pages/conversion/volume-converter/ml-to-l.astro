@@ -107,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert milliliters to liters?</h2>
       <p>Divide the number of milliliters by 1,000. This is exact - no approximation involved. The liter and milliliter are both SI units, and the prefix "milli" means exactly 10⁻³.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 100 ml = 0.1 L. 250 ml = 0.25 L. 500 ml = 0.5 L. 750 ml = 0.75 L. 1,000 ml = 1 L. 1,500 ml = 1.5 L. 2,000 ml = 2 L.</p>
+      <p>Example calculation: 100 ml = 0.1 L. 250 ml = 0.25 L. 500 ml = 0.5 L. 750 ml = 0.75 L. 1,000 ml = 1 L. 1,500 ml = 1.5 L. 2,000 ml = 2 L.</p>
       <h2 id="reverse">How do you convert liters to milliliters?</h2>
       <p class="also-see">Multiply liters by 1,000. See the dedicated <a href="/conversion/volume-converter/l-to-ml">liters to milliliters converter</a> for a liters-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 0.25 L = 250 ml. 0.5 L = 500 ml. 1 L = 1,000 ml. 2 L = 2,000 ml.</p>
+      <p>Example calculation: 0.25 L = 250 ml. 0.5 L = 500 ml. 1 L = 1,000 ml. 2 L = 2,000 ml.</p>
       <h2 id="reference-table">Milliliters to liters reference table</h2>
       <p>Common bottle, container, and recipe volumes converted from ml to liters:</p>
       <div class="responsive-table">
@@ -134,14 +134,16 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <h2 id="when-to-use">When do you need to convert ml to liters?</h2>
-      <p>This conversion comes up most often in cooking, nutrition labeling, medicine, and when comparing product sizes. Common scenarios:</p>
+      <h2 id="when-to-use">When do you need to convert milliliters to liters?</h2>
+      <p>Milliliters to liters is the aggregation direction - you have individual ml measurements and need to understand them as a liter total for reporting, goal-tracking, or comparison:</p>
       <ul>
-        <li><strong>Recipes</strong> - metric recipes sometimes list liquids in ml while containers are labeled in liters.</li>
-        <li><strong>Nutrition labels</strong> - serving sizes on packaging are often in ml, while daily intake recommendations are in liters.</li>
-        <li><strong>Medicine</strong> - oral liquids are measured in ml; infusion rates in clinical contexts use L/hour.</li>
-        <li><strong>Science</strong> - lab measurements are often in ml, while larger processes work in liters.</li>
+        <li><strong>Daily fluid intake tracking</strong> - you drink 500 ml (water bottle), 250 ml (glass), 350 ml (coffee), 400 ml (juice); converting the daily total to liters is how most health guidelines and hydration apps express recommendations ("drink 2 L per day").</li>
+        <li><strong>Aquarium and pond dosing</strong> - you measured the tank volume as 180,000 ml using a known vessel; treatments and fertilizers are dosed per liter, so you need 180 L as your reference.</li>
+        <li><strong>Lab protocol scale-up</strong> - a benchtop experiment uses 250 ml of reagent solution; scaling to production means expressing that as 0.25 L to calculate proportional volumes for 100 L batches.</li>
+        <li><strong>Infant and pediatric records</strong> - breastfeeding or bottle volumes are logged in ml per feed; pediatric guidelines state daily intake recommendations in ml/kg that sum to a liter-range total, which must match growth charts.</li>
+        <li><strong>Fuel consumption reporting</strong> - a small engine was tested at 320 ml/hour fuel burn; fuel economy and consumption reports use L/100km or L/hour as the standard reporting unit.</li>
       </ul>
+      <p>I track my daily water intake in ml throughout the day - 500 ml water bottle, 250 ml glass with meals - and convert to liters at the end of the day. The 2 L daily target is easy to understand as a goal; tracking in ml gives precise control over what I actually consumed.</p>
       <h2 id="faq">FAQs about mL to L conversion</h2>
       <h3>How many liters is 500 ml?</h3>
       <p>500 ml equals 0.5 liters. Divide by 1,000: 500 ÷ 1,000 = 0.5 L. A standard 500 ml water bottle holds exactly half a liter.</p>

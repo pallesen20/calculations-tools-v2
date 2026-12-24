@@ -123,12 +123,14 @@ const schema = [
       <h2 id="formula">How do you convert centimeters to millimeters?</h2>
       <p>Multiply centimeters by 10. The relationship is exact: the SI prefix "centi-" means 1/100 and "milli-" means 1/1000. Since 1/100 ÷ 1/1000 = 10, there are exactly 10 mm in every centimeter.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 cm = 10 mm. 2.5 cm = 25 mm. 30 cm = 300 mm. 100 cm = 1000 mm = 1 m.</p>
-      <p>Mental shortcut: simply move the decimal point one place to the right. 12.5 cm → 125 mm. This is the simplest conversion in the metric system.</p>
+      <p>Example calculation: 1 cm = 10 mm. 2.5 cm = 25 mm. 30 cm = 300 mm. 100 cm = 1000 mm = 1 m.</p>
+      <blockquote class="blockquote-observation">
+        <p><b>Mental shortcut:</b> simply move the decimal point one place to the right. 12.5 cm → 125 mm. This is the simplest conversion in the metric system.</p>
+      </blockquote>
       <h2 id="reverse">How do you convert millimeters to centimeters?</h2>
       <p>Divide millimeters by 10. For a dedicated reverse converter, see the <a href="/conversion/length-converter/mm-to-cm">millimeters to centimeters converter</a>.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 10 mm = 1 cm. 25 mm = 2.5 cm. 300 mm = 30 cm.</p>
+      <p>Example calculation: 10 mm = 1 cm. 25 mm = 2.5 cm. 300 mm = 30 cm.</p>
       <h2 id="reference-table">Centimeters to millimeters reference table</h2>
       <p>Common values converted at the exact factor of 10:</p>
       <div class="responsive-table">
@@ -152,14 +154,16 @@ const schema = [
         </table>
       </div>
       <h2 id="when-to-use">When do you need to convert centimeters to millimeters?</h2>
-      <p>Both units are used in everyday metric measurement, and conversions happen when precision requirements change:</p>
+      <p>This direction - cm to mm - is the step from a rough or general measurement to precision execution. You have a readable cm number and need the mm equivalent to make something, calibrate something, or meet a manufacturing spec:</p>
       <ul>
-        <li><strong>Sewing and tailoring</strong> - seam allowances and buttonhole sizes are in mm; fabric widths and garment measurements in cm.</li>
-        <li><strong>Woodworking and joinery</strong> - overall dimensions in cm; tenons, grooves, and fine tolerances in mm.</li>
-        <li><strong>Photography and optics</strong> - print sizes in cm; lens filter threads, sensor dimensions in mm.</li>
-        <li><strong>Medical imaging</strong> - anatomy dimensions in cm; lesion sizes, catheter diameters in mm.</li>
-        <li><strong>Engineering</strong> - product dimensions in cm for readability; tight tolerances specified in mm.</li>
+        <li><strong>Pattern drafting and tailoring</strong> - body measurements taken with a tape measure are in cm; seam allowances, dart widths, collar heights, and buttonhole sizes need to be in mm for accurate sewing machine settings and cutting guides.</li>
+        <li><strong>Woodworking from general specs</strong> - a shelf is "40 cm wide" in a furniture plan; the mortise, tenon, and dado joint dimensions for that shelf require mm for router bit settings and depth stop calibration.</li>
+        <li><strong>Product manufacturing</strong> - early concept sketches estimate dimensions in cm; production drawings and manufacturing tolerances require mm throughout.</li>
+        <li><strong>Scientific and lab work</strong> - a rough field measurement ("about 7.5 cm") gets converted to 75 mm for instrument calibration logs, lab notebook entries, and equipment setup that expects mm.</li>
+        <li><strong>Medical device sizing</strong> - catheter French sizes, stent dimensions, and implant specs are in mm; clinical discussions often use cm which must be converted for ordering or specification sheets.</li>
       </ul>
+      <p>In practice, going from cm to mm usually signals the step from planning to execution. You measure a gap as "about 3 cm" when eyeballing a space, then need to know it's exactly 30 mm when ordering a gasket or setting a router depth stop.</p>
+      <p>When I work with technical specs written for a general audience, I convert the mm figures to cm to make them easier to quote and read. Going the other direction - cm to mm - is what I need when I move from reading a spec to actually making something. A 2.5 cm gap in a diagram becomes the 25 mm I punch into the router depth stop or enter into a CNC setup.</p>
       <h2 id="faq">FAQs about cm to mm conversion</h2>
       <h3>How many mm is 1 cm?</h3>
       <p>Exactly 10 mm. The "centi-" prefix means 1/100 of a meter; "milli-" means 1/1000. So 1 cm = 10 × 1 mm. This holds true for any cm value - just multiply by 10.</p>

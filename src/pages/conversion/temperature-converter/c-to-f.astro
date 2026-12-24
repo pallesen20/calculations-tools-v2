@@ -123,12 +123,12 @@ const schema = [
       <h2 id="formula">How do you convert Celsius to Fahrenheit?</h2>
       <p>Multiply by 9/5 (which scales the degree size from Celsius to Fahrenheit), then add 32 (which shifts the zero point). The two scales differ in both degree size and where zero sits, so you need both operations.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0°C = 32°F. 20°C = 68°F. 37°C = 98.6°F. 100°C = 212°F. 180°C = 356°F.</p>
+      <p>Here's a quick example: 0°C = 32°F. 20°C = 68°F. 37°C = 98.6°F. 100°C = 212°F. 180°C = 356°F.</p>
       <p>Mental shortcut: double the Celsius value and add 30. For 20°C: 20 × 2 = 40, + 30 = 70°F (actual: 68°F, error 2°F). For 100°C: 100 × 2 = 200, + 30 = 230°F (actual: 212°F, error 18°F - the shortcut loses accuracy at extremes, use the full formula for cooking and science).</p>
       <h2 id="reverse">How do you convert Fahrenheit to Celsius?</h2>
       <p class="also-see">Subtract 32 first (remove the zero-point offset), then multiply by 5/9 (scale back to Celsius degree size). See the dedicated <a href="/conversion/temperature-converter/f-to-c">Fahrenheit to Celsius converter</a> for a Fahrenheit-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 32°F = 0°C. 72°F = 22.2°C. 98.6°F = 37°C. 212°F = 100°C.</p>
+      <p>Here's a quick example: 32°F = 0°C. 72°F = 22.2°C. 98.6°F = 37°C. 212°F = 100°C.</p>
       <h2 id="reference-table">Celsius to Fahrenheit reference table</h2>
       <p>Common temperatures converted using the exact formula °F = °C × 9/5 + 32:</p>
       <div class="responsive-table">
@@ -162,6 +162,7 @@ const schema = [
         <li><strong>Medicine</strong> - US clinical references often give body temperature in °F (98.6°F = 37°C; fever at 100.4°F = 38°C).</li>
         <li><strong>Science</strong> - lab work uses Celsius globally; some older US scientific publications used Fahrenheit.</li>
       </ul>
+      <p>Oven temperatures are where I use this conversion most. European recipes I grew up with use Celsius; American food blogs and cookbooks almost always use Fahrenheit. After years of converting, I know 180°C = 356°F by instinct, but anything outside the standard baking range still needs the formula.</p>
       <h2 id="faq">FAQs about converting Celsius to Fahrenheit</h2>
       <h3>How do you convert Celsius to Fahrenheit?</h3>
       <p>Multiply by 9/5 then add 32. Formula: °F = °C × 9/5 + 32. Example: 37°C × 9/5 = 66.6, + 32 = 98.6°F. Quick mental estimate: double the Celsius and add 30 (works within ~5°F for everyday temps).</p>

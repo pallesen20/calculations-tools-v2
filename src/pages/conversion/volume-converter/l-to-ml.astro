@@ -107,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert liters to milliliters?</h2>
       <p>Multiply the number of liters by 1,000. This is exact - both units are SI metric units and the relationship is a power of 10. Move the decimal point three places to the right.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0.1 L = 100 ml. 0.25 L = 250 ml. 0.5 L = 500 ml. 0.75 L = 750 ml. 1 L = 1,000 ml. 1.5 L = 1,500 ml. 2 L = 2,000 ml.</p>
+      <p>Here's a quick example: 0.1 L = 100 ml. 0.25 L = 250 ml. 0.5 L = 500 ml. 0.75 L = 750 ml. 1 L = 1,000 ml. 1.5 L = 1,500 ml. 2 L = 2,000 ml.</p>
       <h2 id="reverse">How do you convert milliliters to liters?</h2>
       <p class="also-see">Divide milliliters by 1,000. See the dedicated <a href="/conversion/volume-converter/ml-to-l">ml to liters converter</a> for a milliliters-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 250 ml = 0.25 L. 500 ml = 0.5 L. 1,000 ml = 1 L. 1,500 ml = 1.5 L.</p>
+      <p>Here's a quick example: 250 ml = 0.25 L. 500 ml = 0.5 L. 1,000 ml = 1 L. 1,500 ml = 1.5 L.</p>
       <h2 id="reference-table">Liters to milliliters reference table</h2>
       <p>Common liter values converted to milliliters, covering standard bottle and container sizes:</p>
       <div class="responsive-table">
@@ -133,14 +133,16 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <h2 id="when-to-use">When do you need to convert liters to ml?</h2>
-      <p>This conversion appears frequently in cooking, medicine, and science when switching between container-level and serving-level volumes. Common scenarios:</p>
+      <h2 id="when-to-use">When do you need to convert liters to milliliters?</h2>
+      <p>Liters to ml is the dispensing direction - you have a container or bulk volume in liters and need to know the ml equivalent to measure a dose, serving, or precise amount:</p>
       <ul>
-        <li><strong>Cooking</strong> - a recipe may specify 0.25 L of stock while your measuring cup is marked in ml.</li>
-        <li><strong>Medicine</strong> - infusion rates and fluid prescriptions in hospitals often use L/hour while individual doses are in ml.</li>
-        <li><strong>Beverages</strong> - product labels often show liters while serving size information shows ml.</li>
-        <li><strong>Chemistry</strong> - solvent volumes are sometimes specified in liters while measuring cylinders read in ml.</li>
+        <li><strong>Dispensing from large containers</strong> - a 2 L bottle of medicine delivers 15 ml doses; a 1 L stock solution yields 250 ml aliquots for each experiment. The liter total needs to become ml to know how many doses or uses you get.</li>
+        <li><strong>Beverage serving calculations</strong> - a 1.5 L bottle holds 1,500 ml; each glass is 250 ml, so you get exactly 6 glasses. The liter label doesn't tell you serving counts without converting.</li>
+        <li><strong>IV fluid and clinical dosing</strong> - fluids are ordered and stocked in 1 L bags; drip rates, hourly targets, and bolus doses are prescribed in ml. Nurses and pharmacists use this conversion constantly.</li>
+        <li><strong>Industrial and lab dilutions</strong> - a 10 L production batch needs to yield specific ml quantities per unit; solvent protocols list bulk volumes in liters while measuring cylinders read in ml.</li>
+        <li><strong>Child and pet medication</strong> - a 0.25 L bottle of oral suspension delivers 5 ml doses per weight-adjusted serving; parents and vets need the total ml count to track remaining doses.</li>
       </ul>
+      <p>When following concentrated syrup or medicine instructions, I always convert the total container volume from liters to ml first. It's much easier to calculate one dose of 15 ml from a known total of 1,000 ml than from a labeled "1 L" - even though the numbers are identical, the ml framing makes the dosing math immediate.</p>
       <h2 id="faq">Frequently asked questions</h2>
       <h3>How many ml is 1 liter?</h3>
       <p>1 liter equals exactly 1,000 ml. Multiply 1 × 1,000 = 1,000 ml. 1 liter of water also weighs almost exactly 1 kilogram (at 4°C, to be precise).</p>

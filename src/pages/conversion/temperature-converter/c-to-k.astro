@@ -123,12 +123,12 @@ const schema = [
       <h2 id="formula">How do you convert Celsius to Kelvin?</h2>
       <p>Simply add 273.15. Unlike the <a href="/conversion/temperature-converter/c-to-f">Celsius–Fahrenheit conversion</a>, there is no scaling factor because Kelvin and Celsius have the same degree size. The only difference is where zero sits: Kelvin's zero is absolute zero (the lowest possible temperature), while Celsius's zero is the freezing point of water.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0°C = 273.15 K. 25°C = 298.15 K. 37°C = 310.15 K. 100°C = 373.15 K. −196°C = 77.15 K (liquid nitrogen). −273.15°C = 0 K (absolute zero).</p>
+      <p>Example calculation: 0°C = 273.15 K. 25°C = 298.15 K. 37°C = 310.15 K. 100°C = 373.15 K. −196°C = 77.15 K (liquid nitrogen). −273.15°C = 0 K (absolute zero).</p>
       <p>Important: Kelvin uses no degree symbol. Write "298.15 K" not "298.15°K". Writing "degrees Kelvin" is technically incorrect because Kelvin is an absolute scale with a physically defined zero.</p>
       <h2 id="reverse">How do you convert Kelvin to Celsius?</h2>
       <p class="also-see">Subtract 273.15. See the dedicated <a href="/conversion/temperature-converter/k-to-c">Kelvin to Celsius converter</a> for a Kelvin-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 0 K = −273.15°C. 273.15 K = 0°C. 298.15 K = 25°C. 373.15 K = 100°C.</p>
+      <p>Example calculation: 0 K = −273.15°C. 273.15 K = 0°C. 298.15 K = 25°C. 373.15 K = 100°C.</p>
       <h2 id="reference-table">Celsius to Kelvin reference table</h2>
       <p>Key scientific and physical fixed points converted using K = °C + 273.15:</p>
       <div class="responsive-table">
@@ -158,6 +158,8 @@ const schema = [
         <li><strong>Astronomy and astrophysics</strong> - stellar temperatures and cosmic background radiation are stated in Kelvin.</li>
         <li><strong>Cryogenics</strong> - working near absolute zero (superconductors, liquid helium at 4.2 K) requires Kelvin precision.</li>
       </ul>
+      
+      <p>Scientific papers and thermodynamic calculations require Kelvin. I always convert Celsius to Kelvin when working with gas laws or Carnot efficiency calculations - any formula where absolute temperature matters will give a wrong answer if you use Celsius directly.</p>
       <h2 id="faq">FAQs about converting Celsius to Kelvin</h2>
       <h3>How do you convert Celsius to Kelvin?</h3>
       <p>Add 273.15. Formula: K = °C + 273.15. Example: 25°C + 273.15 = 298.15 K. Unlike the Celsius-Fahrenheit conversion, there is no multiplication - just a simple addition because both scales use the same degree size.</p>

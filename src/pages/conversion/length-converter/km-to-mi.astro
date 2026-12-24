@@ -123,12 +123,12 @@ const schema = [
       <h2 id="formula">How do you convert kilometers to miles?</h2>
       <p>Divide kilometers by 1.609344, or multiply by 0.621371. Both are exact (within floating-point precision). The underlying definition is that one international mile equals exactly 1,609.344 meters, set in 1959.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 5 km = 3.107 mi. 10 km = 6.214 mi. 42.195 km = 26.219 mi (marathon).</p>
+      <p>Here's a quick example: 5 km = 3.107 mi. 10 km = 6.214 mi. 42.195 km = 26.219 mi (marathon).</p>
       <p>Mental shortcut: multiply km by 5 and divide by 8. For 10 km: 10 × 5 = 50, ÷ 8 = 6.25 mi. Actual: 6.214 mi. The error is under 0.03% - better than multiplying by 0.6 (which is 3.4% low).</p>
       <h2 id="reverse">How do you convert miles to kilometers?</h2>
       <p>Multiply miles by 1.609344. For a full multi-unit converter, the <a href="/conversion/length-converter">length converter</a> handles all units at once.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 1 mi = 1.609 km. 5 mi = 8.047 km. 26.219 mi = 42.195 km.</p>
+      <p>Here's a quick example: 1 mi = 1.609 km. 5 mi = 8.047 km. 26.219 mi = 42.195 km.</p>
       <h2 id="reference-table">Kilometers to miles reference table</h2>
       <p>Common running distances and road distances converted using the exact factor 1 ÷ 1.609344.</p>
       <div class="responsive-table">
@@ -157,6 +157,8 @@ const schema = [
         <li><strong>Maps and navigation</strong> - US GPS devices often default to miles; European devices to km.</li>
         <li><strong>Fuel economy</strong> - mpg vs L/100km conversions involve this km-to-mile factor.</li>
       </ul>
+      <p>International driving routes, running race distances, and cycling events are measured in km in most of the world. When comparing to US equivalents or calculating expected fuel consumption for US-based estimates, converting to miles is the first step. I also do this whenever GPS routes give me a km distance and I want to relate it to a familiar road trip reference in miles.</p>
+      <p>When I look up international road distances or race results, everything outside the US is in km. I keep a rough conversion in mind - 10 km is about 6.2 miles - but for precise figures, I always run the actual conversion rather than estimate. The error compounds quickly over long distances if you rely on rough mental math.</p>
       <h2 id="faq">FAQs about converting km to miles</h2>
       <h3>How many miles is 1 km?</h3>
       <p>0.621371 miles. The exact value is 1 ÷ 1.609344 = 0.6213711922... A quick way to remember: 1 km is about 5/8 of a mile (5 ÷ 8 = 0.625, which is 0.6% high).</p>

@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert ml to cups' },
   { id: 'reverse',         label: 'How to convert cups to ml' },
   { id: 'reference-table', label: 'ml to cups reference table' },
+  { id: 'when-to-use',     label: 'When to convert ml to cups' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,7 +107,7 @@ const schema = [
       <h2 id="formula">How do you convert ml to cups?</h2>
       <p>Divide the number of milliliters by 236.588. The US customary cup is defined as 8 fl oz = 236.588 ml. For rough mental arithmetic, divide by 240 ml - this gives a result about 1.4% too low but is close enough for most cooking.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 60 ml = 0.254 cups (≈ 1/4 cup). 120 ml = 0.507 cups (≈ 1/2 cup). 180 ml = 0.761 cups (≈ 3/4 cup). 240 ml = 1.014 cups (≈ 1 cup). 250 ml = 1.057 cups. 500 ml = 2.113 cups. 1,000 ml = 4.227 cups.</p>
+      <p>Example calculation: 60 ml = 0.254 cups (≈ 1/4 cup). 120 ml = 0.507 cups (≈ 1/2 cup). 180 ml = 0.761 cups (≈ 3/4 cup). 240 ml = 1.014 cups (≈ 1 cup). 250 ml = 1.057 cups. 500 ml = 2.113 cups. 1,000 ml = 4.227 cups.</p>
       <h2 id="reverse">How do you convert cups to ml?</h2>
       <p class="also-see">Multiply cups by 236.588. See the dedicated <a href="/conversion/volume-converter/cup-to-ml">cups to ml converter</a> for a cups-first reference table with fractions.</p>
       <Formula expr={f.rev} />
@@ -132,6 +133,12 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <p>Lab volumes in ml sometimes need to be translated into cup equivalents for a non-scientific audience. When writing accessible food science content, I include both units so readers can use whichever measuring tool they have.</p>
+      <h2 id="when-to-use">When do you convert milliliters to cups?</h2>
+      <p>Milliliters to cups is the direction you go when scaling a European or metric recipe to US measuring tools. Metric recipes for sauces, soups, and batters often specify liquids in ml. When those amounts cross 200-250 ml, switching to cups is easier to measure accurately with standard US equipment.</p>
+      <p>Nutrition labels and health app serving sizes often specify volumes in ml. Converting to cups makes those amounts practical for anyone using standard US kitchen measuring cups rather than a graduated cylinder.</p>
+      <p>When I follow a European bread recipe that calls for 350 ml of water, converting to about 1.5 cups is what makes it compatible with the measuring cups I have. I'd rather work in cups than try to eyeball 350 ml in a glass measuring cup where the ml markings are small and easy to misread.</p>
       <h2 id="faq">FAQs about ml to cups conversion</h2>
       <h3>How many cups is 100 ml?</h3>
       <p>100 ml equals 0.423 cups - just under half a cup. In US recipe fractions, 100 ml is close to 1/3 cup (which is 79 ml) but not exactly. For precision, measure 100 ml directly.</p>

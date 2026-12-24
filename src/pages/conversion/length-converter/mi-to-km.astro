@@ -123,12 +123,12 @@ const schema = [
       <h2 id="formula">How do you convert miles to kilometers?</h2>
       <p>Multiply miles by 1.609344. This is exact: one international mile is defined as exactly 1,609.344 meters under the International Yard and Pound Agreement of 1959. No rounding is introduced by the factor itself.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 1 mi = 1.609 km. 10 mi = 16.093 km. 26.219 mi = 42.195 km.</p>
+      <p>Example calculation: 1 mi = 1.609 km. 10 mi = 16.093 km. 26.219 mi = 42.195 km.</p>
       <p>Mental shortcut: multiply by 8 and divide by 5. For 10 miles: 10 × 8 = 80, ÷ 5 = 16 km. Actual: 16.093 km. Error is 0.58% - same as in the mph/km/h conversion since they share the same factor.</p>
       <h2 id="reverse">How do you convert kilometers to miles?</h2>
       <p>Divide km by 1.609344 or multiply by 0.621371. For a full multi-unit converter, the <a href="/conversion/length-converter">length converter</a> handles all units simultaneously.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 5 km = 3.107 mi. 10 km = 6.214 mi. 42.195 km = 26.219 mi.</p>
+      <p>Example calculation: 5 km = 3.107 mi. 10 km = 6.214 mi. 42.195 km = 26.219 mi.</p>
       <h2 id="reference-table">Miles to kilometers reference table</h2>
       <p>Common running distances and road distances converted using the exact factor 1.609344.</p>
       <div class="responsive-table">
@@ -158,6 +158,7 @@ const schema = [
         <li><strong>Fitness apps</strong> - many apps let you switch between miles and km for logged distances.</li>
         <li><strong>Fuel economy</strong> - converting mpg to L/100km requires this factor.</li>
       </ul>
+      <p>US driving directions and fitness app defaults are in miles. When I plan a trip through a country where fuel costs are per liter and speed limits are in km/h, converting the route distance from miles to km is the first step before any other calculation. Running apps from US brands default to miles even in metric countries - converting logged distances to km keeps the data consistent.</p>
       <h2 id="faq">FAQs about miles to km conversion</h2>
       <h3>How many km is 1 mile?</h3>
       <p>Exactly 1.609344 km. This is an internationally fixed definition - 1 mile = 1,609.344 meters. The factor is not rounded; it's a precise legal definition. 1 mile is also exactly 8 furlongs, 1,760 yards, or 5,280 feet.</p>

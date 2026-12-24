@@ -123,12 +123,12 @@ const schema = [
       <h2 id="formula">How do you convert Fahrenheit to Celsius?</h2>
       <p>Subtract 32 first to remove the zero-point offset, then multiply by 5/9 to scale from Fahrenheit degree size to Celsius degree size. The two-step process is necessary because the scales differ in both where zero is and how large each degree is.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 32°F = 0°C. 68°F = 20°C. 72°F = 22.2°C. 98.6°F = 37°C. 212°F = 100°C. 350°F = 176.7°C. 400°F = 204.4°C.</p>
+      <p>Here's a quick example: 32°F = 0°C. 68°F = 20°C. 72°F = 22.2°C. 98.6°F = 37°C. 212°F = 100°C. 350°F = 176.7°C. 400°F = 204.4°C.</p>
       <p>Mental shortcut: subtract 30 and halve. For 72°F: 72 − 30 = 42, ÷ 2 = 21°C (actual: 22.2°C, error ~1°C). Works well for everyday weather and room temperatures but loses accuracy at extremes.</p>
       <h2 id="reverse">How do you convert Celsius to Fahrenheit?</h2>
       <p class="also-see">Multiply by 9/5 then add 32. See the dedicated <a href="/conversion/temperature-converter/c-to-f">Celsius to Fahrenheit converter</a> for a Celsius-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 0°C = 32°F. 20°C = 68°F. 37°C = 98.6°F. 100°C = 212°F.</p>
+      <p>Here's a quick example: 0°C = 32°F. 20°C = 68°F. 37°C = 98.6°F. 100°C = 212°F.</p>
       <h2 id="reference-table">Fahrenheit to Celsius reference table</h2>
       <p>Common US temperatures converted using the exact formula °C = (°F − 32) × 5/9:</p>
       <div class="responsive-table">
@@ -162,6 +162,7 @@ const schema = [
         <li><strong>Medicine</strong> - US thermometers and medical references use °F. 98.6°F = 37°C (normal); 100.4°F = 38°C (fever).</li>
         <li><strong>HVAC</strong> - US air conditioning and heating settings are in °F; international equipment and standards use °C.</li>
       </ul>
+      <p>When I look at US weather apps or cooking videos, Fahrenheit numbers are genuinely hard to interpret without converting. The scale just doesn't have the same intuitive anchors - 32°F for freezing, 98.6°F for body temperature. Converting to Celsius immediately gives me context. The mental trick of subtracting 30 and halving gets me close enough for most situations.</p>
       <h2 id="faq">FAQs about °F to °C temperature conversions</h2>
       <h3>How do you convert Fahrenheit to Celsius?</h3>
       <p>Subtract 32, then multiply by 5/9. Formula: °C = (°F − 32) × 5/9. Example: 98.6°F − 32 = 66.6, × 5/9 = 37°C. Quick mental estimate: subtract 30, then halve (works within 2–3°C for everyday temps).</p>

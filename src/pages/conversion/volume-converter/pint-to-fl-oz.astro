@@ -11,6 +11,7 @@ const tocItems = [
   { id: 'how-to-use',      label: 'How to use this converter' },
   { id: 'formula',         label: 'How to convert pints to fl oz' },
   { id: 'reference-table', label: 'Pints to fl oz reference table' },
+  { id: 'when-to-use',     label: 'When to convert pints to fl oz' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -105,7 +106,7 @@ const schema = [
       <h2 id="formula">How do you convert pints to fluid ounces?</h2>
       <p>Multiply the number of pints by 16. This is an exact conversion - 1 US pint is defined as exactly 16 US fluid ounces. No rounding involved.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0.25 pt = 4 fl oz. 0.5 pt = 8 fl oz. 1 pt = 16 fl oz. 1.5 pt = 24 fl oz. 2 pt = 32 fl oz. 4 pt = 64 fl oz. 8 pt = 128 fl oz (1 gallon).</p>
+      <p>Here's a quick example: 0.25 pt = 4 fl oz. 0.5 pt = 8 fl oz. 1 pt = 16 fl oz. 1.5 pt = 24 fl oz. 2 pt = 32 fl oz. 4 pt = 64 fl oz. 8 pt = 128 fl oz (1 gallon).</p>
       <h2 id="reference-table">Pints to fluid ounces reference table</h2>
       <div class="responsive-table">
         <table>
@@ -125,6 +126,11 @@ const schema = [
         </table>
       </div>
       <p class="also-see"><strong>US vs UK pint:</strong> A UK (<a href="/glossary/imperial-system">imperial</a>) pint = 20 UK fl oz = 568.3 ml. A US pint = 16 US fl oz = 473.2 ml. They differ by about 20%. If you are following a UK recipe that specifies pints, the volume is significantly larger than a US pint. This converter uses US pints throughout.</p>
+      
+      <h2 id="when-to-use">When do you convert pints to fluid ounces?</h2>
+      <p>Pints to fluid ounces is the direction you need when portioning from a pint container down to individual serving sizes. A bartender scaling a pitcher recipe down to single-serve proportions, or a cook measuring out a 1-pint container into 4 fl oz servings, moves in this direction constantly.</p>
+      <p>US vs UK recipe matching is the other main driver. A UK recipe that calls for pints needs fl oz when you're using US measuring tools, since the two pint sizes differ by 20%.</p>
+      <p>Pint sizes differ between the US and UK - 16 fl oz versus 20 fl oz. When following a British beer recipe in the US, I convert UK pints to fl oz so I am using the right measured amount with US equipment.</p>
       <h2 id="faq">FAQs about converting pints to fluid ounces</h2>
       <h3>How many fl oz is 1 pint?</h3>
       <p>1 US pint equals exactly 16 US fluid ounces. This is defined: 1 pint = 2 cups = 4 gills = 16 fl oz = 32 tablespoons.</p>

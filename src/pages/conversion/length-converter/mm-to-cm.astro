@@ -123,12 +123,14 @@ const schema = [
       <h2 id="formula">How do you convert millimeters to centimeters?</h2>
       <p>Divide millimeters by 10. The relationship is exact: the SI prefix "centi-" means 1/100 and "milli-" means 1/1000, so there are exactly 10 mm in every centimeter. No rounding is ever needed.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 5 mm = 0.5 cm. 10 mm = 1 cm. 50 mm = 5 cm. 100 mm = 10 cm. 210 mm = 21 cm (A4 paper width).</p>
-      <p>Mental shortcut: simply move the decimal point one place to the left. 125 mm → 12.5 cm. This is the simplest conversion in the metric system.</p>
+      <p>Here's a quick example: 5 mm = 0.5 cm. 10 mm = 1 cm. 50 mm = 5 cm. 100 mm = 10 cm. 210 mm = 21 cm (A4 paper width).</p>
+      <blockquote class="blockquote-observation">
+        <p><b>Mental shortcut:</b> simply move the decimal point one place to the left. 125 mm → 12.5 cm. This is the simplest conversion in the metric system.</p>
+      </blockquote>
       <h2 id="reverse">How do you convert centimeters to millimeters?</h2>
       <p>Multiply centimeters by 10. For a dedicated reverse converter, see the <a href="/conversion/length-converter/cm-to-mm">centimeters to millimeters converter</a>.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 1 cm = 10 mm. 2.5 cm = 25 mm. 30 cm = 300 mm (standard ruler length).</p>
+      <p>Here's a quick example: 1 cm = 10 mm. 2.5 cm = 25 mm. 30 cm = 300 mm (standard ruler length).</p>
       <h2 id="reference-table">Millimeters to centimeters reference table</h2>
       <p>Common values converted at the exact factor of 0.1:</p>
       <div class="responsive-table">
@@ -153,14 +155,15 @@ const schema = [
         </table>
       </div>
       <h2 id="when-to-use">When do you need to convert millimeters to centimeters?</h2>
-      <p>Within the metric system, mm and cm are the two most common small-length units. The conversion is needed when measurements come from different sources or instruments:</p>
+      <p>This direction - mm to cm - is typically the step from precision measurement to readable communication. You have a small, precise number and need to express it in a unit that's easier to contextualize:</p>
       <ul>
-        <li><strong>Sewing and crafts</strong> - patterns often mix mm and cm; seam allowances in mm, fabric widths in cm.</li>
-        <li><strong>Woodworking</strong> - European rulers show both; joinery and inlay work is often specified in mm, room dimensions in cm.</li>
-        <li><strong>Medical</strong> - tumour sizes and wound measurements are recorded in mm; height and anatomy in cm.</li>
-        <li><strong>Photography</strong> - focal lengths and sensor dimensions are in mm; print sizes are in cm.</li>
-        <li><strong>Engineering drawings</strong> - tolerances in mm, overall part dimensions often in cm for readability.</li>
+        <li><strong>Instrument output to documentation</strong> - digital calipers, micrometers, and 3D printer coordinate displays output in mm; general product specs, customer briefs, and dimension tables use cm.</li>
+        <li><strong>Medical imaging reports</strong> - radiologists always record lesion sizes, tumor diameters, and foreign body dimensions in mm; communicating findings to patients or non-specialist teams is clearer in cm ("1.5 cm, about the width of your thumbnail").</li>
+        <li><strong>Camera and optics specs</strong> - filter thread diameters (52 mm, 77 mm), sensor sizes, and focal lengths are published in mm; print sizes, frame dimensions, and display sizes are in cm.</li>
+        <li><strong>Jewelry and watchmaking</strong> - bezel diameter, lug width, and case thickness are listed in mm in product specs; retail display cards and packaging use cm for the same measurement.</li>
+        <li><strong>Engineering to general audience</strong> - technical drawings use mm for all dimensions; non-technical stakeholders and product descriptions communicate in cm for readability.</li>
       </ul>
+      <p>When I review technical product specs for a wider audience, I convert mm to cm immediately. A 210 mm width means less to most readers than 21 cm - the number is the same, but the unit changes who can interpret it without a calculator.</p>
       <h2 id="faq">FAQs about converting mm to cm</h2>
       <h3>How many cm is 1 mm?</h3>
       <p>1 mm equals 0.1 cm. There are 10 millimeters in one centimeter, so 1 mm is one-tenth of a centimeter. In decimal notation: 1 mm = 0.1 cm = 0.001 m.</p>

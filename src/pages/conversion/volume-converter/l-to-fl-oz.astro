@@ -12,6 +12,7 @@ const tocItems = [
   { id: 'formula',         label: 'How to convert liters to fl oz' },
   { id: 'reverse',         label: 'How to convert fl oz to liters' },
   { id: 'reference-table', label: 'Liters to fl oz reference table' },
+  { id: 'when-to-use',     label: 'When to convert liters to fl oz' },
   { id: 'faq',             label: 'FAQs' },
   { id: 'related-tools',   label: 'Related tools' },
 ];
@@ -106,11 +107,11 @@ const schema = [
       <h2 id="formula">How do you convert liters to fluid ounces?</h2>
       <p>Multiply the number of liters by 33.814. This factor comes from the exact definition: 1 L = 1,000 ml and 1 US fl oz = 29.5735 ml, so 1 L = 1,000 / 29.5735 = 33.814 fl oz.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 0.25 L = 8.45 fl oz. 0.33 L = 11.16 fl oz. 0.5 L = 16.91 fl oz. 0.75 L = 25.36 fl oz. 1 L = 33.81 fl oz. 1.5 L = 50.72 fl oz. 2 L = 67.63 fl oz.</p>
+      <p>Here's a quick example: 0.25 L = 8.45 fl oz. 0.33 L = 11.16 fl oz. 0.5 L = 16.91 fl oz. 0.75 L = 25.36 fl oz. 1 L = 33.81 fl oz. 1.5 L = 50.72 fl oz. 2 L = 67.63 fl oz.</p>
       <h2 id="reverse">How do you convert fl oz to liters?</h2>
       <p class="also-see">Divide fl oz by 33.814 (or multiply by 0.0295735). See the dedicated <a href="/conversion/volume-converter/fl-oz-to-l">fl oz to liters converter</a> for an fl oz-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 8 fl oz = 0.237 L. 16 fl oz = 0.473 L. 32 fl oz = 0.946 L. 64 fl oz = 1.893 L.</p>
+      <p>Here's a quick example: 8 fl oz = 0.237 L. 16 fl oz = 0.473 L. 32 fl oz = 0.946 L. 64 fl oz = 1.893 L.</p>
       <h2 id="reference-table">Liters to fluid ounces reference table</h2>
       <p>Common bottle and container sizes converted from liters to US fluid ounces:</p>
       <div class="responsive-table">
@@ -131,6 +132,11 @@ const schema = [
           </tbody>
         </table>
       </div>
+      
+      <h2 id="when-to-use">When do you convert liters to fluid ounces?</h2>
+      <p>Liters to fluid ounces appears constantly when you're using a metric measurement in a US context. European wine bottles (0.75 L) are sold in a fl oz market; a 2-liter soda bottle equals 67.6 fl oz. Product comparisons and nutrition labels all require this direction when the source is metric and the audience is US.</p>
+      <p>Beverage sizing is the most practical driver. When you buy wine, spirits, or water by the liter and want to understand how that maps to US-sized containers or serving sizes, liters to fl oz is the conversion that closes the gap.</p>
+      <p>Knowing a 1 L bottle is about 33.8 fl oz helps when you are in a US store looking for the same size you normally buy by the liter. I do this conversion whenever I see US-sized wine or spirits and want a size reference.</p>
       <h2 id="faq">FAQs about converting liters to fl oz</h2>
       <h3>How many fl oz is 1 liter?</h3>
       <p>1 liter equals 33.814 US fluid ounces. Quick estimate: a 1-liter bottle is a little under 34 fl oz, or just over 4 cups (at 8 fl oz per cup).</p>

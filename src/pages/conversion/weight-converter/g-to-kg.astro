@@ -107,12 +107,12 @@ const schema = [
       <h2 id="formula">How do you convert grams to kilograms?</h2>
       <p>Divide grams by 1000. The prefix "kilo" means 1000 in the SI system, so 1 kilogram = 1000 grams by definition. There is no rounding involved.</p>
       <Formula expr={f.fwd} />
-      <p>Worked examples: 100 g = 0.1 kg. 250 g = 0.25 kg. 500 g = 0.5 kg. 750 g = 0.75 kg. 1000 g = 1 kg. 1500 g = 1.5 kg. 2500 g = 2.5 kg.</p>
+      <p>Here's a quick example: 100 g = 0.1 kg. 250 g = 0.25 kg. 500 g = 0.5 kg. 750 g = 0.75 kg. 1000 g = 1 kg. 1500 g = 1.5 kg. 2500 g = 2.5 kg.</p>
       <p>Shortcut: move the decimal point three places to the left. For 3750 g: → 3.750 kg.</p>
       <h2 id="reverse">How do you convert kilograms to grams?</h2>
       <p class="also-see">Multiply kilograms by 1000. See the dedicated <a href="/conversion/weight-converter/kg-to-g">kilograms to grams converter</a> for a kg-first reference table.</p>
       <Formula expr={f.rev} />
-      <p>Worked examples: 0.5 kg = 500 g. 1.5 kg = 1500 g. 2 kg = 2000 g.</p>
+      <p>Here's a quick example: 0.5 kg = 500 g. 1.5 kg = 1500 g. 2 kg = 2000 g.</p>
       <h2 id="reference-table">Grams to kilograms reference table</h2>
       <div class="responsive-table">
         <table>
@@ -133,13 +133,16 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <h2 id="when-to-use">When do you need to convert grams to kg?</h2>
+      <h2 id="when-to-use">When do you need to convert grams to kilograms?</h2>
+      <p>Grams to kg is the aggregation direction - you have precise individual weights and need to express the total or report it in a standard unit:</p>
       <ul>
-        <li><strong>Cooking and baking</strong> - recipes list ingredients in grams; comparing against bulk purchases sold in kg.</li>
-        <li><strong>Nutrition tracking</strong> - daily intake is tracked in grams; food packaging shows kg for larger items.</li>
-        <li><strong>Science and chemistry</strong> - lab measurements in grams need to be reported in kg for some standards.</li>
-        <li><strong>Shipping</strong> - parcel weight APIs may require kg; you have the weight in grams from a kitchen scale.</li>
+        <li><strong>Shipping and freight billing</strong> - each item weighs X grams on a kitchen or postal scale; freight and logistics systems bill by kg, so you sum the item weights and convert to get the billable figure.</li>
+        <li><strong>Batch and bulk calculations</strong> - a recipe yields 850 g per batch; scaling to 20 batches gives 17,000 g, which needs to be expressed as 17 kg for ordering, storage, and labeling purposes.</li>
+        <li><strong>Luggage and baggage limits</strong> - individual items are weighed in grams; combined weight must stay under a kg limit per bag or per airline allowance.</li>
+        <li><strong>Science reports</strong> - analytical balance readouts are in grams; research papers, field survey totals, and batch reports use kg as the reporting unit.</li>
+        <li><strong>Grocery and market purchasing</strong> - a home cook weighs out 750 g of chicken from a larger cut; the original package price was per kg, so converting back to kg checks cost accuracy.</li>
       </ul>
+      <p>When I batch-cook for the week, I weigh individual ingredients in grams on my kitchen scale, then add everything up in kg for shopping and storage logistics. It's also the conversion I do instinctively when checking whether a bulk purchase price per kg was actually worth it compared to smaller gram-priced packs.</p>
       <h2 id="faq">FAQs about grams to kilos conversion</h2>
       <h3>How many kg is 500 grams?</h3>
       <p>Exactly 0.5 kg. 500 ÷ 1000 = 0.5. This is half a kilogram - a common quantity for packaged foods.</p>
